@@ -1,6 +1,6 @@
 # Açık ilanlar — 29.11.2026
 
-Profil: E-E lisans · KPSS 2026. Toplam **8** uygun/kontrol edilecek ilan.
+Profil: E-E lisans · KPSS 2026. Toplam **9** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et 📍 **İçişleri Bak. 1170 Sözleşmeli Personel Alımı**
    Son başvuru: 11.12.2026 16:00 (12 gün kaldı) · başvuru 07.12'de açılıyor
@@ -65,6 +65,16 @@ Profil: E-E lisans · KPSS 2026. Toplam **8** uygun/kontrol edilecek ilan.
    • belge/sertifika: sürücü belgesi
    Başvuru: Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/zafer-kalkinma-ajansi-2-uzman-personel-alimi
+
+⚠️ Kontrol et  **Hâkimler ve Savcılar Kurulu 8 Memur Alımı**
+   Son başvuru: 18.12.2026 (19 gün kaldı) · başvuru 14.12'de açılıyor
+   Unvanlar: Veri Hazırlama ve Kontrol İşletmeni
+   Yer: Ankara · Kadrolu memur · lisans düzeyi
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   • asgari puan: P94≥70
+   • belge/sertifika: sertifika, SGK dökümü
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/hakimler-ve-savcilar-kurulu-8-memur-alimi
 
 ⚠️ Kontrol et  **Cumhurbaşkanlığı SSB 26 Sözleşmeli Personel Alımı**
    Son başvuru: 21.12.2026 23:59 (22 gün kaldı)

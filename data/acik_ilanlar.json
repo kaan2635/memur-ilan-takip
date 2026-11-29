@@ -386,6 +386,55 @@
   }
  },
  {
+  "url": "https://www.memurjet.com/is-ilanlari/hakimler-ve-savcilar-kurulu-8-memur-alimi",
+  "baslik": "Hâkimler ve Savcılar Kurulu 8 Memur Alımı",
+  "unvanlar": [
+   "Veri Hazırlama ve Kontrol İşletmeni"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Kadrolu memur · Sözlü sınav + Uygulamalı sınav · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2026-12-18",
+  "baslangic": "2026-12-14",
+  "son_saat": null,
+  "istihdam": "Kadrolu memur",
+  "sinav": "Sözlü sınav + Uygulamalı sınav",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Ankara",
+  "kadro": 8,
+  "ogrenim": [],
+  "kpss_turleri": [
+   3,
+   93,
+   94
+  ],
+  "kpss_asgari": {
+   "94": 70.0
+  },
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [
+   "sertifika",
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
+    "asgari puan: P94≥70",
+    "belge/sertifika: sertifika, SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
   "url": "https://www.memurjet.com/is-ilanlari/cumhurbaskanligi-ssb-26-sozlesmeli-personel-alimi",
   "baslik": "Cumhurbaşkanlığı SSB 26 Sözleşmeli Personel Alımı",
   "unvanlar": [
