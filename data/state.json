@@ -463,6 +463,14 @@
   "son_basvuru": "2026-11-09",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/ankara-muzik-guzel-sanatlar-uni-5-ogretim-uyesi-alimi": {
+  "baslik": "Ankara Müzik Güzel Sanatlar Üni. 5 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-14",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/ankara-muzik-ve-guzel-sanatlar-9-ogretim-uyesi-alimi": {
   "baslik": "Ankara Müzik ve Güzel Sanatlar 9 Öğretim Üyesi Alımı",
   "bildirilen": false,
@@ -1407,6 +1415,14 @@
   "son_basvuru": "2026-09-17",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/corum-il-saglik-mudurlugu-2-beden-isci-alimi": {
+  "baslik": "Çorum İl Sağlık Müdürlüğü 2 Beden İşçi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-04",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/cukurkuyu-belediye-baskanligi-1-zabita-memuru-alimi": {
   "baslik": "Çukurkuyu Belediye Başkanlığı 1 Zabıta Memuru Alımı",
   "bildirilen": false,
@@ -2015,6 +2031,14 @@
   "son_basvuru": null,
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/eti-maden-isletmeleri-13-proses-isci-alimi": {
+  "baslik": "Eti Maden İşletmeleri 13 Proses İşçi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-11",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/eti-maden-isletmeleri-genel-mud-106-isci-alim-ilani": {
   "baslik": "Eti Maden İşletmeleri Genel Müd. 106 İşçi Alım İlanı",
   "bildirilen": false,
@@ -2213,6 +2237,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-16",
   "son_basvuru": "2026-11-30",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/gelir-idaresi-40-devlet-gelir-uzman-yardimcisi-alimi": {
+  "baslik": "Gelir İdaresi 40 Devlet Gelir Uzman Yardımcısı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2027-01-20",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/gelir-idaresi-baskanligi-21-koruma-gorevlisi-alimi": {
@@ -2783,6 +2815,14 @@
   "son_basvuru": "2026-10-15",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/istanbul-su-ve-kanalizasyon-5-mufettis-yardimcisi-alimi": {
+  "baslik": "İstanbul Su ve Kanalizasyon 5 Müfettiş Yardımcısı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-28",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/istanbul-teknik-uni-25-sozlesmeli-personel-alimi": {
   "baslik": "İstanbul Teknik Üni. 25 Sözleşmeli Personel Alımı",
   "bildirilen": false,
@@ -3069,6 +3109,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-09-11",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/kahramanmaras-istiklal-univ-1-profesor-alimi": {
+  "baslik": "Kahramanmaraş İstiklal Üniv. 1 Profesör Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-14",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/kahramanmaras-istiklal-univ-19-memur-alim-ilani": {
@@ -3879,12 +3927,28 @@
   "son_basvuru": "2026-09-28",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/kutahya-saglik-bilimleri-uni-1-ogretim-gorevlisi-alimi": {
+  "baslik": "Kütahya Sağlık Bilimleri Üni. 1 Öğretim Görevlisi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-14",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/kutahya-saglik-bilimleri-uni-20-ogretim-uyesi-alim-ilani": {
   "baslik": "Kütahya Sağlık Bilimleri Üni. 20 Öğretim Üyesi Alım İlanı",
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-09-21",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/kutahya-saglik-bilimleri-uni-28-ogretim-uyesi-alimi": {
+  "baslik": "Kütahya Sağlık Bilimleri Üni. 28 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-14",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/kutahya-saglik-bilimleri-universitesi-11-memur-alim-ilani": {
@@ -4439,12 +4503,28 @@
   "son_basvuru": "2026-09-09",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/ordu-universitesi-2-ogretim-elemani-alimi": {
+  "baslik": "Ordu Üniversitesi 2 Öğretim Elemanı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-14",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/ordu-universitesi-20-ogretim-uyesi-alim-ilani": {
   "baslik": "Ordu Üniversitesi 20 Öğretim Üyesi Alım İlanı",
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-09-07",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/ordu-universitesi-33-ogretim-uyesi-alimi": {
+  "baslik": "Ordu Üniversitesi 33 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-14",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/ordu-universitesi-5-ogretim-elemani-alim-ilani": {
@@ -4703,6 +4783,14 @@
   "son_basvuru": "2026-11-05",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/saglik-bakanligi-35-mufettis-yardimcisi-alimi": {
+  "baslik": "Sağlık Bakanlığı 35 Müfettiş Yardımcısı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-31",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/saglik-bilimleri-uni-13-destek-personeli-alim-ilani": {
   "baslik": "Sağlık Bilimleri Üni. 13 Destek Personeli Alım İlanı",
   "bildirilen": false,
@@ -4717,6 +4805,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-09-22",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/saglik-bilimleri-universitesi-100-ogretim-uyesi-alimi": {
+  "baslik": "Sağlık Bilimleri Üniversitesi 100 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-14",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/saglik-bilimleri-universitesi-105-ogretim-uyesi-alimi": {
@@ -4943,6 +5039,14 @@
   "son_basvuru": "2026-10-30",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/sdu-36-temizlik-gorevlisi-alimi": {
+  "baslik": "SDÜ 36 Temizlik Görevlisi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-04",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/selcuk-universitesi-2-bilisim-personeli-alimi": {
   "baslik": "Selçuk Üniversitesi 2 Bilişim Personeli Alımı",
   "bildirilen": false,
@@ -5141,6 +5245,54 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-22",
   "son_basvuru": "2026-08-31",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/suleyman-demirel-uni-1-insaat-teknisyeni-alimi": {
+  "baslik": "Süleyman Demirel Üni. 1 İnşaat Teknisyeni Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-04",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/suleyman-demirel-uni-1-mobilya-doseme-isci-alimi": {
+  "baslik": "Süleyman Demirel Üni. 1 Mobilya Döşeme İşçi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-04",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/suleyman-demirel-uni-1-sihhi-tesisatci-alimi": {
+  "baslik": "Süleyman Demirel Üni. 1 Sıhhi Tesisatçı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-04",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/suleyman-demirel-uni-10-servis-elemani-alimi": {
+  "baslik": "Süleyman Demirel Üni. 10 Servis Elemanı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-04",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/suleyman-demirel-uni-4-asci-yardimcisi-alimi": {
+  "baslik": "Süleyman Demirel Üni. 4 Aşçı Yardımcısı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-04",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/suleyman-demirel-uni-7-bulasikci-alimi": {
+  "baslik": "Süleyman Demirel Üni. 7 Bulaşıkçı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-04",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/suleyman-demirel-universitesi-23-ogretim-uyesi-alimi": {
@@ -5469,6 +5621,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-22",
   "son_basvuru": "2026-09-02",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/turasas-100-surekli-isci-alimi": {
+  "baslik": "Türasaş 100 Sürekli İşçi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-11-30",
+  "son_basvuru": "2026-12-04",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/turk-akreditasyon-3-koruma-ve-guvenlik-personeli-alimi": {
