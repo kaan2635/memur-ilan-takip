@@ -90,59 +90,6 @@
   }
  },
  {
-  "url": "https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-2-bilisim-personeli-alimi",
-  "baslik": "Yıldız Teknik Üniversitesi 2 Bilişim Personeli Alımı",
-  "unvanlar": [
-   "Bilgi Güvenliği Uzmanı",
-   "Ağ Uzmanı",
-   "İstanbul"
-  ],
-  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-530-yildiz-teknik-universitesi-2-bilisim-personeli-alacak-20261102",
-  "meta": "4/B Sözleşmeli · Yazılı sınav + Sözlü sınav + Uygulamalı sınav · e-Devlet / Kariyer Kapısı",
-  "son_basvuru": "2026-12-01",
-  "baslangic": "2026-11-02",
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "Yazılı sınav + Sözlü sınav + Uygulamalı sınav",
-  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
-  "yer": "İstanbul",
-  "kadro": 2,
-  "ogrenim": [
-   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği veya ilgili mühendislik/fen bilimleri alanları"
-  ],
-  "kpss_turleri": [
-   3
-  ],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2025,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [
-   3,
-   5
-  ],
-  "yas_siniri": null,
-  "yds": true,
-  "belgeler": [
-   "sertifika",
-   "SGK dökümü"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": true,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [
-    "deneyim isteniyor: 3–5 yıl (bazı unvanlarda)",
-    "YDS/yabancı dil belgesi geçiyor",
-    "belge/sertifika: sertifika, SGK dökümü"
-   ],
-   "oncelikli": false
-  }
- },
- {
   "url": "https://www.memurjet.com/is-ilanlari/adalet-bak-adli-tip-181-sozlesmeli-personel-alimi",
   "baslik": "Adalet Bak. Adli Tıp 181 Sözleşmeli Personel Alımı",
   "unvanlar": [

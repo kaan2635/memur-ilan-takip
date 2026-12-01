@@ -1431,6 +1431,14 @@
   "son_basvuru": "2026-10-27",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/cukurova-universitesi-45-ogretim-elemani-alimi": {
+  "baslik": "Çukurova Üniversitesi 45 Öğretim Elemanı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-02",
+  "son_basvuru": "2026-12-16",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/cumhurbaskanligi-iletisim-bsk-15-uzman-yrd-alim-ilani": {
   "baslik": "Cumhurbaşkanlığı İletişim Bşk. 15 Uzman Yrd. Alım İlanı",
   "bildirilen": false,
@@ -2015,12 +2023,36 @@
   "son_basvuru": "2026-10-12",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/et-ve-sut-kurumu-2-beden-iscisi-alimi": {
+  "baslik": "Et Ve Süt Kurumu 2 Beden İşçisi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-02",
+  "son_basvuru": "2026-12-07",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/et-ve-sut-kurumu-2-engelli-isci-alimi": {
+  "baslik": "Et ve Süt Kurumu 2 Engelli İşçi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-02",
+  "son_basvuru": "2026-12-07",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/et-ve-sut-kurumu-62-surekli-isci-memur-alim-ilani": {
   "baslik": "Et ve Süt Kurumu 62 Sürekli İşçi Memur Alım İlanı",
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": null,
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/et-ve-sut-kurumu-genel-mudurlugu-11-surekli-isci-alimi": {
+  "baslik": "Et Ve Süt Kurumu Genel Müdürlüğü 11 Sürekli İşçi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-02",
+  "son_basvuru": "2026-12-07",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/eti-maden-isletmeleri-13-proses-isci-alimi": {
@@ -2487,14 +2519,6 @@
   "son_basvuru": "2026-09-25",
   "sonuc": null
  },
- "https://www.memurjet.com/is-ilanlari/hacettepe-universitesi-196-sozlesmeli-personel-alim-ilani": {
-  "baslik": "Hacettepe Üniversitesi 196 Sözleşmeli Personel Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-03",
-  "sonuc": null
- },
  "https://www.memurjet.com/is-ilanlari/hacettepe-universitesi-71-ogretim-uyesi-alimi": {
   "baslik": "Hacettepe Üniversitesi 71 Öğretim Üyesi Alımı",
   "bildirilen": false,
@@ -2517,14 +2541,6 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-09-28",
-  "sonuc": null
- },
- "https://www.memurjet.com/is-ilanlari/hakkari-universitesi-2-isci-alim-ilani": {
-  "baslik": "Hakkari Üniversitesi 2 İşçi Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-03",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/hanak-belediye-baskanligi-3-memur-alim-ilani": {
@@ -4143,14 +4159,6 @@
   "son_basvuru": null,
   "sonuc": null
  },
- "https://www.memurjet.com/is-ilanlari/mersin-universitesi-2-bilisim-personeli-memur-alim-ilani": {
-  "baslik": "Mersin Üniversitesi 2 Bilişim Personeli Memur Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-03",
-  "sonuc": null
- },
  "https://www.memurjet.com/is-ilanlari/mesleki-yeterlilik-kurumu-1-uzman-yardimcisi-alimi": {
   "baslik": "Mesleki Yeterlilik Kurumu 1 Uzman Yardımcısı Alımı",
   "bildirilen": true,
@@ -4173,6 +4181,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-11-13",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/milli-egitim-bak-450-sozlesmeli-egitim-personeli-alimi": {
+  "baslik": "Millî Eğitim Bak. 450 Sözleşmeli Eğitim Personeli Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-02",
+  "son_basvuru": "2026-12-04",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/milli-egitim-bakanligi-8-sozlesmeli-bilisim-alim": {
@@ -4373,6 +4389,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-09-29",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/necmettin-erbakan-uni-7-ogretim-elemani-alimi": {
+  "baslik": "Necmettin Erbakan Üni. 7 Öğretim Elemanı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-02",
+  "son_basvuru": "2026-12-17",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/necmettin-erbakan-universitesi-44-ogretim-uyesi-alim-ilani": {
@@ -5575,14 +5599,6 @@
   "son_basvuru": "2026-09-23",
   "sonuc": null
  },
- "https://www.memurjet.com/is-ilanlari/trabzon-universitesi-28-sozlesmeli-personel-memur-alim-ilani": {
-  "baslik": "Trabzon Üniversitesi 28 Sözleşmeli Personel Memur Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-03",
-  "sonuc": null
- },
  "https://www.memurjet.com/is-ilanlari/trakya-universitesi-24-sozlesmeli-personel-memur-alim-ilani": {
   "baslik": "Trakya Üniversitesi 24 Sözleşmeli Personel Memur Alım İlanı",
   "bildirilen": false,
@@ -6015,6 +6031,14 @@
   "son_basvuru": "2026-10-16",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/yalova-universitesi-10-ogretim-elemani-alimi": {
+  "baslik": "Yalova Üniversitesi 10 Öğretim Elemanı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-02",
+  "son_basvuru": "2026-12-16",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/yalova-universitesi-4-ogretim-uyesi-alim-ilani": {
   "baslik": "Yalova Üniversitesi 4 Öğretim Üyesi Alım İlanı",
   "bildirilen": false,
@@ -6061,7 +6085,7 @@
   "hatirlatilan": true,
   "ilk_gorulme": "2026-11-02",
   "son_basvuru": "2026-12-01",
-  "sonuc": "DIKKAT"
+  "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-memur-alim-ilani": {
   "baslik": "Yıldız Teknik Üniversitesi 25 Sözleşmeli Memur Alım İlanı",
