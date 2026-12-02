@@ -1,6 +1,6 @@
 # Açık ilanlar — 02.12.2026
 
-Profil: E-E lisans · KPSS 2026. Toplam **8** uygun/kontrol edilecek ilan.
+Profil: E-E lisans · KPSS 2026. Toplam **9** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et 📍 **İçişleri Bak. 1170 Sözleşmeli Personel Alımı**
    Son başvuru: 11.12.2026 16:00 (9 gün kaldı) · başvuru 07.12'de açılıyor
@@ -76,6 +76,16 @@ Profil: E-E lisans · KPSS 2026. Toplam **8** uygun/kontrol edilecek ilan.
    • belge/sertifika: sertifika
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/cumhurbaskanligi-ssb-26-sozlesmeli-personel-alimi
+
+⚠️ Kontrol et  **Yurtdışı Türkler ve Akraba 11 Alan Uzmanı Alımı**
+   Son başvuru: 25.12.2026 18:00 (23 gün kaldı)
+   Unvanlar: Uzman
+   Yer: Ankara Yabancı dil Şart YDS veya eşdeğeri · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
+   • deneyim isteniyor: 2–3 yıl (bazı unvanlarda)
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: SGK dökümü
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/yurtdisi-turkler-ve-akraba-11-alan-uzmani-alimi
 
 ⚠️ Kontrol et  **Millî Savunma Bakanlığı 57 Kıdemli Memur Alım İlanı**
    Son başvuru: 31.12.2026 (29 gün kaldı)

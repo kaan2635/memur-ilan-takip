@@ -429,6 +429,53 @@
   }
  },
  {
+  "url": "https://www.memurjet.com/is-ilanlari/yurtdisi-turkler-ve-akraba-11-alan-uzmani-alimi",
+  "baslik": "Yurtdışı Türkler ve Akraba 11 Alan Uzmanı Alımı",
+  "unvanlar": [
+   "Uzman"
+  ],
+  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-251-yurtdisi-turkler-ve-akraba-topluluklar-baskanligi-11-sozlesmeli-alan-uzmani-alac-20261202",
+  "meta": "4/B Sözleşmeli · Yazılı sınav + Sözlü sınav · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2026-12-25",
+  "baslangic": "2026-12-02",
+  "son_saat": "18:00",
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "Yazılı sınav + Sözlü sınav",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Ankara Yabancı dil Şart YDS veya eşdeğeri",
+  "kadro": 11,
+  "ogrenim": [
+   "Lisans · Her alanda"
+  ],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   2,
+   3
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "herhangi bir lisans / bölüm kısıtı yok",
+   "uyarilar": [
+    "deneyim isteniyor: 2–3 yıl (bazı unvanlarda)",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
   "url": "https://www.memurjet.com/is-ilanlari/milli-savunma-bakanligi-57-kidemli-memur-alim-ilani",
   "baslik": "Millî Savunma Bakanlığı 57 Kıdemli Memur Alım İlanı",
   "unvanlar": [
