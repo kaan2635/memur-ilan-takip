@@ -1,4 +1,20 @@
 {
+ "https://www.memurjet.com/is-ilanlari/19-mayis-belediyesi-1-greyder-operatoru-alimi": {
+  "baslik": "19 Mayıs Belediyesi 1 Greyder Operatörü Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-03",
+  "son_basvuru": "2026-12-07",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/19-mayis-belediyesi-1-silindir-operatoru-alimi": {
+  "baslik": "19 Mayıs Belediyesi 1 Silindir Operatörü Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-03",
+  "son_basvuru": "2026-12-07",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/4-b": {
   "baslik": "4/B İş İlanları 2026",
   "bildirilen": false,
@@ -90,7 +106,7 @@
  "https://www.memurjet.com/is-ilanlari/adalet-bak-adli-tip-181-sozlesmeli-personel-alimi": {
   "baslik": "Adalet Bak. Adli Tıp 181 Sözleşmeli Personel Alımı",
   "bildirilen": true,
-  "hatirlatilan": false,
+  "hatirlatilan": true,
   "ilk_gorulme": "2026-11-20",
   "son_basvuru": "2026-12-06",
   "sonuc": "DIKKAT"
@@ -125,14 +141,6 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-11-01",
-  "sonuc": null
- },
- "https://www.memurjet.com/is-ilanlari/adana-atu-14-sozlesmeli-personel-memur-alim-ilani": {
-  "baslik": "Adana ATÜ 14 Sözleşmeli Personel Memur Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-04",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/adiyaman-universitesi-1-arastirma-gorevlisi-alim-ilani": {
@@ -751,6 +759,14 @@
   "son_basvuru": "2026-09-16",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/bandirma-onyedi-eylul-uni-16-ogretim-uyesi-alimi": {
+  "baslik": "Bandırma Onyedi Eylül Üni. 16 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-03",
+  "son_basvuru": "2026-12-17",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/bandirma-onyedi-eylul-uni-18-ogretim-uyesi-alimi": {
   "baslik": "Bandırma Onyedi Eylül Üni. 18 Öğretim Üyesi Alımı",
   "bildirilen": false,
@@ -765,6 +781,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-10-23",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/bandirma-onyedi-eylul-uni-3-ogretim-elemani-alimi": {
+  "baslik": "Bandırma Onyedi Eylül Üni. 3 Öğretim Elemanı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-03",
+  "son_basvuru": "2026-12-17",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/bandirma-onyedi-eylul-uni-7-destek-personeli-alimi": {
@@ -3039,6 +3063,22 @@
   "son_basvuru": "2026-11-16",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/izmir-konak-belediyesi-10-sofor-alimi": {
+  "baslik": "İzmir Konak Belediyesi 10 Şoför Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-03",
+  "son_basvuru": "2026-12-07",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/izmir-konak-belediyesi-40-beden-isci-alimi": {
+  "baslik": "İzmir Konak Belediyesi 40 Beden İşçi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-03",
+  "son_basvuru": "2026-12-07",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/izmir-yuksek-teknoloji-ens-9-ogretim-elemani-alimi": {
   "baslik": "İzmir Yüksek Teknoloji Ens. 9 Öğretim Elemanı Alımı",
   "bildirilen": false,
@@ -3414,6 +3454,14 @@
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-09-25",
   "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/karayollari-gn-mud-14-sozlesmeli-personel-alimi": {
+  "baslik": "Karayolları Gn. Müd. 14 Sözleşmeli Personel Alımı",
+  "bildirilen": true,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-03",
+  "son_basvuru": "2026-12-17",
+  "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/karsiyaka-belediye-6-memur-alimi": {
   "baslik": "Karşıyaka Belediye 6 Memur Alımı",
@@ -4477,6 +4525,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-10-12",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/on-dokuz-mayis-belediyesi-3-beden-isci-alimi": {
+  "baslik": "On Dokuz Mayıs Belediyesi 3 Beden İşçi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-03",
+  "son_basvuru": "2026-12-07",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/ondokuz-mayis-uni-21-surekli-isci-alimi": {
