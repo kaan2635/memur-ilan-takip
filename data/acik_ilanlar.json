@@ -210,6 +210,216 @@
   }
  },
  {
+  "url": "https://www.memurjet.com/is-ilanlari/polisevi-sube-mudurlugu-1-asci-yardimcisi-alimi",
+  "baslik": "Polisevi Şube Müdürlüğü 1 Aşçı Yardımcısı Alımı",
+  "unvanlar": [
+   "Aşçı Yardımcısı"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Sürekli işçi · Noter kurası + Sözlü sınav + Uygulamalı sınav · Online",
+  "son_basvuru": "2026-12-08",
+  "baslangic": "2026-12-04",
+  "son_saat": null,
+  "istihdam": "Sürekli işçi",
+  "sinav": "Noter kurası + Sözlü sınav + Uygulamalı sınav",
+  "basvuru_yolu": "Online",
+  "yer": "Manisa",
+  "kadro": 1,
+  "ogrenim": [
+   "İlköğretim · MEB onaylı Aşçı Yardımcısı veya Kalfalık belgesi",
+   "Lisans"
+  ],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   1
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "herhangi bir lisans / bölüm kısıtı yok",
+   "uyarilar": [
+    "deneyim isteniyor: 1 yıl",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/polisevi-sube-mudurlugu-2-yemekhane-servis-iscisi-alimi",
+  "baslik": "Polisevi Şube Müdürlüğü 2 Yemekhane Servis İşçisi Alımı",
+  "unvanlar": [
+   "Yemekhane servis işçisi"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Sürekli işçi · Noter kurası + Sözlü sınav + Uygulamalı sınav · Online",
+  "son_basvuru": "2026-12-08",
+  "baslangic": "2026-12-04",
+  "son_saat": null,
+  "istihdam": "Sürekli işçi",
+  "sinav": "Noter kurası + Sözlü sınav + Uygulamalı sınav",
+  "basvuru_yolu": "Online",
+  "yer": "Manisa",
+  "kadro": 2,
+  "ogrenim": [
+   "İlköğretim",
+   "Lisans"
+  ],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "herhangi bir lisans / bölüm kısıtı yok",
+   "uyarilar": [
+    "belge/sertifika: SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/polisevi-sube-mudurlugu-4-servis-elemani-alimi",
+  "baslik": "Polisevi Şube Müdürlüğü 4 Servis Elemanı Alımı",
+  "unvanlar": [
+   "Servis Elemanı (Garson)"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Sürekli işçi · Noter kurası + Sözlü sınav + Uygulamalı sınav · Online",
+  "son_basvuru": "2026-12-08",
+  "baslangic": "2026-12-04",
+  "son_saat": null,
+  "istihdam": "Sürekli işçi",
+  "sinav": "Noter kurası + Sözlü sınav + Uygulamalı sınav",
+  "basvuru_yolu": "Online",
+  "yer": "Manisa",
+  "kadro": 4,
+  "ogrenim": [
+   "İlköğretim",
+   "Lisans"
+  ],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "herhangi bir lisans / bölüm kısıtı yok",
+   "uyarilar": [
+    "belge/sertifika: SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/doga-koruma-ve-milli-406-sozlesmeli-personel-alimi",
+  "baslik": "Doğa Koruma ve Milli 406 Sözleşmeli Personel Alımı",
+  "unvanlar": [
+   "Destek Personeli (Temizlik Görevlisi)",
+   "Destek Personeli (Şoför)",
+   "Destek Personeli (Aşçı)",
+   "Gıda Mühendisi",
+   "Gıda Teknolojisi Teknikeri",
+   "Bilgisayar Teknikeri",
+   "Avukat",
+   "Biyolog",
+   "Elektrik-Elektronik Teknikeri",
+   "Harita Mühendisi",
+   "Harita Teknikeri",
+   "Koruma ve Güvenlik Görevlisi",
+   "Makine Teknisyeni",
+   "Mühendis (Bilgisayar)",
+   "Mühendis (Elektrik-Elektronik)",
+   "Mühendis (İnşaat)",
+   "Mühendis (Makine)",
+   "Mühendis (Orman Endüstri)",
+   "Mühendis (Orman)",
+   "Orman Muhafaza Memuru",
+   "Su Ürünleri Mühendisi",
+   "Tekniker (Av ve Yaban Hayatı)",
+   "Teknisyen (Elektrik-Elektronik)",
+   "Tesisat ve İklimlendirme Teknisyeni",
+   "Veteriner Hekim"
+  ],
+  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-825-doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak-20261204",
+  "meta": "4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2026-12-13",
+  "baslangic": "2026-12-04",
+  "son_saat": "23:59",
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Türkiye geneli",
+  "kadro": 406,
+  "ogrenim": [],
+  "kpss_turleri": [
+   3,
+   93,
+   94
+  ],
+  "kpss_asgari": {
+   "94": 50.0
+  },
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   1
+  ],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [
+   "sürücü belgesi",
+   "sertifika",
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
+    "asgari puan: P94≥50",
+    "deneyim isteniyor: 1 yıl",
+    "belge/sertifika: sürücü belgesi, sertifika, SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
   "url": "https://www.memurjet.com/is-ilanlari/turk-alman-uni-5-sozlesmeli-bilisim-personeli-alimi",
   "baslik": "Türk-Alman Üni. 5 Sözleşmeli Bilişim Personeli Alımı",
   "unvanlar": [
@@ -471,6 +681,62 @@
     "deneyim isteniyor: 5 yıl",
     "YDS/yabancı dil belgesi geçiyor",
     "belge/sertifika: sertifika"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/selcuk-universitesi-18-sozlesmeli-personel-alimi",
+  "baslik": "Selçuk Üniversitesi 18 Sözleşmeli Personel Alımı",
+  "unvanlar": [
+   "Hemşire",
+   "Diyetisyen",
+   "Diş Protez Teknikeri",
+   "Destek Personeli",
+   "Destek Personeli (Temizlik Görevlisi)"
+  ],
+  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-515-selcuk-universitesi-18-sozlesmeli-personel-alacak-20261204",
+  "meta": "4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2026-12-21",
+  "baslangic": "2026-12-04",
+  "son_saat": "13:00",
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Konya",
+  "kadro": 18,
+  "ogrenim": [],
+  "kpss_turleri": [
+   3,
+   93,
+   94
+  ],
+  "kpss_asgari": {
+   "94": 60.0,
+   "3": 60.0,
+   "93": 60.0
+  },
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": 35,
+  "yds": false,
+  "belgeler": [
+   "sertifika",
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
+    "asgari puan: P94≥60, P3≥60, P93≥60",
+    "yaş sınırı: 35",
+    "belge/sertifika: sertifika, SGK dökümü"
    ],
    "oncelikli": false
   }
