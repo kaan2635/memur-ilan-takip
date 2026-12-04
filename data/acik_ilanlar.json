@@ -344,7 +344,7 @@
  },
  {
   "url": "https://www.memurjet.com/is-ilanlari/doga-koruma-ve-milli-406-sozlesmeli-personel-alimi",
-  "baslik": "Doğa Koruma ve Milli 406 Sözleşmeli Personel Alımı",
+  "baslik": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alımı",
   "unvanlar": [
    "Destek Personeli (Temizlik Görevlisi)",
    "Destek Personeli (Şoför)",
@@ -832,6 +832,55 @@
     "deneyim isteniyor: 3 yıl",
     "YDS/yabancı dil belgesi geçiyor",
     "belge/sertifika: SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/ankara-kalkinma-ajansi-2-sozlesmeli-personel-alimi",
+  "baslik": "Ankara Kalkınma Ajansı 2 Sözleşmeli Personel Alımı",
+  "unvanlar": [
+   "Uzman",
+   "Destek Personeli"
+  ],
+  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-A1006-ankara-kalkinma-ajansi-2-surekli-isci-alacak-20261225",
+  "meta": "Sürekli işçi · Sözlü sınav + Dosya değerlendirme · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2027-01-11",
+  "baslangic": "2026-12-25",
+  "son_saat": null,
+  "istihdam": "Sürekli işçi",
+  "sinav": "Sözlü sınav + Dosya değerlendirme",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Ankara",
+  "kadro": 2,
+  "ogrenim": [
+   "Lisans · Uzman için: İstatistik, Ekonometri, İşletme, İktisat, Ekonomi, Maliye, Sosyoloji vb. | Destek Personeli için: Görsel İletişim Tasarımı, Grafik Tasarımı, İletişim, Medya, Fotoğraf vb.",
+   "Yüksek lisans · Her bölümden",
+   "Doktora · Her bölümden"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sertifika",
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "herhangi bir lisans / bölüm kısıtı yok",
+   "uyarilar": [
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sertifika, SGK dökümü"
    ],
    "oncelikli": false
   }

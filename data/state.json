@@ -471,6 +471,14 @@
   "son_basvuru": "2026-11-09",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/ankara-kalkinma-ajansi-2-sozlesmeli-personel-alimi": {
+  "baslik": "Ankara Kalkınma Ajansı 2 Sözleşmeli Personel Alımı",
+  "bildirilen": true,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-05",
+  "son_basvuru": "2027-01-11",
+  "sonuc": "DIKKAT"
+ },
  "https://www.memurjet.com/is-ilanlari/ankara-muzik-guzel-sanatlar-uni-5-ogretim-uyesi-alimi": {
   "baslik": "Ankara Müzik Güzel Sanatlar Üni. 5 Öğretim Üyesi Alımı",
   "bildirilen": false,
@@ -1656,7 +1664,7 @@
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/doga-koruma-ve-milli-406-sozlesmeli-personel-alimi": {
-  "baslik": "Doğa Koruma ve Milli 406 Sözleşmeli Personel Alımı",
+  "baslik": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alımı",
   "bildirilen": true,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-04",
@@ -1941,6 +1949,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-27",
   "son_basvuru": "2026-11-27",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/emniyet-genel-mudurlugu-1-sozlesmeli-ucak-pilotu-alimi": {
+  "baslik": "Emniyet Genel Müdürlüğü 1 Sözleşmeli Uçak Pilotu Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-05",
+  "son_basvuru": "2026-12-18",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/emniyet-genel-mudurlugu-2-oto-bakim-onarimcisi-alimi": {
@@ -2925,6 +2941,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-20",
   "son_basvuru": "2026-12-04",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/istanbul-uni-cerrahpasa-59-sozlesmeli-personel-alimi": {
+  "baslik": "İstanbul Üni.-Cerrahpaşa 59 Sözleşmeli Personel Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-05",
+  "son_basvuru": "2026-12-22",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/istanbul-universitesi-22-ogretim-uyesi-alimi": {
@@ -4778,7 +4802,7 @@
  "https://www.memurjet.com/is-ilanlari/polisevi-sube-mudurlugu-1-asci-yardimcisi-alimi": {
   "baslik": "Polisevi Şube Müdürlüğü 1 Aşçı Yardımcısı Alımı",
   "bildirilen": true,
-  "hatirlatilan": false,
+  "hatirlatilan": true,
   "ilk_gorulme": "2026-12-04",
   "son_basvuru": "2026-12-08",
   "sonuc": "DIKKAT"
@@ -4810,7 +4834,7 @@
  "https://www.memurjet.com/is-ilanlari/polisevi-sube-mudurlugu-2-yemekhane-servis-iscisi-alimi": {
   "baslik": "Polisevi Şube Müdürlüğü 2 Yemekhane Servis İşçisi Alımı",
   "bildirilen": true,
-  "hatirlatilan": false,
+  "hatirlatilan": true,
   "ilk_gorulme": "2026-12-04",
   "son_basvuru": "2026-12-08",
   "sonuc": "DIKKAT"
@@ -4826,7 +4850,7 @@
  "https://www.memurjet.com/is-ilanlari/polisevi-sube-mudurlugu-4-servis-elemani-alimi": {
   "baslik": "Polisevi Şube Müdürlüğü 4 Servis Elemanı Alımı",
   "bildirilen": true,
-  "hatirlatilan": false,
+  "hatirlatilan": true,
   "ilk_gorulme": "2026-12-04",
   "son_basvuru": "2026-12-08",
   "sonuc": "DIKKAT"
@@ -5261,14 +5285,6 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-10-09",
-  "sonuc": null
- },
- "https://www.memurjet.com/is-ilanlari/siirt-universitesi-22-sozlesmeli-personel-memur-alim-ilani": {
-  "baslik": "Siirt Üniversitesi 22 Sözleşmeli Personel Memur Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-06",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/siirt-universitesi-52-ogretim-uyesi-alim-ilani": {
@@ -6247,22 +6263,6 @@
   "son_basvuru": "2026-12-01",
   "sonuc": null
  },
- "https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-memur-alim-ilani": {
-  "baslik": "Yıldız Teknik Üniversitesi 25 Sözleşmeli Memur Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-06",
-  "sonuc": null
- },
- "https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-personel-alim-ilani": {
-  "baslik": "Yıldız Teknik Üniversitesi 25 Sözleşmeli Personel Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-06",
-  "sonuc": null
- },
  "https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-28-ogretim-uyesi-alim-ilani": {
   "baslik": "Yıldız Teknik Üniversitesi 28 Öğretim Üyesi Alım İlanı",
   "bildirilen": false,
@@ -6358,6 +6358,14 @@
   "ilk_gorulme": "2026-11-04",
   "son_basvuru": "2026-12-14",
   "sonuc": "DIKKAT"
+ },
+ "https://www.memurjet.com/is-ilanlari/zeytinburnu-belediye-baskanligi-30-zabita-memuru-alimi": {
+  "baslik": "Zeytinburnu Belediye Başkanlığı 30 Zabıta Memuru Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-05",
+  "son_basvuru": "2027-01-13",
+  "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/zonguldak-bulent-ecevit-uni-1-profesor-alim-ilani": {
   "baslik": "Zonguldak Bülent Ecevit Üni. 1 Profesör Alım İlanı",
