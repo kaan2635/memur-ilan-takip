@@ -127,6 +127,14 @@
   "son_basvuru": null,
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/adana-alparslan-turkes-uni-16-ogretim-uyesi-alimi": {
+  "baslik": "Adana Alparslan Türkeş Üni. 16 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-06",
+  "son_basvuru": "2026-12-20",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/adana-alparslan-turkes-uni-25-ogretim-elemani-alim-ilani": {
   "baslik": "Adana Alparslan Türkeş Üni. 25 Öğretim Elemanı Alım İlanı",
   "bildirilen": false,
@@ -181,14 +189,6 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-09-13",
-  "sonuc": null
- },
- "https://www.memurjet.com/is-ilanlari/adnan-menderes-universitesi-41-sozlesmeli-memur-alim-ilani": {
-  "baslik": "Adnan Menderes Üniversitesi 41 Sözleşmeli Memur Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-07",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/afet-ve-acil-durum-yonetimi-7-denetci-yardimcisi-alimi": {
@@ -869,14 +869,6 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-10-31",
-  "sonuc": null
- },
- "https://www.memurjet.com/is-ilanlari/batman-universitesi-1-isci-alim-ilani": {
-  "baslik": "Batman Üniversitesi 1 İşçi Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-07",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/batman-universitesi-13-ogretim-uyesi-alim-ilani": {
@@ -2447,14 +2439,6 @@
   "son_basvuru": "2026-08-17",
   "sonuc": null
  },
- "https://www.memurjet.com/is-ilanlari/giresun-universitesi-2-tarim-isci-alim-ilani": {
-  "baslik": "Giresun Üniversitesi 2 Tarım İşçi Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-07",
-  "sonuc": null
- },
  "https://www.memurjet.com/is-ilanlari/giresun-universitesi-21-ogretim-uyesi-alim-ilani": {
   "baslik": "Giresun Üniversitesi 21 Öğretim Üyesi Alım İlanı",
   "bildirilen": false,
@@ -3037,22 +3021,6 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-10-02",
-  "sonuc": null
- },
- "https://www.memurjet.com/is-ilanlari/izmir-demokrasi-universitesi-10-memur-alim-ilani": {
-  "baslik": "İzmir Demokrasi Üniversitesi 10 Memur Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-07",
-  "sonuc": null
- },
- "https://www.memurjet.com/is-ilanlari/izmir-demokrasi-universitesi-10-sozlesmeli-memur-alim-ilani": {
-  "baslik": "İzmir Demokrasi Üniversitesi 10 Sözleşmeli Memur Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-07",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/izmir-demokrasi-universitesi-2-ogretim-elemani-alimi": {
@@ -5173,14 +5141,6 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-08-31",
-  "sonuc": null
- },
- "https://www.memurjet.com/is-ilanlari/sanayi-ve-teknoloji-bakanligi-23-uzman-yrd-alim-ilani": {
-  "baslik": "Sanayi ve Teknoloji Bakanlığı 23 Uzman Yrd. Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-07",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/saray-belediye-6-memur-alim-ilani": {
