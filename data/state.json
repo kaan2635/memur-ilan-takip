@@ -109,7 +109,7 @@
   "hatirlatilan": true,
   "ilk_gorulme": "2026-11-20",
   "son_basvuru": "2026-12-06",
-  "sonuc": "DIKKAT"
+  "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/adalet-bakanligi-150-icra-mudur-alimi": {
   "baslik": "Adalet Bakanlığı 150 İcra Müdür Alımı",
@@ -293,6 +293,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-16",
   "son_basvuru": "2026-11-20",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/akdeniz-universitesi-20-ogretim-uyesi-alimi": {
+  "baslik": "Akdeniz Üniversitesi 20 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-07",
+  "son_basvuru": "2026-12-21",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/akdeniz-universitesi-261-sozlesmeli-personel-alim-ilani": {
@@ -2303,12 +2311,28 @@
   "son_basvuru": "2026-10-12",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/gebze-teknik-universitesi-4-arastirma-gorevlisi-alimi": {
+  "baslik": "Gebze Teknik Üniversitesi 4 Araştırma Görevlisi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-07",
+  "son_basvuru": "2026-12-21",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/gebze-teknik-universitesi-4-ogretim-elemani-alimi": {
   "baslik": "Gebze Teknik Üniversitesi 4 Öğretim Elemanı Alımı",
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-16",
   "son_basvuru": "2026-11-30",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/gebze-teknik-universitesi-5-ogretim-uyesi-alimi": {
+  "baslik": "Gebze Teknik Üniversitesi 5 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-07",
+  "son_basvuru": "2026-12-21",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/gelir-idaresi-40-devlet-gelir-uzman-yardimcisi-alimi": {
@@ -3469,6 +3493,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-16",
   "son_basvuru": "2026-11-20",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/karayollari-genel-mudurlugu-2-mufettis-yardimcisi-alimi": {
+  "baslik": "Karayolları Genel Müdürlüğü 2 Müfettiş Yardımcısı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-07",
+  "son_basvuru": "2026-12-18",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/karayollari-genel-mudurlugu-50-duz-isci-alim-ilani": {
