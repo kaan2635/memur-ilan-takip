@@ -1,6 +1,6 @@
 # Açık ilanlar — 08.12.2026
 
-Profil: E-E lisans · KPSS 2026. Toplam **15** uygun/kontrol edilecek ilan.
+Profil: E-E lisans · KPSS 2026. Toplam **16** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et 📍 **İçişleri Bak. 1170 Sözleşmeli Personel Alımı**
    Son başvuru: 11.12.2026 16:00 (3 gün kaldı)
@@ -13,6 +13,14 @@ Profil: E-E lisans · KPSS 2026. Toplam **15** uygun/kontrol edilecek ilan.
    • belge/sertifika: sürücü belgesi, sertifika, SGK dökümü
    Başvuru: e-Devlet
    https://www.memurjet.com/is-ilanlari/icisleri-bak-1170-sozlesmeli-personel-alimi
+
+✅ Uygun  **Kültür ve Turizm Bak. 6 Sözleşmeli Restoratör Alımı**
+   Son başvuru: 30.12.2026 (22 gün kaldı) · başvuru 16.12'de açılıyor
+   Unvanlar: Restoratör
+   Yer: Ankara, Muğla · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
+   • belge/sertifika: SGK dökümü
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/kultur-ve-turizm-bak-6-sozlesmeli-restorator-alimi
 
 ⚠️ Kontrol et  **Polisevi Şube Müdürlüğü 1 Aşçı Yardımcısı Alımı**
    Son başvuru: 08.12.2026 (bugün)
