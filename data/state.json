@@ -383,6 +383,14 @@
   "son_basvuru": "2026-12-25",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/alanya-alaaddin-keykubat-23-sozlesmeli-personel-alimi": {
+  "baslik": "Alanya Alaaddin Keykubat 23 Sözleşmeli Personel Alımı",
+  "bildirilen": true,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-08",
+  "son_basvuru": "2026-12-22",
+  "sonuc": "DIKKAT"
+ },
  "https://www.memurjet.com/is-ilanlari/alanya-alaaddin-keykubat-uni-14-ogretim-elemani-alimi": {
   "baslik": "Alanya Alaaddin Keykubat Üni. 14 Öğretim Elemanı Alımı",
   "bildirilen": false,
@@ -501,6 +509,30 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-09",
   "son_basvuru": "2026-11-23",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/ankara-polis-moral-egitim-2-asci-yardimcisi-alimi": {
+  "baslik": "Ankara Polis Moral Eğitim 2 Aşçı Yardımcısı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-08",
+  "son_basvuru": "2026-12-14",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/ankara-polis-moral-egitim-2-temizlik-gorevlisi-alimi": {
+  "baslik": "Ankara Polis Moral Eğitim 2 Temizlik Görevlisi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-08",
+  "son_basvuru": "2026-12-14",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/ankara-polis-moral-egitim-merkez-mud-1-pastaci-alimi": {
+  "baslik": "Ankara Polis Moral Eğitim Merkez Müd. 1 Pastacı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-08",
+  "son_basvuru": "2026-12-14",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/ankara-sosyal-bilimler-uni-19-ogretim-uyesi-alimi": {
@@ -1247,6 +1279,14 @@
   "son_basvuru": "2026-11-27",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/bursa-teknik-universitesi-11-ogretim-uyesi-alimi": {
+  "baslik": "Bursa Teknik Üniversitesi 11 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-08",
+  "son_basvuru": "2026-12-22",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/bursa-teknik-universitesi-12-sozlesmeli-personel-alim-ilani": {
   "baslik": "Bursa Teknik Üniversitesi 12 Sözleşmeli Personel Alım İlanı",
   "bildirilen": false,
@@ -1261,6 +1301,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-09-17",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/bursa-teknik-universitesi-3-arastirma-gorevlisi-alimi": {
+  "baslik": "Bursa Teknik Üniversitesi 3 Araştırma Görevlisi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-08",
+  "son_basvuru": "2026-12-22",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/bursa-teknik-universitesi-6-arastirma-gorevlisi-alim-ilani": {
@@ -1837,6 +1885,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-07",
   "son_basvuru": "2026-12-11",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/dsi-53-sube-mud-3-beden-iscisi-engelli-alimi": {
+  "baslik": "DSİ 53. Şube Müd. 3 Beden İşçisi Engelli Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-08",
+  "son_basvuru": "2026-12-14",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/dsi-genel-mudurlugu-4-beden-isci-alimi": {
@@ -2754,7 +2810,7 @@
  "https://www.memurjet.com/is-ilanlari/icisleri-bak-1170-sozlesmeli-personel-alimi": {
   "baslik": "İçişleri Bak. 1170 Sözleşmeli Personel Alımı",
   "bildirilen": true,
-  "hatirlatilan": false,
+  "hatirlatilan": true,
   "ilk_gorulme": "2026-11-23",
   "son_basvuru": "2026-12-11",
   "sonuc": "DIKKAT"
@@ -5493,6 +5549,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-22",
   "son_basvuru": "2026-08-10",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/sivas-bilim-ve-teknoloji-universitesi-2-teknisyen-alimi": {
+  "baslik": "Sivas Bilim ve Teknoloji Üniversitesi 2 Teknisyen Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-08",
+  "son_basvuru": "2026-12-22",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/sivas-bilim-ve-teknoloji-universitesi-9-personel-alim-ilani": {
