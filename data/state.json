@@ -2295,22 +2295,6 @@
   "son_basvuru": "2026-11-06",
   "sonuc": "DIKKAT"
  },
- "https://www.memurjet.com/is-ilanlari/gazi-universitesi-5-sozlesmeli-bilisim-personeli-alim-ilani": {
-  "baslik": "Gazi Üniversitesi 5 Sözleşmeli Bilişim Personeli Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-10",
-  "sonuc": null
- },
- "https://www.memurjet.com/is-ilanlari/gazi-universitesi-59-sozlesmeli-personel-memur-alim-ilani": {
-  "baslik": "Gazi Üniversitesi 59 Sözleşmeli Personel Memur Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-10",
-  "sonuc": null
- },
  "https://www.memurjet.com/is-ilanlari/gazi-universitesi-87-ogretim-uyesi-alimi": {
   "baslik": "Gazi Üniversitesi 87 Öğretim Üyesi Alımı",
   "bildirilen": false,
@@ -2853,14 +2837,6 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-10-13",
-  "sonuc": null
- },
- "https://www.memurjet.com/is-ilanlari/iklim-degisikligi-baskanligi-1-destek-memur-alim-ilani": {
-  "baslik": "İklim Değişikliği Başkanlığı 1 Destek Memur Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-10",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/imamoglu-belediyesi-1-insaat-iscisi-alimi": {
@@ -4933,7 +4909,7 @@
   "hatirlatilan": true,
   "ilk_gorulme": "2026-12-04",
   "son_basvuru": "2026-12-08",
-  "sonuc": "DIKKAT"
+  "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/polisevi-sube-mudurlugu-1-bahce-bakim-elemani-alimi": {
   "baslik": "Polisevi Şube Müdürlüğü 1 Bahçe Bakım Elemanı Alımı",
@@ -4981,7 +4957,7 @@
   "hatirlatilan": true,
   "ilk_gorulme": "2026-12-04",
   "son_basvuru": "2026-12-08",
-  "sonuc": "DIKKAT"
+  "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/posof-belediye-baskanligi-1-teknisyen-alimi": {
   "baslik": "Posof Belediye Başkanlığı 1 Teknisyen Alımı",
@@ -5557,14 +5533,6 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-10-12",
-  "sonuc": null
- },
- "https://www.memurjet.com/is-ilanlari/sivas-bilim-ve-teknoloji-universitesi-2-memur-alim-ilani": {
-  "baslik": "Sivas Bilim ve Teknoloji Üniversitesi 2 Memur Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-10",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/sivas-bilim-ve-teknoloji-universitesi-2-teknisyen-alimi": {
@@ -6493,14 +6461,6 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-23",
   "son_basvuru": "2026-12-11",
-  "sonuc": null
- },
- "https://www.memurjet.com/is-ilanlari/yozgat-bozok-universitesi-72-personel-memur-alim-ilani": {
-  "baslik": "Yozgat Bozok Üniversitesi 72 Personel Memur Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-10",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/ytb-15-uzman-yardimcisi-alimi": {
