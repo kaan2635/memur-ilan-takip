@@ -399,12 +399,28 @@
   "son_basvuru": "2026-10-13",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/alanya-alaaddin-keykubat-uni-16-ogretim-uyesi-alimi": {
+  "baslik": "Alanya Alaaddin Keykubat Üni. 16 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-10",
+  "son_basvuru": "2026-12-24",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/alanya-alaaddin-keykubat-uni-20-ogretim-uyesi-alimi": {
   "baslik": "Alanya Alaaddin Keykubat Üni. 20 Öğretim Üyesi Alımı",
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-10-13",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/alanya-aladdin-keykubat-uni-3-ogretim-personeli-alimi": {
+  "baslik": "Alanya Aladdın Keykubat Üni. 3 Öğretim Personeli Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-10",
+  "son_basvuru": "2026-12-24",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/amasya-universitesi-13-ogretim-uyesi-alim-ilani": {
@@ -1327,6 +1343,14 @@
   "son_basvuru": "2026-09-17",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/bursa-teknik-universitesi-2-destek-personeli-alimi": {
+  "baslik": "Bursa Teknik Üniversitesi 2 Destek Personeli Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-10",
+  "son_basvuru": "2026-12-28",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/bursa-teknik-universitesi-3-arastirma-gorevlisi-alimi": {
   "baslik": "Bursa Teknik Üniversitesi 3 Araştırma Görevlisi Alımı",
   "bildirilen": false,
@@ -1754,7 +1778,7 @@
  "https://www.memurjet.com/is-ilanlari/doga-koruma-ve-milli-406-sozlesmeli-personel-alimi": {
   "baslik": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alımı",
   "bildirilen": true,
-  "hatirlatilan": false,
+  "hatirlatilan": true,
   "ilk_gorulme": "2026-12-04",
   "son_basvuru": "2026-12-13",
   "sonuc": "DIKKAT"
@@ -5533,6 +5557,22 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-22",
   "son_basvuru": "2026-08-28",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/sinop-universitesi-7-ogretim-elemani-alimi": {
+  "baslik": "Sinop Üniversitesi 7 Öğretim Elemanı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-10",
+  "son_basvuru": "2026-12-24",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/sinop-universitesi-7-ogretim-uyesi-alimi": {
+  "baslik": "Sinop Üniversitesi 7 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-10",
+  "son_basvuru": "2026-12-24",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/sirnak-universitesi-1-profesor-alimi": {
