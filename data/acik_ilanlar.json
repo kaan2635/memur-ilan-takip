@@ -333,6 +333,45 @@
   }
  },
  {
+  "url": "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-1-izgara-ustasi-alimi",
+  "baslik": "Polisevi Müdürlüğü 1 Izgara Ustası Alımı",
+  "unvanlar": [
+   "Izgara Ustası"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Sürekli işçi · Noter kurası + Sözlü sınav · Online",
+  "son_basvuru": "2026-12-15",
+  "baslangic": "2026-12-11",
+  "son_saat": null,
+  "istihdam": "Sürekli işçi",
+  "sinav": "Noter kurası + Sözlü sınav",
+  "basvuru_yolu": "Online",
+  "yer": "Hakkari",
+  "kadro": 1,
+  "ogrenim": [
+   "ilkokul",
+   "Lisans"
+  ],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "herhangi bir lisans / bölüm kısıtı yok",
+   "uyarilar": [],
+   "oncelikli": false
+  }
+ },
+ {
   "url": "https://www.memurjet.com/is-ilanlari/karayollari-gn-mud-14-sozlesmeli-personel-alimi",
   "baslik": "Karayolları Gn. Müd. 14 Sözleşmeli Personel Alımı",
   "unvanlar": [],

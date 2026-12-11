@@ -1167,6 +1167,14 @@
   "son_basvuru": "2026-09-04",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/bogazici-universitesi-5-ogretim-uyesi-alimi": {
+  "baslik": "Boğaziçi Üniversitesi 5 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-25",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/bogazici-universitesi-5-ogretim-uyesi-memur-alim-ilani": {
   "baslik": "Boğaziçi Üniversitesi 5 Öğretim Üyesi Memur Alım İlanı",
   "bildirilen": false,
@@ -2391,14 +2399,6 @@
   "son_basvuru": "2026-11-17",
   "sonuc": null
  },
- "https://www.memurjet.com/is-ilanlari/gaziantep-universitesi-115-sozlesmeli-personel-alim-ilani": {
-  "baslik": "Gaziantep Üniversitesi 115 Sözleşmeli Personel Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-12",
-  "sonuc": null
- },
  "https://www.memurjet.com/is-ilanlari/gaziantep-universitesi-3-ogretim-elemani-alim-ilani": {
   "baslik": "Gaziantep Üniversitesi 3 Öğretim Elemanı Alım İlanı",
   "bildirilen": false,
@@ -2677,14 +2677,6 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-06",
   "son_basvuru": "2026-11-20",
-  "sonuc": null
- },
- "https://www.memurjet.com/is-ilanlari/gumushane-universitesi-2-teknisyen-alim-ilani": {
-  "baslik": "Gümüşhane Üniversitesi 2 Teknisyen Alım İlanı",
-  "bildirilen": false,
-  "hatirlatilan": false,
-  "ilk_gorulme": "2026-10-22",
-  "son_basvuru": "2026-08-12",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/gumushane-universitesi-20-ogretim-uyesi-alimi": {
@@ -4999,6 +4991,150 @@
   "son_basvuru": "2026-08-13",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-1-asci-alimi": {
+  "baslik": "Polisevi Müdürlüğü 1 Aşçı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-1-ascibasi-alimi": {
+  "baslik": "Polisevi Müdürlüğü 1 Aşçıbaşı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-1-bulasikci-alimi": {
+  "baslik": "Polisevi Müdürlüğü 1 Bulaşıkçı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-1-firinci-alimi": {
+  "baslik": "Polisevi Müdürlüğü 1 Fırıncı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-1-izgara-ustasi-alimi": {
+  "baslik": "Polisevi Müdürlüğü 1 Izgara Ustası Alımı",
+  "bildirilen": true,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": "DIKKAT"
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-1-servis-elemani-alimi": {
+  "baslik": "Polisevi Müdürlüğü 1 Servis Elemanı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-1-tatli-ustasi-alimi": {
+  "baslik": "Polisevi Müdürlüğü 1 Tatlı Ustası Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-1-teknik-servis-elemani-alimi": {
+  "baslik": "Polisevi Müdürlüğü 1 Teknik Servis Elemanı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-2-asci-yardimcisi-alimi": {
+  "baslik": "Polisevi Müdürlüğü 2 Aşçı Yardımcısı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-2-servis-elemani-alimi": {
+  "baslik": "Polisevi Müdürlüğü 2 Servis Elemanı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-2-temizlik-gorevlisi-alimi": {
+  "baslik": "Polisevi Müdürlüğü 2 Temizlik Görevlisi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-3-asci-yardimcisi-alimi": {
+  "baslik": "Polisevi Müdürlüğü 3 Aşçı Yardımcısı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-4-asci-yardimcisi-alimi": {
+  "baslik": "Polisevi Müdürlüğü 4 Aşçı Yardımcısı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-4-bulasikci-alimi": {
+  "baslik": "Polisevi Müdürlüğü 4 Bulaşıkçı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-4-temizlik-gorevlisi-alimi": {
+  "baslik": "Polisevi Müdürlüğü 4 Temizlik Görevlisi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-5-bulasikci-alimi": {
+  "baslik": "Polisevi Müdürlüğü 5 Bulaşıkçı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-6-asci-yardimcisi-alimi": {
+  "baslik": "Polisevi Müdürlüğü 6 Aşçı Yardımcısı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-6-servis-elemani-alimi": {
+  "baslik": "Polisevi Müdürlüğü 6 Servis Elemanı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/polisevi-sube-mudurlugu-1-asci-yardimcisi-alimi": {
   "baslik": "Polisevi Şube Müdürlüğü 1 Aşçı Yardımcısı Alımı",
   "bildirilen": true,
@@ -5839,12 +5975,76 @@
   "son_basvuru": "2026-12-31",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bak-1-asci-alimi": {
+  "baslik": "Tarım ve Orman Bak. 1 Aşçı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bakanligi-1-bulasikci-alimi": {
+  "baslik": "Tarım ve Orman Bakanlığı 1 Bulaşıkçı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bakanligi-1-erkek-berberi-alimi": {
+  "baslik": "Tarım ve Orman Bakanlığı 1 Erkek Berberi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bakanligi-1-kadin-kuaforu-alimi": {
+  "baslik": "Tarım ve Orman Bakanlığı 1 Kadın Kuaförü Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bakanligi-1-pide-ustasi-alimi": {
+  "baslik": "Tarım ve Orman Bakanlığı 1 Pide Ustası Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bakanligi-1-servis-elemani-alimi": {
+  "baslik": "Tarım ve Orman Bakanlığı 1 Servis Elemanı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bakanligi-1874-sozlesmeli-memur-alim-ilani": {
   "baslik": "Tarım ve Orman Bakanlığı 1874 Sözleşmeli Memur Alım İlanı",
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": null,
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bakanligi-3-barista-alimi": {
+  "baslik": "Tarım ve Orman Bakanlığı 3 Barista Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-bakanligi-4-temizlik-gorevlisi-alimi": {
+  "baslik": "Tarım ve Orman Bakanlığı 4 Temizlik Görevlisi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-11",
+  "son_basvuru": "2026-12-15",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/tarsus-universitesi-1-ogretim-gorevlisi-alimi": {
@@ -6130,7 +6330,7 @@
  "https://www.memurjet.com/is-ilanlari/turk-alman-uni-5-sozlesmeli-bilisim-personeli-alimi": {
   "baslik": "Türk-Alman Üni. 5 Sözleşmeli Bilişim Personeli Alımı",
   "bildirilen": true,
-  "hatirlatilan": false,
+  "hatirlatilan": true,
   "ilk_gorulme": "2026-11-25",
   "son_basvuru": "2026-12-14",
   "sonuc": "DIKKAT"
@@ -6626,7 +6826,7 @@
  "https://www.memurjet.com/is-ilanlari/zafer-kalkinma-ajansi-2-uzman-personel-alimi": {
   "baslik": "Zafer Kalkınma Ajansı 2 Uzman Personel Alımı",
   "bildirilen": true,
-  "hatirlatilan": false,
+  "hatirlatilan": true,
   "ilk_gorulme": "2026-11-04",
   "son_basvuru": "2026-12-14",
   "sonuc": "DIKKAT"
