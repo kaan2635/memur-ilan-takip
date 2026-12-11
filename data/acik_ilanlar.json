@@ -1,95 +1,5 @@
 [
  {
-  "url": "https://www.memurjet.com/is-ilanlari/icisleri-bak-1170-sozlesmeli-personel-alimi",
-  "baslik": "İçişleri Bak. 1170 Sözleşmeli Personel Alımı",
-  "unvanlar": [
-   "Arşiv Uzmanı",
-   "Avukat",
-   "Programcı",
-   "Mimar",
-   "Mühendis (Elektrik-Elektronik)",
-   "Mühendis (Makine)",
-   "Büro Personeli",
-   "Çağrı Karşılama Personeli",
-   "Destek Personeli (Aşçı-Aşçı Yardımcısı)",
-   "Destek Personeli (Aşçı-Kasap)",
-   "Destek Personeli (Aşçı-Kebap Ustası)",
-   "Destek Personeli (Aşçı-Pide Ustası)",
-   "Destek Personeli (Aşçı-Tatlı Ustası)",
-   "Destek Personeli (Aşçı)",
-   "Destek Personeli (Bahçıvan)",
-   "Destek Personeli (Boyacı-Badanacı)",
-   "Destek Personeli (Bulaşıkçı)",
-   "Destek Personeli (Garson)",
-   "Destek Personeli (Kaloriferci)",
-   "Destek Personeli (Şoför)",
-   "Destek Personeli (Taş Ustası)",
-   "Destek Personeli (Temizlik Görevlisi)",
-   "Diğer Teknik Hizmet Personeli (Grafiker)",
-   "Diğer Teknik Hizmet Personeli (İstatistikçi)",
-   "Koruma ve Güvenlik Görevlisi (Silahlı)",
-   "Mühendis (Bilgisayar)",
-   "Mühendis (Çevre)",
-   "Mühendis (İnşaat)",
-   "Mühendis (Maden)",
-   "Psikolog",
-   "Tekniker (Elektrik-Elektronik)",
-   "Tekniker (Elektronik Haberleşme Teknolojisi)",
-   "Teknisyen (Elektrik-Elektronik)",
-   "Teknisyen (Klima)",
-   "Teknisyen (Marangoz)",
-   "Teknisyen (Motor)",
-   "Teknisyen (Sıhhi Tesisat)"
-  ],
-  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-25-icisleri-bakanligi-1170-sozlesmeli-personel-alacak-20261207",
-  "meta": "4/B Sözleşmeli · Sözlü sınav + Uygulamalı sınav · e-Devlet",
-  "son_basvuru": "2026-12-11",
-  "baslangic": "2026-12-07",
-  "son_saat": "16:00",
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "Sözlü sınav + Uygulamalı sınav",
-  "basvuru_yolu": "e-Devlet",
-  "yer": "Türkiye geneli",
-  "kadro": 1170,
-  "ogrenim": [],
-  "kpss_turleri": [
-   3,
-   93,
-   94
-  ],
-  "kpss_asgari": {
-   "94": 60.0,
-   "3": 60.0,
-   "93": 60.0
-  },
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": 35,
-  "yds": true,
-  "belgeler": [
-   "sürücü belgesi",
-   "sertifika",
-   "SGK dökümü"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": true,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
-    "asgari puan: P94≥60, P3≥60, P93≥60",
-    "yaş sınırı: 35",
-    "YDS/yabancı dil belgesi geçiyor",
-    "belge/sertifika: sürücü belgesi, sertifika, SGK dökümü"
-   ],
-   "oncelikli": true
-  }
- },
- {
   "url": "https://www.memurjet.com/is-ilanlari/kultur-ve-turizm-bak-6-sozlesmeli-restorator-alimi",
   "baslik": "Kültür ve Turizm Bak. 6 Sözleşmeli Restoratör Alımı",
   "unvanlar": [
@@ -621,6 +531,55 @@
     "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
     "asgari puan: P94≥60, P3≥60, P93≥60",
     "yaş sınırı: 35",
+    "belge/sertifika: SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/tika-20-alan-uzmani-alimi",
+  "baslik": "TİKA 20 Alan Uzmanı Alımı",
+  "unvanlar": [],
+  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-331-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-20-alan-uzmani-alacak-20261214",
+  "meta": "4/B Sözleşmeli · Yazılı sınav + Sözlü sınav · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2026-12-23",
+  "baslangic": "2026-12-14",
+  "son_saat": "23:59",
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "Yazılı sınav + Sözlü sınav",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Ankara",
+  "kadro": 20,
+  "ogrenim": [
+   "Lisans · Alan Uzmanı 1: Hukuk, İktisadi ve İdari Bilimler, Siyasal Bilgiler, İktisat veya İşletme fakülteleri; Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Ekonomi, Uluslararası İlişkiler, Ekonometri, Çalışma Ekonomisi ve Endüstri İlişkileri, Maliye, İşletme, Hukuk lisans programları",
+   "Lisans · Alan Uzmanı 2: Arap Dili ve Edebiyatı, Arapça Mütercim ve Tercümanlık, Fransız Dili ve Edebiyatı, Fransızca Mütercim ve Tercümanlık, İspanyol Dili ve Edebiyatı, İspanyolca Mütercim ve Tercümanlık, Rus Dili ve Edebiyatı, Rusça Mütercim ve Tercümanlık, Mütercim-Tercümanlık, Çeviribilim lisans programları",
+   "Lisans · Alan Uzmanı 3: İletişim veya İletişim Bilimleri fakülteleri; Medya ve İletişim, Reklamcılık, Halkla İlişkiler ve Tanıtım, İletişim Tasarımı, Görsel İletişim Tasarımı, Yeni Medya, Basın ve Yayın, Sinema ve Dijital Medya, Gazetecilik, Yeni Medya ve İletişim, Radyo, Televizyon ve Sinema, Televizyon Haberciliği ve Programcılığı lisans programları",
+   "Lisans · Alan Uzmanı 4: Elektrik Mühendisliği, Bilişim Sistemleri Mühendisliği, Kültür Varlıklarını Koruma ve Onarım, Elektrik ve Elektronik Mühendisliği, Siber Güvenlik Mühendisliği, Bilgisayar ve Yazılım Mühendisliği, İç Mimarlık, Makine Mühendisliği, Elektronik Mühendisliği, Yapay Zekâ Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği lisans programları"
+  ],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   1,
+   3,
+   5
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "deneyim isteniyor: 1–5 yıl (bazı unvanlarda)",
+    "YDS/yabancı dil belgesi geçiyor",
     "belge/sertifika: SGK dökümü"
    ],
    "oncelikli": false
