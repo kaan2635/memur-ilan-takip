@@ -1806,6 +1806,53 @@
   }
  },
  {
+  "url": "https://www.memurjet.com/is-ilanlari/cinarcik-belediyesi-4-memur-alim-ilani",
+  "baslik": "Çınarcık Belediyesi 4 Memur Alım İlanı",
+  "unvanlar": [
+   "Mühendis",
+   "Mimar",
+   "Şehir Plancısı",
+   "Memur",
+   "Açık Mühendis alımları →",
+   "Yalova memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Kadrolu memur · KPSS + Sözlü sınav · Online",
+  "son_basvuru": "2026-12-22",
+  "baslangic": "2027-04-08",
+  "son_saat": null,
+  "istihdam": "Kadrolu memur",
+  "sinav": "KPSS + Sözlü sınav",
+  "basvuru_yolu": "Online",
+  "yer": "Yalova",
+  "kadro": 4,
+  "ogrenim": [],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [
+   "sürücü belgesi"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
+    "belge/sertifika: sürücü belgesi"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
   "url": "https://www.memurjet.com/is-ilanlari/duzce-universitesi-15-sozlesmeli-personel-alim-ilani",
   "baslik": "Düzce Üniversitesi 15 Sözleşmeli Personel Alım İlanı",
   "unvanlar": [
@@ -2709,6 +2756,58 @@
    "neden": "lisans düzeyi",
    "uyarilar": [
     "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/bati-karadeniz-kalkinma-ajansi-4-uzman-memur-alim-ilani",
+  "baslik": "Batı Karadeniz Kalkınma Ajansı 4 Uzman Memur Alım İlanı",
+  "unvanlar": [
+   "Uzman Personel",
+   "Açık Uzman Personel alımları →",
+   "Bartın memur alımı →",
+   "Karabük memur alımı →",
+   "Zonguldak memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Kadrolu memur · Dosya değerlendirme",
+  "son_basvuru": "2027-01-14",
+  "baslangic": null,
+  "son_saat": null,
+  "istihdam": "Kadrolu memur",
+  "sinav": "Dosya değerlendirme",
+  "basvuru_yolu": null,
+  "yer": "Bartın, Karabük, Zonguldak",
+  "kadro": 4,
+  "ogrenim": [
+   "Lisans · istatistik, işletme, iktisat, çalışma ekonomisi ve endüstri ilişkileri, maliye, kamu yönetimi, siyaset bilimi, uluslararası ilişkiler, uluslararası ticaret ve lojistik, ekonometri, yönetim bilişim sistemleri, mühendislik"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   5
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "deneyim isteniyor: 5 yıl",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: SGK dökümü"
    ],
    "oncelikli": false
   }
