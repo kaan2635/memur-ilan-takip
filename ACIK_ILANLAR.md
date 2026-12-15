@@ -1,6 +1,6 @@
 # Açık ilanlar — 15.12.2026
 
-Profil: E-E lisans · KPSS 2026. Toplam **50** uygun/kontrol edilecek ilan.
+Profil: E-E lisans · KPSS 2026. Toplam **55** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et 📍 **İçişleri Bak. 1170 Sözleşmeli Personel Alımı**
    Son başvuru: 18.12.2026 16:00 (3 gün kaldı)
@@ -21,7 +21,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **50** uygun/kontrol edilecek ilan.
    https://www.memurjet.com/is-ilanlari/aile-ve-sosyal-hizmetler-bakanligi-680-sozlesmeli-personel-alim-ilani
 
 ✅ Uygun  **Gençlik ve Spor Bakanlığı 190 Sözleşmeli Memur Alım İlanı**
-   Son başvuru: 18.12.2026 (3 gün kaldı)
+   Son başvuru: 21.12.2026 (6 gün kaldı)
    Unvanlar: İnşaat Mühendisi, Makine Mühendisi, Harita Mühendisi, Elektrik-Elektronik Mühendisi
    Yer: Adana, Adıyaman, Afyonkarahisar +2 il · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • asgari puan: P3≥70
@@ -29,7 +29,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **50** uygun/kontrol edilecek ilan.
    https://www.memurjet.com/is-ilanlari/genclik-ve-spor-bakanligi-190-sozlesmeli-memur-alim-ilani
 
 ✅ Uygun  **Kilis İl Özel İdaresi 5 Mühendis Memur Alım İlanı**
-   Son başvuru: 18.12.2026 (3 gün kaldı)
+   Son başvuru: 21.12.2026 (6 gün kaldı)
    Unvanlar: İnşaat Mühendisi, Jeofizik Mühendisi, Maden Mühendisi, Şehir Plancısı
    Yer: Kilis · Kadrolu memur · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    https://www.memurjet.com/is-ilanlari/kilis-il-ozel-idaresi-5-muhendis-memur-alim-ilani
@@ -340,6 +340,36 @@ Profil: E-E lisans · KPSS 2026. Toplam **50** uygun/kontrol edilecek ilan.
    Başvuru: e-Devlet / Kariyer Kapısı / Şahsen / Posta
    https://www.memurjet.com/is-ilanlari/kayseri-universitesi-3-sozlesmeli-personel-memur-alim-ilani
 
+⚠️ Kontrol et  **Adalet Bakanlığı 18 Sözleşmeli Mühendis Alımı**
+   Son başvuru: 29.12.2026 23:59 (14 gün kaldı)
+   Unvanlar: Yazılım Test Uzmanı, Java Yazılım Uzmanı, Mobil Uygulama Geliştirme Uzmanı, Sözleşmeli Mühendis (Ağ ve Sistem Mühendisi)
+   Yer: Ankara · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • asgari puan: P3≥60
+   • deneyim isteniyor: 1–3 yıl (bazı unvanlarda)
+   • belge/sertifika: sertifika, SGK dökümü
+   Başvuru: Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/adalet-bakanligi-18-sozlesmeli-muhendis-alimi
+
+⚠️ Kontrol et  **Adalet Bakanlığı 22 Bilişim Personeli Alımı**
+   Son başvuru: 29.12.2026 23:59 (14 gün kaldı)
+   Unvanlar: Kıdemli DevOps Uzmanı, Java Yazılım Uzmanı, Kıdemli Sistem Uzmanı, Kıdemli Siber Güvenlik Uzmanı
+   Yer: Ankara · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • asgari puan: P3≥70
+   • deneyim isteniyor: 5 yıl
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sertifika, SGK dökümü
+   Başvuru: Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/adalet-bakanligi-22-bilisim-personeli-alimi
+
+⚠️ Kontrol et  **Anadolu Üniversitesi 1 Bilişim Personeli Memur Alım İlanı**
+   Son başvuru: 29.12.2026 (14 gün kaldı)
+   Unvanlar: İş Analisti, Sözleşmeli Bilişim Personeli, Açık İş Analisti alımları →, Eskişehir memur alımı →
+   Yer: Eskişehir · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • deneyim isteniyor: 3 yıl
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sürücü belgesi
+   https://www.memurjet.com/is-ilanlari/anadolu-universitesi-1-bilisim-personeli-memur-alim-ilani
+
 ⚠️ Kontrol et  **Gazi Üniversitesi 20 Sözleşmeli Personel Alımı**
    Son başvuru: 29.12.2026 13:00 (14 gün kaldı)
    Unvanlar: Destek Personeli (Temizlik Görevlisi), Diğer Sağlık Personeli, Mühendis (Bilgisayar), Koruma ve Güvenlik Görevlisi
@@ -351,12 +381,31 @@ Profil: E-E lisans · KPSS 2026. Toplam **50** uygun/kontrol edilecek ilan.
    https://www.memurjet.com/is-ilanlari/gazi-universitesi-20-sozlesmeli-personel-alimi
 
 ⚠️ Kontrol et  **Hacettepe Üniversitesi 1 Veri Tabanı Uzmanı Memur Alım İlanı**
-   Son başvuru: 31.12.2026 (16 gün kaldı) · başvuru 09.03'de açılıyor
+   Son başvuru: 29.12.2026 (14 gün kaldı) · başvuru 09.03'de açılıyor
    Unvanlar: Veri Tabanı Uzmanı, Açık Veri Tabanı Uzmanı alımları →, Ankara memur alımı →
    Yer: Ankara · Kadrolu memur · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • deneyim isteniyor: 5 yıl
    Başvuru: Şahsen / Posta
    https://www.memurjet.com/is-ilanlari/hacettepe-universitesi-1-veri-tabani-uzmani-memur-alim-ilani
+
+⚠️ Kontrol et  **İstanbul Büyükşehir Belediyesi 1 Uygulama Memur Alım İlanı**
+   Son başvuru: 29.12.2026 (14 gün kaldı)
+   Unvanlar: Uygulama Operasyonları Uzmanı, İstanbul, Açık Uygulama Operasyonları Uzmanı alımları →, İstanbul memur alımı →
+   Yer: İstanbul · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • deneyim isteniyor: 4–5 yıl (bazı unvanlarda)
+   Başvuru: Online
+   https://www.memurjet.com/is-ilanlari/istanbul-buyuksehir-belediyesi-1-uygulama-memur-alim-ilani
+
+⚠️ Kontrol et  **Sağlık Bilimleri Üniversitesi 2 Bilişim Personeli Alım İlanı**
+   Son başvuru: 29.12.2026 (14 gün kaldı)
+   Unvanlar: Yapay Zekâ Uzmanı, Sözleşmeli Bilişim Personeli, İstanbul, Açık Yapay Zekâ Uzmanı alımları →
+   Yer: İstanbul · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • asgari puan: P3≥70
+   • deneyim isteniyor: 3 yıl
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sertifika
+   Başvuru: Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/saglik-bilimleri-universitesi-2-bilisim-personeli-alim-ilani
 
 ⚠️ Kontrol et  **Millî Savunma Bakanlığı 57 Kıdemli Memur Alım İlanı**
    Son başvuru: 31.12.2026 (16 gün kaldı)

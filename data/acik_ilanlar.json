@@ -153,7 +153,7 @@
   ],
   "resmi_kaynak": null,
   "meta": "4/B Sözleşmeli · KPSS · Kariyer Kapısı / Şahsen / Posta",
-  "son_basvuru": "2026-12-18",
+  "son_basvuru": "2026-12-21",
   "baslangic": "2026-06-22",
   "son_saat": null,
   "istihdam": "4/B Sözleşmeli",
@@ -203,7 +203,7 @@
   ],
   "resmi_kaynak": null,
   "meta": "Kadrolu memur · Yazılı sınav",
-  "son_basvuru": "2026-12-18",
+  "son_basvuru": "2026-12-21",
   "baslangic": null,
   "son_saat": null,
   "istihdam": "Kadrolu memur",
@@ -1480,7 +1480,7 @@
    "SGK dökümü"
   ],
   "cinsiyet_siniri": null,
-  "listede": true,
+  "listede": false,
   "degerlendirme": {
    "sonuc": "DIKKAT",
    "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
@@ -1999,6 +1999,178 @@
   }
  },
  {
+  "url": "https://www.memurjet.com/is-ilanlari/adalet-bakanligi-18-sozlesmeli-muhendis-alimi",
+  "baslik": "Adalet Bakanlığı 18 Sözleşmeli Mühendis Alımı",
+  "unvanlar": [
+   "Yazılım Test Uzmanı",
+   "Java Yazılım Uzmanı",
+   "Mobil Uygulama Geliştirme Uzmanı",
+   "Sözleşmeli Mühendis (Ağ ve Sistem Mühendisi)",
+   "Sözleşmeli Mühendis (Bilgi Güvenliği Mühendisi)",
+   "Görüntü Sistemleri Uzmanı",
+   "İş Analisti",
+   "Sözleşmeli Mühendis (Enerji Uzmanı)"
+  ],
+  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-15-adalet-bakanligi-18-sozlesmeli-muhendis-alinacaktir-20261215",
+  "meta": "4/B Sözleşmeli · Sözlü sınav · Kariyer Kapısı",
+  "son_basvuru": "2026-12-29",
+  "baslangic": "2026-12-15",
+  "son_saat": "23:59",
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "Sözlü sınav",
+  "basvuru_yolu": "Kariyer Kapısı",
+  "yer": "Ankara",
+  "kadro": 18,
+  "ogrenim": [
+   "Lisans · Bilgisayar Mühendisliği, Bilgisayar ve Yazılım Mühendisliği, Bilgisayar Sistemleri Mühendisliği, Bilişim Sistemleri Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği, Endüstri Mühendisliği, Matematik Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği (Pozisyona göre değişiklik gösterir)"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {
+   "3": 60.0
+  },
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   1,
+   2,
+   3
+  ],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [
+   "sertifika",
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "asgari puan: P3≥60",
+    "deneyim isteniyor: 1–3 yıl (bazı unvanlarda)",
+    "belge/sertifika: sertifika, SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/adalet-bakanligi-22-bilisim-personeli-alimi",
+  "baslik": "Adalet Bakanlığı 22 Bilişim Personeli Alımı",
+  "unvanlar": [
+   "Kıdemli DevOps Uzmanı",
+   "Java Yazılım Uzmanı",
+   "Kıdemli Sistem Uzmanı",
+   "Kıdemli Siber Güvenlik Uzmanı",
+   "Veri Tabanı Uzmanı",
+   "PostgreSQL Veritabanı Takım Lideri",
+   "Ağ Uzmanı",
+   "Bilgi Güvenliği Uzmanı",
+   "Sistem Uzmanı",
+   "Uygulama Operasyonları Uzmanı",
+   "Yapay Zekâ Uzmanı",
+   "Yazılım Test Uzmanı"
+  ],
+  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-15-adalet-bakanligi-22-sozlesmeli-bilisim-personeli-alinacaktir-20261215",
+  "meta": "4/B Sözleşmeli · Sözlü sınav · Kariyer Kapısı",
+  "son_basvuru": "2026-12-29",
+  "baslangic": "2026-12-15",
+  "son_saat": "23:59",
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "Sözlü sınav",
+  "basvuru_yolu": "Kariyer Kapısı",
+  "yer": "Ankara",
+  "kadro": 22,
+  "ogrenim": [
+   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği veya ilgili bölümler"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {
+   "3": 70.0
+  },
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   5
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sertifika",
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "asgari puan: P3≥70",
+    "deneyim isteniyor: 5 yıl",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sertifika, SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/anadolu-universitesi-1-bilisim-personeli-memur-alim-ilani",
+  "baslik": "Anadolu Üniversitesi 1 Bilişim Personeli Memur Alım İlanı",
+  "unvanlar": [
+   "İş Analisti",
+   "Sözleşmeli Bilişim Personeli",
+   "Açık İş Analisti alımları →",
+   "Eskişehir memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · Yazılı sınav + Sözlü sınav",
+  "son_basvuru": "2026-12-29",
+  "baslangic": null,
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "Yazılı sınav + Sözlü sınav",
+  "basvuru_yolu": null,
+  "yer": "Eskişehir",
+  "kadro": 1,
+  "ogrenim": [
+   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği"
+  ],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   3
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sürücü belgesi"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "deneyim isteniyor: 3 yıl",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sürücü belgesi"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
   "url": "https://www.memurjet.com/is-ilanlari/gazi-universitesi-20-sozlesmeli-personel-alimi",
   "baslik": "Gazi Üniversitesi 20 Sözleşmeli Personel Alımı",
   "unvanlar": [
@@ -2063,7 +2235,7 @@
   ],
   "resmi_kaynak": null,
   "meta": "Kadrolu memur · Yazılı sınav + Sözlü sınav · Şahsen / Posta",
-  "son_basvuru": "2026-12-31",
+  "son_basvuru": "2026-12-29",
   "baslangic": "2027-03-09",
   "son_saat": null,
   "istihdam": "Kadrolu memur",
@@ -2095,6 +2267,109 @@
    "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
    "uyarilar": [
     "deneyim isteniyor: 5 yıl"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/istanbul-buyuksehir-belediyesi-1-uygulama-memur-alim-ilani",
+  "baslik": "İstanbul Büyükşehir Belediyesi 1 Uygulama Memur Alım İlanı",
+  "unvanlar": [
+   "Uygulama Operasyonları Uzmanı",
+   "İstanbul",
+   "Açık Uygulama Operasyonları Uzmanı alımları →",
+   "İstanbul memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · Sözlü sınav · Online",
+  "son_basvuru": "2026-12-29",
+  "baslangic": null,
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "Sözlü sınav",
+  "basvuru_yolu": "Online",
+  "yer": "İstanbul",
+  "kadro": 1,
+  "ogrenim": [
+   "Lisans · Mühendislik"
+  ],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   4,
+   5
+  ],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "deneyim isteniyor: 4–5 yıl (bazı unvanlarda)"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/saglik-bilimleri-universitesi-2-bilisim-personeli-alim-ilani",
+  "baslik": "Sağlık Bilimleri Üniversitesi 2 Bilişim Personeli Alım İlanı",
+  "unvanlar": [
+   "Yapay Zekâ Uzmanı",
+   "Sözleşmeli Bilişim Personeli",
+   "İstanbul",
+   "Açık Yapay Zekâ Uzmanı alımları →",
+   "İstanbul memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · KPSS + Yazılı sınav + Sözlü sınav + Uygulamalı sınav · Kariyer Kapısı",
+  "son_basvuru": "2026-12-29",
+  "baslangic": "2026-06-26",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS + Yazılı sınav + Sözlü sınav + Uygulamalı sınav",
+  "basvuru_yolu": "Kariyer Kapısı",
+  "yer": "İstanbul",
+  "kadro": 2,
+  "ogrenim": [
+   "Lisans · Bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik-elektronik mühendisliği, endüstri mühendisliği veya YÖK tarafından denkliği kabul edilmiş yurt dışı eşdeğeri; ya da diğer dört yıllık mühendislik, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin bilgisayar/teknoloji, istatistik, matematik veya fizik bölümleri"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {
+   "3": 70.0
+  },
+  "kpss_yillari": [
+   2024,
+   2025,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   3
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sertifika"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "asgari puan: P3≥70",
+    "deneyim isteniyor: 3 yıl",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sertifika"
    ],
    "oncelikli": false
   }
