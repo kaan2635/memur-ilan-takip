@@ -436,45 +436,6 @@
   }
  },
  {
-  "url": "https://www.memurjet.com/is-ilanlari/polisevi-mudurlugu-1-izgara-ustasi-alimi",
-  "baslik": "Polisevi Müdürlüğü 1 Izgara Ustası Alımı",
-  "unvanlar": [
-   "Izgara Ustası"
-  ],
-  "resmi_kaynak": null,
-  "meta": "Sürekli işçi · Noter kurası + Sözlü sınav · Online",
-  "son_basvuru": "2026-12-15",
-  "baslangic": "2026-12-11",
-  "son_saat": null,
-  "istihdam": "Sürekli işçi",
-  "sinav": "Noter kurası + Sözlü sınav",
-  "basvuru_yolu": "Online",
-  "yer": "Hakkari",
-  "kadro": 1,
-  "ogrenim": [
-   "ilkokul",
-   "Lisans"
-  ],
-  "kpss_turleri": [],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [],
-  "cinsiyet_siniri": null,
-  "listede": true,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "herhangi bir lisans / bölüm kısıtı yok",
-   "uyarilar": [],
-   "oncelikli": false
-  }
- },
- {
   "url": "https://www.memurjet.com/is-ilanlari/karayollari-gn-mud-14-sozlesmeli-personel-alimi",
   "baslik": "Karayolları Gn. Müd. 14 Sözleşmeli Personel Alımı",
   "unvanlar": [],
@@ -720,6 +681,64 @@
     "asgari puan: P3≥60, P93≥60, P94≥60",
     "yaş sınırı: 35",
     "belge/sertifika: sertifika, SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/turkiye-petrolleri-ao-32-personel-alimi",
+  "baslik": "Türkiye Petrolleri AO. 32 Personel Alımı",
+  "unvanlar": [
+   "Ziraat Mühendisi",
+   "Makine Mühendisi",
+   "Muhasebe Teknikeri",
+   "Harita Teknikeri",
+   "Diğer Teknisyen ve Teknikerler",
+   "Tıbbi Laboratuvar Teknikeri",
+   "Büro Yönetimi Elemanı"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Sürekli işçi · Sözlü sınav · Online",
+  "son_basvuru": "2026-12-21",
+  "baslangic": "2026-12-15",
+  "son_saat": null,
+  "istihdam": "Sürekli işçi",
+  "sinav": "Sözlü sınav",
+  "basvuru_yolu": "Online",
+  "yer": "Ankara, Diyarbakır, Kırklareli +2 il",
+  "kadro": 32,
+  "ogrenim": [],
+  "kpss_turleri": [
+   3,
+   93
+  ],
+  "kpss_asgari": {
+   "3": 60.0,
+   "93": 60.0
+  },
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   2
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sürücü belgesi"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
+    "asgari puan: P3≥60, P93≥60",
+    "deneyim isteniyor: 2 yıl",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sürücü belgesi"
    ],
    "oncelikli": false
   }
@@ -2070,8 +2089,11 @@
    "PostgreSQL Veritabanı Takım Lideri",
    "Ağ Uzmanı",
    "Bilgi Güvenliği Uzmanı",
+   "Kıdemli Veri Merkezi Uzmanı",
+   "Kıdemli Veri Merkezi ve Operasyonları Uzmanı",
    "Sistem Uzmanı",
    "Uygulama Operasyonları Uzmanı",
+   "Veri Merkezi Uzmanı",
    "Yapay Zekâ Uzmanı",
    "Yazılım Test Uzmanı"
   ],
