@@ -90,54 +90,6 @@
   }
  },
  {
-  "url": "https://www.memurjet.com/is-ilanlari/aile-ve-sosyal-hizmetler-bakanligi-680-sozlesmeli-personel-alim-ilani",
-  "baslik": "Aile ve Sosyal Hizmetler Bakanlığı 680 Sözleşmeli Personel Alım İlanı",
-  "unvanlar": [
-   "Mimar",
-   "Elektrik-Elektronik Teknikeri",
-   "Jeofizik Mühendisi",
-   "İnşaat Mühendisi",
-   "Sosyal Çalışmacı",
-   "Makine Mühendisi",
-   "Avukat",
-   "Elektrik-Elektronik Mühendisi",
-   "Jeoloji Mühendisi",
-   "Makine Teknisyeni",
-   "Açık Mimar alımları →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS",
-  "son_basvuru": "2026-12-18",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS",
-  "basvuru_yolu": null,
-  "yer": "Türkiye geneli",
-  "kadro": 680,
-  "ogrenim": [
-   "Lisans · İnşaat Mühendisliği, Makine Mühendisliği, Elektrik Mühendisliği, Jeoloji Mühendisliği, Jeofizik Mühendisliği, Mimarlık, Hukuk, Sosyal Hizmet"
-  ],
-  "kpss_turleri": [],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "KESIN",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [],
-   "oncelikli": false
-  }
- },
- {
   "url": "https://www.memurjet.com/is-ilanlari/genclik-ve-spor-bakanligi-190-sozlesmeli-memur-alim-ilani",
   "baslik": "Gençlik ve Spor Bakanlığı 190 Sözleşmeli Memur Alım İlanı",
   "unvanlar": [
@@ -232,53 +184,6 @@
    "sonuc": "KESIN",
    "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
    "uyarilar": [],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/narman-belediyesi-2-muhendis-memur-alim-ilani",
-  "baslik": "Narman Belediyesi 2 Mühendis Memur Alım İlanı",
-  "unvanlar": [
-   "Mühendis",
-   "Açık Mühendis alımları →",
-   "Erzurum memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "Kadrolu memur · KPSS + Sözlü sınav · Online",
-  "son_basvuru": "2026-12-22",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "Kadrolu memur",
-  "sinav": "KPSS + Sözlü sınav",
-  "basvuru_yolu": "Online",
-  "yer": "Erzurum",
-  "kadro": 2,
-  "ogrenim": [
-   "Lisans · Elektrik-Elektronik Mühendisliği, Makine Mühendisliği"
-  ],
-  "kpss_turleri": [
-   3
-  ],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [
-   "sürücü belgesi"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "KESIN",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [
-    "belge/sertifika: sürücü belgesi"
-   ],
    "oncelikli": false
   }
  },
@@ -432,6 +337,101 @@
    "uyarilar": [
     "belge/sertifika: SGK dökümü"
    ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/narman-belediyesi-2-muhendis-memur-alim-ilani",
+  "baslik": "Narman Belediyesi 2 Mühendis Memur Alım İlanı",
+  "unvanlar": [
+   "Mühendis",
+   "Açık Mühendis alımları →",
+   "Erzurum memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Kadrolu memur · KPSS + Sözlü sınav · Online",
+  "son_basvuru": "2027-01-22",
+  "baslangic": null,
+  "son_saat": null,
+  "istihdam": "Kadrolu memur",
+  "sinav": "KPSS + Sözlü sınav",
+  "basvuru_yolu": "Online",
+  "yer": "Erzurum",
+  "kadro": 2,
+  "ogrenim": [
+   "Lisans · Elektrik-Elektronik Mühendisliği, Makine Mühendisliği"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [
+   "sürücü belgesi"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "KESIN",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "belge/sertifika: sürücü belgesi"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/aile-ve-sosyal-hizmetler-bakanligi-680-sozlesmeli-personel-alim-ilani",
+  "baslik": "Aile ve Sosyal Hizmetler Bakanlığı 680 Sözleşmeli Personel Alım İlanı",
+  "unvanlar": [
+   "Mimar",
+   "Elektrik-Elektronik Teknikeri",
+   "Jeofizik Mühendisi",
+   "İnşaat Mühendisi",
+   "Sosyal Çalışmacı",
+   "Makine Mühendisi",
+   "Avukat",
+   "Elektrik-Elektronik Mühendisi",
+   "Jeoloji Mühendisi",
+   "Makine Teknisyeni",
+   "Açık Mimar alımları →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · KPSS",
+  "son_basvuru": "2027-01-27",
+  "baslangic": null,
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS",
+  "basvuru_yolu": null,
+  "yer": "Türkiye geneli",
+  "kadro": 680,
+  "ogrenim": [
+   "Lisans · İnşaat Mühendisliği, Makine Mühendisliği, Elektrik Mühendisliği, Jeoloji Mühendisliği, Jeofizik Mühendisliği, Mimarlık, Hukuk, Sosyal Hizmet"
+  ],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "KESIN",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [],
    "oncelikli": false
   }
  },
@@ -800,157 +800,6 @@
   }
  },
  {
-  "url": "https://www.memurjet.com/is-ilanlari/bartin-universitesi-4-sozlesmeli-personel-memur-alim-ilani",
-  "baslik": "Bartın Üniversitesi 4 Sözleşmeli Personel Memur Alım İlanı",
-  "unvanlar": [
-   "Mühendis",
-   "Tekniker",
-   "Teknisyen",
-   "Programcı",
-   "Açık Mühendis alımları →",
-   "Bartın memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS + Yazılı sınav + Sözlü sınav + Noter kurası · e-Devlet / Kariyer Kapısı / Şahsen / Posta",
-  "son_basvuru": "2026-12-22",
-  "baslangic": "2026-07-14",
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS + Yazılı sınav + Sözlü sınav + Noter kurası",
-  "basvuru_yolu": "e-Devlet / Kariyer Kapısı / Şahsen / Posta",
-  "yer": "Bartın",
-  "kadro": 4,
-  "ogrenim": [
-   "Lisans · Pozisyona göre değişmektedir: Mühendis ve Programcı için Lisans; Tekniker için Ön Lisans; Teknisyen için Ortaöğretim (Meslek Lisesi)"
-  ],
-  "kpss_turleri": [
-   3,
-   93,
-   94
-  ],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [
-   2
-  ],
-  "yas_siniri": 35,
-  "yds": true,
-  "belgeler": [
-   "SGK dökümü"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [
-    "yaş sınırı: 35",
-    "deneyim isteniyor: 2 yıl",
-    "YDS/yabancı dil belgesi geçiyor",
-    "belge/sertifika: SGK dökümü"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/cinarcik-belediyesi-4-memur-alim-ilani",
-  "baslik": "Çınarcık Belediyesi 4 Memur Alım İlanı",
-  "unvanlar": [
-   "Mühendis",
-   "Mimar",
-   "Şehir Plancısı",
-   "Memur",
-   "Açık Mühendis alımları →",
-   "Yalova memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "Kadrolu memur · KPSS + Sözlü sınav · Online",
-  "son_basvuru": "2026-12-22",
-  "baslangic": "2027-04-08",
-  "son_saat": null,
-  "istihdam": "Kadrolu memur",
-  "sinav": "KPSS + Sözlü sınav",
-  "basvuru_yolu": "Online",
-  "yer": "Yalova",
-  "kadro": 4,
-  "ogrenim": [],
-  "kpss_turleri": [],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [
-   "sürücü belgesi"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "lisans düzeyi",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
-    "belge/sertifika: sürücü belgesi"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/duzce-universitesi-15-sozlesmeli-personel-alim-ilani",
-  "baslik": "Düzce Üniversitesi 15 Sözleşmeli Personel Alım İlanı",
-  "unvanlar": [
-   "Mühendis",
-   "Teknisyen",
-   "Destek Personeli",
-   "Koruma ve Güvenlik Görevlisi",
-   "Açık Mühendis alımları →",
-   "Düzce memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS",
-  "son_basvuru": "2026-12-22",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS",
-  "basvuru_yolu": null,
-  "yer": "Düzce",
-  "kadro": 15,
-  "ogrenim": [],
-  "kpss_turleri": [],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [
-   "sertifika"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "lisans düzeyi",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
-    "belge/sertifika: sertifika"
-   ],
-   "oncelikli": false
-  }
- },
- {
   "url": "https://www.memurjet.com/is-ilanlari/harran-universitesi-406-sozlesmeli-personel-memor-alim-ilani",
   "baslik": "Harran Üniversitesi 406 Sözleşmeli Personel Memor Alım İlanı",
   "unvanlar": [
@@ -1000,230 +849,6 @@
    "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
    "uyarilar": [
     "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/kastamonu-belediyesi-4-sozlesmeli-personel-alim-ilani",
-  "baslik": "Kastamonu Belediyesi 4 Sözleşmeli Personel Alım İlanı",
-  "unvanlar": [
-   "Mühendis",
-   "Teknisyen",
-   "Arkeolog",
-   "Sanat Tarihçisi",
-   "Açık Mühendis alımları →",
-   "Kastamonu memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS + Sözlü sınav · Online",
-  "son_basvuru": "2026-12-22",
-  "baslangic": "2027-06-01",
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS + Sözlü sınav",
-  "basvuru_yolu": "Online",
-  "yer": "Kastamonu",
-  "kadro": 4,
-  "ogrenim": [],
-  "kpss_turleri": [],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [
-   "sürücü belgesi"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "lisans düzeyi",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
-    "belge/sertifika: sürücü belgesi"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/kiyi-emniyeti-genel-mudurlugu-18-isci-alimi",
-  "baslik": "Kıyı Emniyeti Genel Müdürlüğü 18 İşçi Alımı",
-  "unvanlar": [
-   "Mühendis",
-   "İkinci Mühendis",
-   "Büro Personeli",
-   "İkinci Kaptan",
-   "İstanbul",
-   "Açık Mühendis alımları →",
-   "İstanbul memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "Sürekli işçi · Yazılı sınav + Sözlü sınav",
-  "son_basvuru": "2026-12-22",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "Sürekli işçi",
-  "sinav": "Yazılı sınav + Sözlü sınav",
-  "basvuru_yolu": null,
-  "yer": "İstanbul",
-  "kadro": 18,
-  "ogrenim": [],
-  "kpss_turleri": [],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "lisans düzeyi",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/malatya-su-ve-kanalizasyon-idaresi-20-memur-alim-ilani",
-  "baslik": "Malatya Su ve Kanalizasyon İdaresi 20 Memur Alım İlanı",
-  "unvanlar": [
-   "Mühendis",
-   "Tekniker",
-   "Açık Mühendis alımları →",
-   "Malatya memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "Kadrolu memur · KPSS + Sözlü sınav",
-  "son_basvuru": "2026-12-22",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "Kadrolu memur",
-  "sinav": "KPSS + Sözlü sınav",
-  "basvuru_yolu": null,
-  "yer": "Malatya",
-  "kadro": 20,
-  "ogrenim": [],
-  "kpss_turleri": [
-   3,
-   93
-  ],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "lisans düzeyi",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/manavgat-belediyesi-20-memur-alim-ilani",
-  "baslik": "Manavgat Belediyesi 20 Memur Alım İlanı",
-  "unvanlar": [
-   "Mühendis",
-   "Şehir Plancısı",
-   "Tekniker",
-   "Veteriner Hekim",
-   "Zabıta Memuru",
-   "Açık Mühendis alımları →",
-   "Antalya memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "Kadrolu memur · Sözlü sınav + Uygulamalı sınav · Online",
-  "son_basvuru": "2026-12-22",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "Kadrolu memur",
-  "sinav": "Sözlü sınav + Uygulamalı sınav",
-  "basvuru_yolu": "Online",
-  "yer": "Antalya",
-  "kadro": 20,
-  "ogrenim": [],
-  "kpss_turleri": [],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "lisans düzeyi",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/pazaryolu-belediyesi-3-memur-alim-ilani",
-  "baslik": "Pazaryolu Belediyesi 3 Memur Alım İlanı",
-  "unvanlar": [
-   "Mühendis",
-   "Memur",
-   "Açık Mühendis alımları →",
-   "Erzurum memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "Kadrolu memur · KPSS + Sözlü sınav",
-  "son_basvuru": "2026-12-22",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "Kadrolu memur",
-  "sinav": "KPSS + Sözlü sınav",
-  "basvuru_yolu": null,
-  "yer": "Erzurum",
-  "kadro": 3,
-  "ogrenim": [],
-  "kpss_turleri": [],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": true,
-  "belgeler": [
-   "sürücü belgesi"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "lisans düzeyi",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
-    "YDS/yabancı dil belgesi geçiyor",
-    "belge/sertifika: sürücü belgesi"
    ],
    "oncelikli": false
   }
@@ -3013,6 +2638,381 @@
    "uyarilar": [
     "asgari puan: P1≥70, P2≥70, P3≥70, P12≥70, P13≥70, P14≥70, P15≥70, P16≥70, P19≥70, P20≥70, P21≥70, P24≥70, P25≥70, P26≥70, P29≥70, P30≥70, P31≥70, P34≥70, P39≥70",
     "YDS/yabancı dil belgesi geçiyor"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/bartin-universitesi-4-sozlesmeli-personel-memur-alim-ilani",
+  "baslik": "Bartın Üniversitesi 4 Sözleşmeli Personel Memur Alım İlanı",
+  "unvanlar": [
+   "Mühendis",
+   "Tekniker",
+   "Teknisyen",
+   "Programcı",
+   "Açık Mühendis alımları →",
+   "Bartın memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · KPSS + Yazılı sınav + Sözlü sınav + Noter kurası · e-Devlet / Kariyer Kapısı / Şahsen / Posta",
+  "son_basvuru": "2027-01-22",
+  "baslangic": "2026-07-14",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS + Yazılı sınav + Sözlü sınav + Noter kurası",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı / Şahsen / Posta",
+  "yer": "Bartın",
+  "kadro": 4,
+  "ogrenim": [
+   "Lisans · Pozisyona göre değişmektedir: Mühendis ve Programcı için Lisans; Tekniker için Ön Lisans; Teknisyen için Ortaöğretim (Meslek Lisesi)"
+  ],
+  "kpss_turleri": [
+   3,
+   93,
+   94
+  ],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   2
+  ],
+  "yas_siniri": 35,
+  "yds": true,
+  "belgeler": [
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "yaş sınırı: 35",
+    "deneyim isteniyor: 2 yıl",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/cinarcik-belediyesi-4-memur-alim-ilani",
+  "baslik": "Çınarcık Belediyesi 4 Memur Alım İlanı",
+  "unvanlar": [
+   "Mühendis",
+   "Mimar",
+   "Şehir Plancısı",
+   "Memur",
+   "Açık Mühendis alımları →",
+   "Yalova memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Kadrolu memur · KPSS + Sözlü sınav · Online",
+  "son_basvuru": "2027-01-22",
+  "baslangic": "2027-04-08",
+  "son_saat": null,
+  "istihdam": "Kadrolu memur",
+  "sinav": "KPSS + Sözlü sınav",
+  "basvuru_yolu": "Online",
+  "yer": "Yalova",
+  "kadro": 4,
+  "ogrenim": [],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [
+   "sürücü belgesi"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
+    "belge/sertifika: sürücü belgesi"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/duzce-universitesi-15-sozlesmeli-personel-alim-ilani",
+  "baslik": "Düzce Üniversitesi 15 Sözleşmeli Personel Alım İlanı",
+  "unvanlar": [
+   "Mühendis",
+   "Teknisyen",
+   "Destek Personeli",
+   "Koruma ve Güvenlik Görevlisi",
+   "Açık Mühendis alımları →",
+   "Düzce memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · KPSS",
+  "son_basvuru": "2027-01-22",
+  "baslangic": null,
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS",
+  "basvuru_yolu": null,
+  "yer": "Düzce",
+  "kadro": 15,
+  "ogrenim": [],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [
+   "sertifika"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
+    "belge/sertifika: sertifika"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/kastamonu-belediyesi-4-sozlesmeli-personel-alim-ilani",
+  "baslik": "Kastamonu Belediyesi 4 Sözleşmeli Personel Alım İlanı",
+  "unvanlar": [
+   "Mühendis",
+   "Teknisyen",
+   "Arkeolog",
+   "Sanat Tarihçisi",
+   "Açık Mühendis alımları →",
+   "Kastamonu memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · KPSS + Sözlü sınav · Online",
+  "son_basvuru": "2027-01-22",
+  "baslangic": "2027-06-01",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS + Sözlü sınav",
+  "basvuru_yolu": "Online",
+  "yer": "Kastamonu",
+  "kadro": 4,
+  "ogrenim": [],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [
+   "sürücü belgesi"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
+    "belge/sertifika: sürücü belgesi"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/kiyi-emniyeti-genel-mudurlugu-18-isci-alimi",
+  "baslik": "Kıyı Emniyeti Genel Müdürlüğü 18 İşçi Alımı",
+  "unvanlar": [
+   "Mühendis",
+   "İkinci Mühendis",
+   "Büro Personeli",
+   "İkinci Kaptan",
+   "İstanbul",
+   "Açık Mühendis alımları →",
+   "İstanbul memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Sürekli işçi · Yazılı sınav + Sözlü sınav",
+  "son_basvuru": "2027-01-22",
+  "baslangic": null,
+  "son_saat": null,
+  "istihdam": "Sürekli işçi",
+  "sinav": "Yazılı sınav + Sözlü sınav",
+  "basvuru_yolu": null,
+  "yer": "İstanbul",
+  "kadro": 18,
+  "ogrenim": [],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/malatya-su-ve-kanalizasyon-idaresi-20-memur-alim-ilani",
+  "baslik": "Malatya Su ve Kanalizasyon İdaresi 20 Memur Alım İlanı",
+  "unvanlar": [
+   "Mühendis",
+   "Tekniker",
+   "Açık Mühendis alımları →",
+   "Malatya memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Kadrolu memur · KPSS + Sözlü sınav",
+  "son_basvuru": "2027-01-22",
+  "baslangic": null,
+  "son_saat": null,
+  "istihdam": "Kadrolu memur",
+  "sinav": "KPSS + Sözlü sınav",
+  "basvuru_yolu": null,
+  "yer": "Malatya",
+  "kadro": 20,
+  "ogrenim": [],
+  "kpss_turleri": [
+   3,
+   93
+  ],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/manavgat-belediyesi-20-memur-alim-ilani",
+  "baslik": "Manavgat Belediyesi 20 Memur Alım İlanı",
+  "unvanlar": [
+   "Mühendis",
+   "Şehir Plancısı",
+   "Tekniker",
+   "Veteriner Hekim",
+   "Zabıta Memuru",
+   "Açık Mühendis alımları →",
+   "Antalya memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Kadrolu memur · Sözlü sınav + Uygulamalı sınav · Online",
+  "son_basvuru": "2027-01-22",
+  "baslangic": null,
+  "son_saat": null,
+  "istihdam": "Kadrolu memur",
+  "sinav": "Sözlü sınav + Uygulamalı sınav",
+  "basvuru_yolu": "Online",
+  "yer": "Antalya",
+  "kadro": 20,
+  "ogrenim": [],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/pazaryolu-belediyesi-3-memur-alim-ilani",
+  "baslik": "Pazaryolu Belediyesi 3 Memur Alım İlanı",
+  "unvanlar": [
+   "Mühendis",
+   "Memur",
+   "Açık Mühendis alımları →",
+   "Erzurum memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Kadrolu memur · KPSS + Sözlü sınav",
+  "son_basvuru": "2027-01-22",
+  "baslangic": null,
+  "son_saat": null,
+  "istihdam": "Kadrolu memur",
+  "sinav": "KPSS + Sözlü sınav",
+  "basvuru_yolu": null,
+  "yer": "Erzurum",
+  "kadro": 3,
+  "ogrenim": [],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sürücü belgesi"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sürücü belgesi"
    ],
    "oncelikli": false
   }
