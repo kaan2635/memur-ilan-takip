@@ -1,6 +1,6 @@
 # Açık ilanlar — 16.12.2026
 
-Profil: E-E lisans · KPSS 2026. Toplam **55** uygun/kontrol edilecek ilan.
+Profil: E-E lisans · KPSS 2026. Toplam **58** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et 📍 **İçişleri Bak. 1170 Sözleşmeli Personel Alımı**
    Son başvuru: 18.12.2026 16:00 (2 gün kaldı)
@@ -248,6 +248,16 @@ Profil: E-E lisans · KPSS 2026. Toplam **55** uygun/kontrol edilecek ilan.
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/tika-20-alan-uzmani-alimi
 
+⚠️ Kontrol et  **Balıkesir Üniversitesi 309 Sözleşmeli Personel Alım İlanı**
+   Son başvuru: 25.12.2026 (9 gün kaldı)
+   Unvanlar: Diyetisyen, Hemşire, Mühendis, Destek Personeli
+   Yer: Balıkesir · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
+   • asgari puan: P3≥60, P93≥60, P94≥60
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sürücü belgesi, sertifika, SGK dökümü
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/balikesir-universitesi-309-sozlesmeli-personel-alim-ilani
+
 ⚠️ Kontrol et  **Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alımı**
    Son başvuru: 25.12.2026 23:59 (9 gün kaldı)
    Unvanlar: Destek Personeli (Temizlik Görevlisi), Destek Personeli (Şoför), Destek Personeli (Aşçı), Gıda Mühendisi
@@ -411,6 +421,28 @@ Profil: E-E lisans · KPSS 2026. Toplam **55** uygun/kontrol edilecek ilan.
    • belge/sertifika: sertifika
    Başvuru: Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/saglik-bilimleri-universitesi-2-bilisim-personeli-alim-ilani
+
+⚠️ Kontrol et  **Sakarya Üniversitesi 4 Bilişim Personeli Alım İlanı**
+   Son başvuru: 29.12.2026 (13 gün kaldı)
+   Unvanlar: Sistem Uzmanı, Yazılım Geliştirme Uzmanı, Mobil Uygulama Geliştirme Uzmanı, Açık Sistem Uzmanı alımları →
+   Yer: Sakarya · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • asgari puan: P3≥70
+   • deneyim isteniyor: 3 yıl
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sertifika
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-alim-ilani
+
+⚠️ Kontrol et  **Sakarya Üniversitesi 4 Bilişim Personeli Memor Alım İlanı**
+   Son başvuru: 29.12.2026 (13 gün kaldı)
+   Unvanlar: Sistem Uzmanı, Yazılım Geliştirme Uzmanı, Mobil Uygulama Geliştirme Uzmanı, Açık Sistem Uzmanı alımları →
+   Yer: Sakarya · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • asgari puan: P3≥70
+   • deneyim isteniyor: 3–5 yıl (bazı unvanlarda)
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sertifika
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-memor-alim-ilani
 
 ⚠️ Kontrol et  **Millî Savunma Bakanlığı 57 Kıdemli Memur Alım İlanı**
    Son başvuru: 31.12.2026 (15 gün kaldı)

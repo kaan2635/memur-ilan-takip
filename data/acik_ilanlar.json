@@ -1435,6 +1435,91 @@
   }
  },
  {
+  "url": "https://www.memurjet.com/is-ilanlari/balikesir-universitesi-309-sozlesmeli-personel-alim-ilani",
+  "baslik": "Balıkesir Üniversitesi 309 Sözleşmeli Personel Alım İlanı",
+  "unvanlar": [
+   "Diyetisyen",
+   "Hemşire",
+   "Mühendis",
+   "Destek Personeli",
+   "Psikolog",
+   "Sağlık Teknikeri",
+   "Bilgisayar Mühendisi",
+   "Büro Personeli",
+   "Fizyoterapist",
+   "Şoför",
+   "Tekniker",
+   "Teknisyen",
+   "Açık Diyetisyen alımları →",
+   "Balıkesir memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2026-12-25",
+  "baslangic": "2026-08-03",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Balıkesir",
+  "kadro": 309,
+  "ogrenim": [
+   "Lise · Ortaöğretim mezunu (Büro Personeli, Destek Personeli, Teknisyen, Hemşire)",
+   "Ön lisans · Büro Yönetimi, Sekreterlik, Ofis Teknolojileri (Büro Personeli Kodu 01-03)",
+   "Ön lisans · Bilgisayar Programcılığı, Bilgisayar Teknolojisi (Tekniker Kodu 11)",
+   "Ön lisans · İnşaat, İnşaat Teknikerliği (Tekniker Kodu 12)",
+   "Ön lisans · Elektrik, Elektronik Teknolojileri (Sağlık Teknikeri Kodu 23)",
+   "Ön lisans · Radyoloji, Tıbbi Görüntüleme Teknikleri (Tekniker Kodu 13)",
+   "Ön lisans · Eczane Teknikerliği, Eczane Hizmetleri (Sağlık Teknikeri Kodu 24)",
+   "Ön lisans · Diyaliz Teknikerliği (Sağlık Teknikeri Kodu 25)",
+   "Ön lisans · Anestezi, Anestezi Teknikerliği (Sağlık Teknikeri Kodu 26)",
+   "Lisans · Bilgisayar Mühendisliği (Bilgisayar Mühendisi Kodu 09)",
+   "Lisans · Biyomedikal Mühendisliği (Mühendis Kodu 10)",
+   "Lisans · İşletme, Maliye, İktisat, Lojistik Yönetimi (Destek Personeli Kodu 06)",
+   "Lisans · Herhangi bir Lisans Programı (Destek Personeli Kodu 05, Büro Personeli Kodu 02)",
+   "Lisans · Hemşirelik, Sağlık Memurluğu (Hemşire Kodu 20-21)",
+   "Lisans · Psikoloji (Psikolog Kodu 18)",
+   "Lisans · Fizik Tedavi ve Rehabilitasyon (Fizyoterapist Kodu 22)",
+   "Yüksek lisans · Beslenme ve Diyetetik Lisans + Yüksek Lisans (Diyetisyen Kodu 19)",
+   "Yüksek lisans · Psikoloji Lisans + Klinik Psikoloji Yüksek Lisans (Psikolog Kodu 18)"
+  ],
+  "kpss_turleri": [
+   3,
+   93,
+   94
+  ],
+  "kpss_asgari": {
+   "3": 60.0,
+   "93": 60.0,
+   "94": 60.0
+  },
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sürücü belgesi",
+   "sertifika",
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "herhangi bir lisans / bölüm kısıtı yok",
+   "uyarilar": [
+    "asgari puan: P3≥60, P93≥60, P94≥60",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sürücü belgesi, sertifika, SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
   "url": "https://www.memurjet.com/is-ilanlari/doga-koruma-ve-milli-406-sozlesmeli-personel-alimi",
   "baslik": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alımı",
   "unvanlar": [
@@ -2390,6 +2475,118 @@
    "uyarilar": [
     "asgari puan: P3≥70",
     "deneyim isteniyor: 3 yıl",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sertifika"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-alim-ilani",
+  "baslik": "Sakarya Üniversitesi 4 Bilişim Personeli Alım İlanı",
+  "unvanlar": [
+   "Sistem Uzmanı",
+   "Yazılım Geliştirme Uzmanı",
+   "Mobil Uygulama Geliştirme Uzmanı",
+   "Açık Sistem Uzmanı alımları →",
+   "Sakarya memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · KPSS + Sözlü sınav · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2026-12-29",
+  "baslangic": "2026-08-03",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS + Sözlü sınav",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Sakarya",
+  "kadro": 4,
+  "ogrenim": [
+   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektronik Mühendisliği veya Elektrik ve Elektronik Mühendisliği"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {
+   "3": 70.0
+  },
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   3
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sertifika"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "asgari puan: P3≥70",
+    "deneyim isteniyor: 3 yıl",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sertifika"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-memor-alim-ilani",
+  "baslik": "Sakarya Üniversitesi 4 Bilişim Personeli Memor Alım İlanı",
+  "unvanlar": [
+   "Sistem Uzmanı",
+   "Yazılım Geliştirme Uzmanı",
+   "Mobil Uygulama Geliştirme Uzmanı",
+   "Açık Sistem Uzmanı alımları →",
+   "Sakarya memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · KPSS + Sözlü sınav · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2026-12-29",
+  "baslangic": "2026-08-03",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS + Sözlü sınav",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Sakarya",
+  "kadro": 4,
+  "ogrenim": [
+   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {
+   "3": 70.0
+  },
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   3,
+   5
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sertifika"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "asgari puan: P3≥70",
+    "deneyim isteniyor: 3–5 yıl (bazı unvanlarda)",
     "YDS/yabancı dil belgesi geçiyor",
     "belge/sertifika: sertifika"
    ],
