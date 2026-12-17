@@ -1,6 +1,6 @@
 # Açık ilanlar — 17.12.2026
 
-Profil: E-E lisans · KPSS 2026. Toplam **59** uygun/kontrol edilecek ilan.
+Profil: E-E lisans · KPSS 2026. Toplam **61** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et 📍 **İçişleri Bak. 1170 Sözleşmeli Personel Alımı**
    Son başvuru: 18.12.2026 16:00 (1 gün kaldı)
@@ -190,16 +190,6 @@ Profil: E-E lisans · KPSS 2026. Toplam **59** uygun/kontrol edilecek ilan.
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/balikesir-universitesi-309-sozlesmeli-personel-alim-ilani
 
-⚠️ Kontrol et  **Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alımı**
-   Son başvuru: 25.12.2026 23:59 (8 gün kaldı)
-   Unvanlar: Destek Personeli (Temizlik Görevlisi), Destek Personeli (Şoför), Destek Personeli (Aşçı), Gıda Mühendisi
-   Yer: Türkiye geneli · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
-   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
-   • asgari puan: P3≥50, P93≥50, P94≥50
-   • belge/sertifika: sürücü belgesi, sertifika, SGK dökümü
-   Başvuru: e-Devlet / Kariyer Kapısı
-   https://www.memurjet.com/is-ilanlari/doga-koruma-ve-milli-406-sozlesmeli-personel-alimi
-
 ⚠️ Kontrol et  **Erzincan Binali Yıldırım Üni. 6 Memur Alım İlanı**
    Son başvuru: 25.12.2026 (8 gün kaldı)
    Unvanlar: Büro Personeli, Diyetisyen, Mühendis, Açık Büro Personeli alımları →
@@ -278,6 +268,38 @@ Profil: E-E lisans · KPSS 2026. Toplam **59** uygun/kontrol edilecek ilan.
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/yurtdisi-turkler-ve-akraba-11-alan-uzmani-alimi
 
+⚠️ Kontrol et  **Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alımı**
+   Son başvuru: 27.12.2026 23:59 (10 gün kaldı)
+   Unvanlar: Destek Personeli (Temizlik Görevlisi), Destek Personeli (Şoför), Destek Personeli (Aşçı), Gıda Mühendisi
+   Yer: Türkiye geneli · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   • asgari puan: P3≥50, P93≥50, P94≥50
+   • belge/sertifika: sürücü belgesi, sertifika, SGK dökümü
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/doga-koruma-ve-milli-406-sozlesmeli-personel-alimi
+
+⚠️ Kontrol et  **Doğa Koruma ve Milli Parklar 8 Bilişim Personeli Alımı**
+   Son başvuru: 27.12.2026 23:59 (10 gün kaldı)
+   Unvanlar: Kıdemli DevOps Uzmanı, Kalite Güvence (KG) ve Test Uzmanı, Kıdemli Yazılım Uzmanı, Yapay Zekâ Uzmanı
+   Yer: Ankara · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • asgari puan: P3≥70
+   • deneyim isteniyor: 3 yıl
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sertifika
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/doga-koruma-ve-milli-parklar-8-bilisim-personeli-alimi
+
+⚠️ Kontrol et  **Sağlık Bilimleri Üniversitesi 2 Bilişim Personeli Alım İlanı**
+   Son başvuru: 27.12.2026 (10 gün kaldı)
+   Unvanlar: Yapay Zekâ Uzmanı, Sözleşmeli Bilişim Personeli, İstanbul, Açık Yapay Zekâ Uzmanı alımları →
+   Yer: İstanbul · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • asgari puan: P3≥70
+   • deneyim isteniyor: 3 yıl
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sertifika
+   Başvuru: Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/saglik-bilimleri-universitesi-2-bilisim-personeli-alim-ilani
+
 ⚠️ Kontrol et  **Kayseri Üniversitesi 3 Sözleşmeli Personel Memur Alım İlanı**
    Son başvuru: 28.12.2026 (11 gün kaldı)
    Unvanlar: Psikolog, Büro Personeli, Açık Psikolog alımları →, Kayseri memur alımı →
@@ -343,39 +365,6 @@ Profil: E-E lisans · KPSS 2026. Toplam **59** uygun/kontrol edilecek ilan.
    Başvuru: Online
    https://www.memurjet.com/is-ilanlari/istanbul-buyuksehir-belediyesi-1-uygulama-memur-alim-ilani
 
-⚠️ Kontrol et  **Sağlık Bilimleri Üniversitesi 2 Bilişim Personeli Alım İlanı**
-   Son başvuru: 29.12.2026 (12 gün kaldı)
-   Unvanlar: Yapay Zekâ Uzmanı, Sözleşmeli Bilişim Personeli, İstanbul, Açık Yapay Zekâ Uzmanı alımları →
-   Yer: İstanbul · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
-   • asgari puan: P3≥70
-   • deneyim isteniyor: 3 yıl
-   • YDS/yabancı dil belgesi geçiyor
-   • belge/sertifika: sertifika
-   Başvuru: Kariyer Kapısı
-   https://www.memurjet.com/is-ilanlari/saglik-bilimleri-universitesi-2-bilisim-personeli-alim-ilani
-
-⚠️ Kontrol et  **Sakarya Üniversitesi 4 Bilişim Personeli Alım İlanı**
-   Son başvuru: 29.12.2026 (12 gün kaldı)
-   Unvanlar: Sistem Uzmanı, Yazılım Geliştirme Uzmanı, Mobil Uygulama Geliştirme Uzmanı, Açık Sistem Uzmanı alımları →
-   Yer: Sakarya · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
-   • asgari puan: P3≥70
-   • deneyim isteniyor: 3 yıl
-   • YDS/yabancı dil belgesi geçiyor
-   • belge/sertifika: sertifika
-   Başvuru: e-Devlet / Kariyer Kapısı
-   https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-alim-ilani
-
-⚠️ Kontrol et  **Sakarya Üniversitesi 4 Bilişim Personeli Memor Alım İlanı**
-   Son başvuru: 29.12.2026 (12 gün kaldı)
-   Unvanlar: Sistem Uzmanı, Yazılım Geliştirme Uzmanı, Mobil Uygulama Geliştirme Uzmanı, Açık Sistem Uzmanı alımları →
-   Yer: Sakarya · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
-   • asgari puan: P3≥70
-   • deneyim isteniyor: 3–5 yıl (bazı unvanlarda)
-   • YDS/yabancı dil belgesi geçiyor
-   • belge/sertifika: sertifika
-   Başvuru: e-Devlet / Kariyer Kapısı
-   https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-memor-alim-ilani
-
 ⚠️ Kontrol et  **Millî Savunma Bakanlığı 57 Kıdemli Memur Alım İlanı**
    Son başvuru: 31.12.2026 (14 gün kaldı)
    Unvanlar: Kıdemli Yazılım Geliştirme Mimarı, Kıdemli Siber Güvenlik Uzmanı, Veri Tabanı Uzmanı
@@ -386,16 +375,38 @@ Profil: E-E lisans · KPSS 2026. Toplam **59** uygun/kontrol edilecek ilan.
    Başvuru: Online
    https://www.memurjet.com/is-ilanlari/milli-savunma-bakanligi-57-kidemli-memur-alim-ilani
 
-⚠️ Kontrol et  **TMO 8 Müfettiş Yardımcısı Memur Alım İlanı**
-   Son başvuru: 08.01.2027 (22 gün kaldı)
-   Unvanlar: Müfettiş Yardımcısı, Açık Müfettiş Yardımcısı alımları →, Ankara memur alımı →
-   Yer: Ankara · Kadrolu memur · herhangi bir lisans / bölüm kısıtı yok
+⚠️ Kontrol et  **Sağlık Bakanlığı 9 Sözleşmeli Bilişim Personeli Alımı**
+   Son başvuru: 04.01.2027 15:00 (18 gün kaldı)
+   Unvanlar: Kıdemli Yazılım Uzmanı, Yapay Zekâ Uzmanı, Kıdemli Siber Güvenlik Uzmanı, Kıdemli Sistem Uzmanı
+   Yer: Ankara · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • asgari puan: P3≥70
-   • yaş sınırı: 35
+   • deneyim isteniyor: 3–5 yıl (bazı unvanlarda)
    • YDS/yabancı dil belgesi geçiyor
-   • belge/sertifika: sürücü belgesi
-   Başvuru: Kariyer Kapısı / Şahsen / Posta
-   https://www.memurjet.com/is-ilanlari/tmo-8-mufettis-yardimcisi-memur-alim-ilani
+   • belge/sertifika: sertifika, SGK dökümü
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alimi
+
+⚠️ Kontrol et  **Sakarya Üniversitesi 4 Bilişim Personeli Alım İlanı**
+   Son başvuru: 04.01.2027 (18 gün kaldı)
+   Unvanlar: Sistem Uzmanı, Yazılım Geliştirme Uzmanı, Mobil Uygulama Geliştirme Uzmanı, Açık Sistem Uzmanı alımları →
+   Yer: Sakarya · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • asgari puan: P3≥70
+   • deneyim isteniyor: 3 yıl
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sertifika
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-alim-ilani
+
+⚠️ Kontrol et  **Sakarya Üniversitesi 4 Bilişim Personeli Memor Alım İlanı**
+   Son başvuru: 04.01.2027 (18 gün kaldı)
+   Unvanlar: Sistem Uzmanı, Yazılım Geliştirme Uzmanı, Mobil Uygulama Geliştirme Uzmanı, Açık Sistem Uzmanı alımları →
+   Yer: Sakarya · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • asgari puan: P3≥70
+   • deneyim isteniyor: 3–5 yıl (bazı unvanlarda)
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sertifika
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-memor-alim-ilani
 
 ⚠️ Kontrol et  **Ankara Kalkınma Ajansı 2 Sözleşmeli Personel Alımı**
    Son başvuru: 11.01.2027 (25 gün kaldı) · başvuru 25.12'de açılıyor
@@ -543,3 +554,14 @@ Profil: E-E lisans · KPSS 2026. Toplam **59** uygun/kontrol edilecek ilan.
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    Başvuru: Online
    https://www.memurjet.com/is-ilanlari/silopi-belediyesi-5-memur-alim-ilani
+
+⚠️ Kontrol et  **TMO 8 Müfettiş Yardımcısı Memur Alım İlanı**
+   Son başvuru: 12.03.2027 (85 gün kaldı)
+   Unvanlar: Müfettiş Yardımcısı, Açık Müfettiş Yardımcısı alımları →, Ankara memur alımı →
+   Yer: Ankara · Kadrolu memur · herhangi bir lisans / bölüm kısıtı yok
+   • asgari puan: P3≥70
+   • yaş sınırı: 35
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sürücü belgesi
+   Başvuru: Kariyer Kapısı / Şahsen / Posta
+   https://www.memurjet.com/is-ilanlari/tmo-8-mufettis-yardimcisi-memur-alim-ilani

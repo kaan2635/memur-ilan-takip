@@ -2252,7 +2252,15 @@
   "bildirilen": true,
   "hatirlatilan": true,
   "ilk_gorulme": "2026-12-04",
-  "son_basvuru": "2026-12-25",
+  "son_basvuru": "2026-12-27",
+  "sonuc": "DIKKAT"
+ },
+ "https://www.memurjet.com/is-ilanlari/doga-koruma-ve-milli-parklar-8-bilisim-personeli-alimi": {
+  "baslik": "Doğa Koruma ve Milli Parklar 8 Bilişim Personeli Alımı",
+  "bildirilen": true,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-17",
+  "son_basvuru": "2026-12-27",
   "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/doganyol-belediye-2-cozumleyici-alimi": {
@@ -3471,12 +3479,20 @@
   "son_basvuru": "2027-01-08",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/hazine-ve-maliye-bakanligi-100-vergi-mufettis-yardimcisi-alimi": {
+  "baslik": "Hazine ve Maliye Bakanlığı 100 Vergi Müfettiş Yardımcısı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-17",
+  "son_basvuru": "2027-03-12",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/hazine-ve-maliye-bakanligi-124-isci-alim-ilani": {
   "baslik": "Hazine ve Maliye Bakanlığı 124 İşçi Alım İlanı",
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
-  "son_basvuru": "2027-01-08",
+  "son_basvuru": "2027-03-12",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/hazine-ve-maliye-bakanligi-5-uzman-memur-alim-ilani": {
@@ -5212,7 +5228,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-08",
+  "son_basvuru": "2027-03-12",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/manisa-celal-bayar-uni-142-sozlesmeli-personel-alim-ilani": {
@@ -6383,6 +6399,14 @@
   "son_basvuru": "2026-12-31",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alimi": {
+  "baslik": "Sağlık Bakanlığı 9 Sözleşmeli Bilişim Personeli Alımı",
+  "bildirilen": true,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-17",
+  "son_basvuru": "2027-01-04",
+  "sonuc": "DIKKAT"
+ },
  "https://www.memurjet.com/is-ilanlari/saglik-bilimleri-uni-13-destek-personeli-alim-ilani": {
   "baslik": "Sağlık Bilimleri Üni. 13 Destek Personeli Alım İlanı",
   "bildirilen": false,
@@ -6428,7 +6452,7 @@
   "bildirilen": true,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-15",
-  "son_basvuru": "2026-12-29",
+  "son_basvuru": "2026-12-27",
   "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/saglik-bilimleri-universitesi-236-ogretim-uyesi-alimi": {
@@ -6524,7 +6548,7 @@
   "bildirilen": true,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-16",
-  "son_basvuru": "2026-12-29",
+  "son_basvuru": "2027-01-04",
   "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-memor-alim-ilani": {
@@ -6532,7 +6556,7 @@
   "bildirilen": true,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-16",
-  "son_basvuru": "2026-12-29",
+  "son_basvuru": "2027-01-04",
   "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/sakarya-universitesi-6-ogretim-uyesi-memur-alim-ilani": {
@@ -7476,7 +7500,7 @@
   "bildirilen": true,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-08",
+  "son_basvuru": "2027-03-12",
   "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/tobb-ekonomi-ve-teknoloji-universitesi-12-memur-alim-ilani": {
@@ -8036,7 +8060,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-08",
+  "son_basvuru": "2027-03-12",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/van-yuzuncu-yil-universitesi-86-ogretim-uyesi-alimi": {
