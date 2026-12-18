@@ -1,6 +1,6 @@
 # Açık ilanlar — 18.12.2026
 
-Profil: E-E lisans · KPSS 2026. Toplam **61** uygun/kontrol edilecek ilan.
+Profil: E-E lisans · KPSS 2026. Toplam **62** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et 📍 **İçişleri Bak. 1170 Sözleşmeli Personel Alımı**
    Son başvuru: 18.12.2026 16:00 (bugün)
@@ -50,6 +50,14 @@ Profil: E-E lisans · KPSS 2026. Toplam **61** uygun/kontrol edilecek ilan.
    Yer: Yozgat · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    Başvuru: Kariyer Kapısı / Şahsen
    https://www.memurjet.com/is-ilanlari/yozgat-bozok-universitesi-72-personel-memur-alim-ilani
+
+✅ Uygun  **Süleyman Demirel Üniversitesi 68 Sözleşmeli Memur Alımı**
+   Son başvuru: 28.12.2026 (10 gün kaldı)
+   Unvanlar: İklimlendirme ve Soğutma Teknisyeni, Hemşire, Sağlık Teknikeri, Perfüzyonist
+   Yer: Isparta · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • belge/sertifika: sertifika
+   Başvuru: e-Devlet / Kariyer Kapısı / Şahsen
+   https://www.memurjet.com/is-ilanlari/suleyman-demirel-universitesi-68-sozlesmeli-memur-alimi
 
 ✅ Uygun  **Kültür ve Turizm Bak. 6 Sözleşmeli Restoratör Alımı**
    Son başvuru: 30.12.2026 (12 gün kaldı)

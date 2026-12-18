@@ -3623,6 +3623,14 @@
   "son_basvuru": "2026-09-30",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/inonu-universitesi-112-sozlesmeli-personel-alim-ilani": {
+  "baslik": "İnönü Üniversitesi 112 Sözleşmeli Personel Alım İlanı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-18",
+  "son_basvuru": "2026-12-23",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/inonu-universitesi-23-ogretim-uyesi-alimi": {
   "baslik": "İnönü Üniversitesi 23 Öğretim Üyesi Alımı",
   "bildirilen": false,
@@ -7126,6 +7134,14 @@
   "ilk_gorulme": "2026-12-14",
   "son_basvuru": "2026-12-28",
   "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/suleyman-demirel-universitesi-68-sozlesmeli-memur-alimi": {
+  "baslik": "Süleyman Demirel Üniversitesi 68 Sözleşmeli Memur Alımı",
+  "bildirilen": true,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-18",
+  "son_basvuru": "2026-12-28",
+  "sonuc": "KESIN"
  },
  "https://www.memurjet.com/is-ilanlari/suleyman-demirel-universitesi-7-ogretim-elemani-alimi": {
   "baslik": "Süleyman Demirel Üniversitesi 7 Öğretim Elemanı Alımı",
