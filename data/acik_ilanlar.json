@@ -1,95 +1,5 @@
 [
  {
-  "url": "https://www.memurjet.com/is-ilanlari/icisleri-bak-1170-sozlesmeli-personel-alimi",
-  "baslik": "İçişleri Bak. 1170 Sözleşmeli Personel Alımı",
-  "unvanlar": [
-   "Arşiv Uzmanı",
-   "Avukat",
-   "Programcı",
-   "Mimar",
-   "Mühendis (Elektrik-Elektronik)",
-   "Mühendis (Makine)",
-   "Büro Personeli",
-   "Çağrı Karşılama Personeli",
-   "Destek Personeli (Aşçı-Aşçı Yardımcısı)",
-   "Destek Personeli (Aşçı-Kasap)",
-   "Destek Personeli (Aşçı-Kebap Ustası)",
-   "Destek Personeli (Aşçı-Pide Ustası)",
-   "Destek Personeli (Aşçı-Tatlı Ustası)",
-   "Destek Personeli (Aşçı)",
-   "Destek Personeli (Bahçıvan)",
-   "Destek Personeli (Boyacı-Badanacı)",
-   "Destek Personeli (Bulaşıkçı)",
-   "Destek Personeli (Garson)",
-   "Destek Personeli (Kaloriferci)",
-   "Destek Personeli (Şoför)",
-   "Destek Personeli (Taş Ustası)",
-   "Destek Personeli (Temizlik Görevlisi)",
-   "Diğer Teknik Hizmet Personeli (Grafiker)",
-   "Diğer Teknik Hizmet Personeli (İstatistikçi)",
-   "Koruma ve Güvenlik Görevlisi (Silahlı)",
-   "Mühendis (Bilgisayar)",
-   "Mühendis (Çevre)",
-   "Mühendis (İnşaat)",
-   "Mühendis (Maden)",
-   "Psikolog",
-   "Tekniker (Elektrik-Elektronik)",
-   "Tekniker (Elektronik Haberleşme Teknolojisi)",
-   "Teknisyen (Elektrik-Elektronik)",
-   "Teknisyen (Klima)",
-   "Teknisyen (Marangoz)",
-   "Teknisyen (Motor)",
-   "Teknisyen (Sıhhi Tesisat)"
-  ],
-  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-25-icisleri-bakanligi-1170-sozlesmeli-personel-alacak-20261207",
-  "meta": "4/B Sözleşmeli · Sözlü sınav + Uygulamalı sınav · e-Devlet",
-  "son_basvuru": "2026-12-18",
-  "baslangic": "2026-12-07",
-  "son_saat": "16:00",
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "Sözlü sınav + Uygulamalı sınav",
-  "basvuru_yolu": "e-Devlet",
-  "yer": "Türkiye geneli",
-  "kadro": 1170,
-  "ogrenim": [],
-  "kpss_turleri": [
-   3,
-   93,
-   94
-  ],
-  "kpss_asgari": {
-   "3": 60.0,
-   "93": 60.0,
-   "94": 60.0
-  },
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": 35,
-  "yds": true,
-  "belgeler": [
-   "sürücü belgesi",
-   "sertifika",
-   "SGK dökümü"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": true,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
-    "asgari puan: P3≥60, P93≥60, P94≥60",
-    "yaş sınırı: 35",
-    "YDS/yabancı dil belgesi geçiyor",
-    "belge/sertifika: sürücü belgesi, sertifika, SGK dökümü"
-   ],
-   "oncelikli": true
-  }
- },
- {
   "url": "https://www.memurjet.com/is-ilanlari/genclik-ve-spor-bakanligi-190-sozlesmeli-memur-alim-ilani",
   "baslik": "Gençlik ve Spor Bakanlığı 190 Sözleşmeli Memur Alım İlanı",
   "unvanlar": [
@@ -500,152 +410,86 @@
   }
  },
  {
-  "url": "https://www.memurjet.com/is-ilanlari/hakimler-ve-savcilar-kurulu-8-memur-alimi",
-  "baslik": "Hâkimler ve Savcılar Kurulu 8 Memur Alımı",
+  "url": "https://www.memurjet.com/is-ilanlari/balikesir-universitesi-309-sozlesmeli-personel-alim-ilani",
+  "baslik": "Balıkesir Üniversitesi 309 Sözleşmeli Personel Alım İlanı",
   "unvanlar": [
-   "Veri Hazırlama ve Kontrol İşletmeni"
+   "Diyetisyen",
+   "Hemşire",
+   "Mühendis",
+   "Destek Personeli",
+   "Psikolog",
+   "Sağlık Teknikeri",
+   "Bilgisayar Mühendisi",
+   "Büro Personeli",
+   "Fizyoterapist",
+   "Şoför",
+   "Tekniker",
+   "Teknisyen",
+   "Açık Diyetisyen alımları →",
+   "Balıkesir memur alımı →"
   ],
   "resmi_kaynak": null,
-  "meta": "Kadrolu memur · Sözlü sınav + Uygulamalı sınav · e-Devlet / Kariyer Kapısı",
-  "son_basvuru": "2026-12-18",
-  "baslangic": "2026-12-14",
+  "meta": "4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2026-12-21",
+  "baslangic": "2026-08-03",
   "son_saat": null,
-  "istihdam": "Kadrolu memur",
-  "sinav": "Sözlü sınav + Uygulamalı sınav",
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS",
   "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
-  "yer": "Ankara",
-  "kadro": 8,
-  "ogrenim": [],
+  "yer": "Balıkesir",
+  "kadro": 309,
+  "ogrenim": [
+   "Lise · Ortaöğretim mezunu (Büro Personeli, Destek Personeli, Teknisyen, Hemşire)",
+   "Ön lisans · Büro Yönetimi, Sekreterlik, Ofis Teknolojileri (Büro Personeli Kodu 01-03)",
+   "Ön lisans · Bilgisayar Programcılığı, Bilgisayar Teknolojisi (Tekniker Kodu 11)",
+   "Ön lisans · İnşaat, İnşaat Teknikerliği (Tekniker Kodu 12)",
+   "Ön lisans · Elektrik, Elektronik Teknolojileri (Sağlık Teknikeri Kodu 23)",
+   "Ön lisans · Radyoloji, Tıbbi Görüntüleme Teknikleri (Tekniker Kodu 13)",
+   "Ön lisans · Eczane Teknikerliği, Eczane Hizmetleri (Sağlık Teknikeri Kodu 24)",
+   "Ön lisans · Diyaliz Teknikerliği (Sağlık Teknikeri Kodu 25)",
+   "Ön lisans · Anestezi, Anestezi Teknikerliği (Sağlık Teknikeri Kodu 26)",
+   "Lisans · Bilgisayar Mühendisliği (Bilgisayar Mühendisi Kodu 09)",
+   "Lisans · Biyomedikal Mühendisliği (Mühendis Kodu 10)",
+   "Lisans · İşletme, Maliye, İktisat, Lojistik Yönetimi (Destek Personeli Kodu 06)",
+   "Lisans · Herhangi bir Lisans Programı (Destek Personeli Kodu 05, Büro Personeli Kodu 02)",
+   "Lisans · Hemşirelik, Sağlık Memurluğu (Hemşire Kodu 20-21)",
+   "Lisans · Psikoloji (Psikolog Kodu 18)",
+   "Lisans · Fizik Tedavi ve Rehabilitasyon (Fizyoterapist Kodu 22)",
+   "Yüksek lisans · Beslenme ve Diyetetik Lisans + Yüksek Lisans (Diyetisyen Kodu 19)",
+   "Yüksek lisans · Psikoloji Lisans + Klinik Psikoloji Yüksek Lisans (Psikolog Kodu 18)"
+  ],
   "kpss_turleri": [
    3,
    93,
    94
   ],
   "kpss_asgari": {
-   "3": 70.0,
-   "93": 70.0,
-   "94": 70.0
+   "3": 60.0,
+   "93": 60.0,
+   "94": 60.0
   },
   "kpss_yillari": [
+   2024,
    2026
   ],
   "kpss_var": true,
   "deneyim_yillari": [],
   "yas_siniri": null,
-  "yds": false,
+  "yds": true,
   "belgeler": [
+   "sürücü belgesi",
    "sertifika",
    "SGK dökümü"
   ],
   "cinsiyet_siniri": null,
-  "listede": true,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "lisans düzeyi",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
-    "asgari puan: P3≥70, P93≥70, P94≥70",
-    "belge/sertifika: sertifika, SGK dökümü"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/karayollari-gn-mud-14-sozlesmeli-personel-alimi",
-  "baslik": "Karayolları Gn. Müd. 14 Sözleşmeli Personel Alımı",
-  "unvanlar": [
-   "Ankara memur alımı →",
-   "Antalya memur alımı →",
-   "Bursa memur alımı →"
-  ],
-  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-625-karayollari-genel-mudurlugu-14-sozlesmeli-personel-alacak-20261203",
-  "meta": "4/B Sözleşmeli · KPSS · Kariyer Kapısı",
-  "son_basvuru": "2026-12-18",
-  "baslangic": "2026-12-03",
-  "son_saat": "23:59",
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS",
-  "basvuru_yolu": "Kariyer Kapısı",
-  "yer": "Ankara, Antalya, Bursa +3 il",
-  "kadro": 14,
-  "ogrenim": [],
-  "kpss_turleri": [
-   3,
-   93
-  ],
-  "kpss_asgari": {
-   "3": 70.0,
-   "93": 70.0
-  },
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [
-   "sürücü belgesi",
-   "sertifika"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": true,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
-    "asgari puan: P3≥70, P93≥70",
-    "belge/sertifika: sürücü belgesi, sertifika"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/sosyal-guvenlik-kurumu-10-sozlesmeli-memur-alim-ilani",
-  "baslik": "Sosyal Güvenlik Kurumu 10 Sözleşmeli Memur Alım İlanı",
-  "unvanlar": [
-   "Kıdemli DevOps Uzmanı",
-   "Veri Tabanı Yöneticisi",
-   "Kıdemli Sistem Uzmanı",
-   "Kıdemli Yazılım Uzmanı",
-   "Açık Kıdemli DevOps Uzmanı alımları →",
-   "Ankara memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · Sözlü sınav · Online",
-  "son_basvuru": "2026-12-18",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "Sözlü sınav",
-  "basvuru_yolu": "Online",
-  "yer": "Ankara",
-  "kadro": 10,
-  "ogrenim": [
-   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği"
-  ],
-  "kpss_turleri": [],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [
-   5,
-   6,
-   7
-  ],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [],
-  "cinsiyet_siniri": null,
   "listede": false,
   "degerlendirme": {
    "sonuc": "DIKKAT",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "neden": "herhangi bir lisans / bölüm kısıtı yok",
    "uyarilar": [
-    "deneyim isteniyor: 5–7 yıl (bazı unvanlarda)"
+    "asgari puan: P3≥60, P93≥60, P94≥60",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sürücü belgesi, sertifika, SGK dökümü"
    ],
    "oncelikli": false
   }
@@ -693,6 +537,120 @@
     "deneyim isteniyor: 5 yıl",
     "YDS/yabancı dil belgesi geçiyor",
     "belge/sertifika: sertifika"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/izmir-demokrasi-universitesi-10-memur-alim-ilani",
+  "baslik": "İzmir Demokrasi Üniversitesi 10 Memur Alım İlanı",
+  "unvanlar": [
+   "Diyetisyen",
+   "Destek Personeli",
+   "Bilgisayar Mühendisi",
+   "Büro Personeli",
+   "İzmir",
+   "Açık Diyetisyen alımları →",
+   "İzmir memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · KPSS · Kariyer Kapısı / Şahsen / Posta / E-posta",
+  "son_basvuru": "2026-12-21",
+  "baslangic": "2026-07-24",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS",
+  "basvuru_yolu": "Kariyer Kapısı / Şahsen / Posta / E-posta",
+  "yer": "İzmir",
+  "kadro": 10,
+  "ogrenim": [
+   "Lisans · Pozisyona göre değişmektedir (Bilgisayar Mühendisliği, Bilişim Sistemleri Mühendisliği, Maliye, Muhasebe ve Finans Yönetimi, İktisat, İşletme, İnsan Kaynakları Yönetimi, Beslenme ve Diyetetik — Destek Personeli için Lise)"
+  ],
+  "kpss_turleri": [
+   3,
+   94
+  ],
+  "kpss_asgari": {
+   "3": 50.0,
+   "94": 50.0
+  },
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": 35,
+  "yds": false,
+  "belgeler": [
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "herhangi bir lisans / bölüm kısıtı yok",
+   "uyarilar": [
+    "asgari puan: P3≥50, P94≥50",
+    "yaş sınırı: 35",
+    "belge/sertifika: SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/izmir-demokrasi-universitesi-10-sozlesmeli-memur-alim-ilani",
+  "baslik": "İzmir Demokrasi Üniversitesi 10 Sözleşmeli Memur Alım İlanı",
+  "unvanlar": [
+   "Diyetisyen",
+   "Destek Personeli",
+   "Bilgisayar Mühendisi",
+   "Büro Personeli",
+   "İzmir",
+   "Açık Diyetisyen alımları →",
+   "İzmir memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı / Şahsen / Posta / E-posta",
+  "son_basvuru": "2026-12-21",
+  "baslangic": "2026-07-24",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı / Şahsen / Posta / E-posta",
+  "yer": "İzmir",
+  "kadro": 10,
+  "ogrenim": [
+   "Lisans · Pozisyona göre değişmektedir: Bilgisayar Mühendisliği / Bilişim Sistemleri Mühendisliği, Maliye / Muhasebe ve Finans Yönetimi / İktisat / İşletme / İnsan Kaynakları Yönetimi, Beslenme ve Diyetetik (Mühendis, Büro Personeli, Diyetisyen için Lisans); Destek Personeli için Lise"
+  ],
+  "kpss_turleri": [
+   3,
+   94
+  ],
+  "kpss_asgari": {
+   "3": 50.0,
+   "94": 50.0
+  },
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": 35,
+  "yds": false,
+  "belgeler": [
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "herhangi bir lisans / bölüm kısıtı yok",
+   "uyarilar": [
+    "asgari puan: P3≥50, P94≥50",
+    "yaş sınırı: 35",
+    "belge/sertifika: SGK dökümü"
    ],
    "oncelikli": false
   }
@@ -766,12 +724,12 @@
    "Büro Yönetimi Elemanı"
   ],
   "resmi_kaynak": null,
-  "meta": "Sürekli işçi · Sözlü sınav · Online",
+  "meta": "Sürekli işçi · Sözlü sınav + KPSS · Online",
   "son_basvuru": "2026-12-21",
   "baslangic": "2026-12-15",
   "son_saat": null,
   "istihdam": "Sürekli işçi",
-  "sinav": "Sözlü sınav",
+  "sinav": "Sözlü sınav + KPSS",
   "basvuru_yolu": "Online",
   "yer": "Ankara, Diyarbakır, Kırklareli +2 il",
   "kadro": 32,
@@ -1178,6 +1136,56 @@
   }
  },
  {
+  "url": "https://www.memurjet.com/is-ilanlari/erzincan-binali-yildirim-uni-6-memur-alim-ilani",
+  "baslik": "Erzincan Binali Yıldırım Üni. 6 Memur Alım İlanı",
+  "unvanlar": [
+   "Büro Personeli",
+   "Diyetisyen",
+   "Mühendis",
+   "Açık Büro Personeli alımları →",
+   "Erzincan memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · KPSS · Online / Şahsen / Posta",
+  "son_basvuru": "2026-12-24",
+  "baslangic": "2026-07-06",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS",
+  "basvuru_yolu": "Online / Şahsen / Posta",
+  "yer": "Erzincan",
+  "kadro": 6,
+  "ogrenim": [
+   "Lisans · Pozisyona göre değişmektedir (Büro Personeli, Diyetisyen, Mühendis)"
+  ],
+  "kpss_turleri": [
+   3,
+   93
+  ],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "herhangi bir lisans / bölüm kısıtı yok",
+   "uyarilar": [
+    "belge/sertifika: SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
   "url": "https://www.memurjet.com/is-ilanlari/harran-universitesi-406-sozlesmeli-personel-memor-alim-ilani",
   "baslik": "Harran Üniversitesi 406 Sözleşmeli Personel Memor Alım İlanı",
   "unvanlar": [
@@ -1504,49 +1512,6 @@
   }
  },
  {
-  "url": "https://www.memurjet.com/is-ilanlari/silopi-belediyesi-5-memur-alim-ilani",
-  "baslik": "Silopi Belediyesi 5 Memur Alım İlanı",
-  "unvanlar": [
-   "Şehir Plancısı",
-   "Psikolog",
-   "Memur",
-   "Açık Şehir Plancısı alımları →",
-   "Şırnak memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "Kadrolu memur · KPSS · Online",
-  "son_basvuru": "2026-12-24",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "Kadrolu memur",
-  "sinav": "KPSS",
-  "basvuru_yolu": "Online",
-  "yer": "Şırnak",
-  "kadro": 5,
-  "ogrenim": [],
-  "kpss_turleri": [],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "lisans düzeyi",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et"
-   ],
-   "oncelikli": false
-  }
- },
- {
   "url": "https://www.memurjet.com/is-ilanlari/trakya-universitesi-6-hemsire-memur-alim-ilani",
   "baslik": "Trakya Üniversitesi 6 Hemşire Memur Alım İlanı",
   "unvanlar": [
@@ -1594,53 +1559,27 @@
   }
  },
  {
-  "url": "https://www.memurjet.com/is-ilanlari/balikesir-universitesi-309-sozlesmeli-personel-alim-ilani",
-  "baslik": "Balıkesir Üniversitesi 309 Sözleşmeli Personel Alım İlanı",
+  "url": "https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-memur-alim-ilani",
+  "baslik": "Yıldız Teknik Üniversitesi 25 Sözleşmeli Memur Alım İlanı",
   "unvanlar": [
-   "Diyetisyen",
-   "Hemşire",
-   "Mühendis",
-   "Destek Personeli",
-   "Psikolog",
-   "Sağlık Teknikeri",
-   "Bilgisayar Mühendisi",
    "Büro Personeli",
-   "Fizyoterapist",
-   "Şoför",
-   "Tekniker",
-   "Teknisyen",
-   "Açık Diyetisyen alımları →",
-   "Balıkesir memur alımı →"
+   "Destek Personeli",
+   "İstanbul",
+   "Açık Büro Personeli alımları →",
+   "İstanbul memur alımı →"
   ],
   "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı",
-  "son_basvuru": "2026-12-25",
-  "baslangic": "2026-08-03",
+  "meta": "4/B Sözleşmeli · KPSS · Kariyer Kapısı / Şahsen / Posta",
+  "son_basvuru": "2026-12-24",
+  "baslangic": "2026-07-23",
   "son_saat": null,
   "istihdam": "4/B Sözleşmeli",
   "sinav": "KPSS",
-  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
-  "yer": "Balıkesir",
-  "kadro": 309,
+  "basvuru_yolu": "Kariyer Kapısı / Şahsen / Posta",
+  "yer": "İstanbul",
+  "kadro": 25,
   "ogrenim": [
-   "Lise · Ortaöğretim mezunu (Büro Personeli, Destek Personeli, Teknisyen, Hemşire)",
-   "Ön lisans · Büro Yönetimi, Sekreterlik, Ofis Teknolojileri (Büro Personeli Kodu 01-03)",
-   "Ön lisans · Bilgisayar Programcılığı, Bilgisayar Teknolojisi (Tekniker Kodu 11)",
-   "Ön lisans · İnşaat, İnşaat Teknikerliği (Tekniker Kodu 12)",
-   "Ön lisans · Elektrik, Elektronik Teknolojileri (Sağlık Teknikeri Kodu 23)",
-   "Ön lisans · Radyoloji, Tıbbi Görüntüleme Teknikleri (Tekniker Kodu 13)",
-   "Ön lisans · Eczane Teknikerliği, Eczane Hizmetleri (Sağlık Teknikeri Kodu 24)",
-   "Ön lisans · Diyaliz Teknikerliği (Sağlık Teknikeri Kodu 25)",
-   "Ön lisans · Anestezi, Anestezi Teknikerliği (Sağlık Teknikeri Kodu 26)",
-   "Lisans · Bilgisayar Mühendisliği (Bilgisayar Mühendisi Kodu 09)",
-   "Lisans · Biyomedikal Mühendisliği (Mühendis Kodu 10)",
-   "Lisans · İşletme, Maliye, İktisat, Lojistik Yönetimi (Destek Personeli Kodu 06)",
-   "Lisans · Herhangi bir Lisans Programı (Destek Personeli Kodu 05, Büro Personeli Kodu 02)",
-   "Lisans · Hemşirelik, Sağlık Memurluğu (Hemşire Kodu 20-21)",
-   "Lisans · Psikoloji (Psikolog Kodu 18)",
-   "Lisans · Fizik Tedavi ve Rehabilitasyon (Fizyoterapist Kodu 22)",
-   "Yüksek lisans · Beslenme ve Diyetetik Lisans + Yüksek Lisans (Diyetisyen Kodu 19)",
-   "Yüksek lisans · Psikoloji Lisans + Klinik Psikoloji Yüksek Lisans (Psikolog Kodu 18)"
+   "Lisans · Pozisyona göre değişmektedir (Büro Personeli: Lisans/Ön Lisans; Destek Personeli: Lise)"
   ],
   "kpss_turleri": [
    3,
@@ -1648,9 +1587,9 @@
    94
   ],
   "kpss_asgari": {
-   "3": 60.0,
-   "93": 60.0,
-   "94": 60.0
+   "3": 70.0,
+   "93": 70.0,
+   "94": 70.0
   },
   "kpss_yillari": [
    2024,
@@ -1658,72 +1597,73 @@
   ],
   "kpss_var": true,
   "deneyim_yillari": [],
-  "yas_siniri": null,
+  "yas_siniri": 35,
   "yds": true,
-  "belgeler": [
-   "sürücü belgesi",
-   "sertifika",
-   "SGK dökümü"
-  ],
+  "belgeler": [],
   "cinsiyet_siniri": null,
   "listede": false,
   "degerlendirme": {
    "sonuc": "DIKKAT",
    "neden": "herhangi bir lisans / bölüm kısıtı yok",
    "uyarilar": [
-    "asgari puan: P3≥60, P93≥60, P94≥60",
-    "YDS/yabancı dil belgesi geçiyor",
-    "belge/sertifika: sürücü belgesi, sertifika, SGK dökümü"
+    "asgari puan: P3≥70, P93≥70, P94≥70",
+    "yaş sınırı: 35",
+    "YDS/yabancı dil belgesi geçiyor"
    ],
    "oncelikli": false
   }
  },
  {
-  "url": "https://www.memurjet.com/is-ilanlari/erzincan-binali-yildirim-uni-6-memur-alim-ilani",
-  "baslik": "Erzincan Binali Yıldırım Üni. 6 Memur Alım İlanı",
+  "url": "https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-personel-alim-ilani",
+  "baslik": "Yıldız Teknik Üniversitesi 25 Sözleşmeli Personel Alım İlanı",
   "unvanlar": [
    "Büro Personeli",
-   "Diyetisyen",
-   "Mühendis",
+   "Destek Personeli",
+   "İstanbul",
    "Açık Büro Personeli alımları →",
-   "Erzincan memur alımı →"
+   "İstanbul memur alımı →"
   ],
   "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS · Online / Şahsen / Posta",
-  "son_basvuru": "2026-12-25",
-  "baslangic": "2026-07-06",
+  "meta": "4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı / Şahsen / Posta",
+  "son_basvuru": "2026-12-24",
+  "baslangic": "2026-07-23",
   "son_saat": null,
   "istihdam": "4/B Sözleşmeli",
   "sinav": "KPSS",
-  "basvuru_yolu": "Online / Şahsen / Posta",
-  "yer": "Erzincan",
-  "kadro": 6,
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı / Şahsen / Posta",
+  "yer": "İstanbul",
+  "kadro": 25,
   "ogrenim": [
-   "Lisans · Pozisyona göre değişmektedir (Büro Personeli, Diyetisyen, Mühendis)"
+   "Lisans · Pozisyona göre değişmektedir (Büro Personeli: Lisans/Önlisans; Destek Personeli: Lise)"
   ],
   "kpss_turleri": [
    3,
-   93
+   93,
+   94
   ],
-  "kpss_asgari": {},
+  "kpss_asgari": {
+   "3": 70.0,
+   "93": 70.0,
+   "94": 70.0
+  },
   "kpss_yillari": [
    2024,
    2026
   ],
   "kpss_var": true,
   "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [
-   "SGK dökümü"
-  ],
+  "yas_siniri": 35,
+  "yds": true,
+  "belgeler": [],
   "cinsiyet_siniri": null,
   "listede": false,
   "degerlendirme": {
    "sonuc": "DIKKAT",
    "neden": "herhangi bir lisans / bölüm kısıtı yok",
    "uyarilar": [
-    "belge/sertifika: SGK dökümü"
+    "asgari puan: P3≥70, P93≥70, P94≥70",
+    "yaş sınırı: 35",
+    "YDS/yabancı dil belgesi geçiyor"
    ],
    "oncelikli": false
   }
@@ -1787,120 +1727,6 @@
    "uyarilar": [
     "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
     "belge/sertifika: sürücü belgesi, sertifika, SGK dökümü"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/izmir-demokrasi-universitesi-10-memur-alim-ilani",
-  "baslik": "İzmir Demokrasi Üniversitesi 10 Memur Alım İlanı",
-  "unvanlar": [
-   "Diyetisyen",
-   "Destek Personeli",
-   "Bilgisayar Mühendisi",
-   "Büro Personeli",
-   "İzmir",
-   "Açık Diyetisyen alımları →",
-   "İzmir memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS · Kariyer Kapısı / Şahsen / Posta / E-posta",
-  "son_basvuru": "2026-12-25",
-  "baslangic": "2026-07-24",
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS",
-  "basvuru_yolu": "Kariyer Kapısı / Şahsen / Posta / E-posta",
-  "yer": "İzmir",
-  "kadro": 10,
-  "ogrenim": [
-   "Lisans · Pozisyona göre değişmektedir (Bilgisayar Mühendisliği, Bilişim Sistemleri Mühendisliği, Maliye, Muhasebe ve Finans Yönetimi, İktisat, İşletme, İnsan Kaynakları Yönetimi, Beslenme ve Diyetetik — Destek Personeli için Lise)"
-  ],
-  "kpss_turleri": [
-   3,
-   94
-  ],
-  "kpss_asgari": {
-   "3": 50.0,
-   "94": 50.0
-  },
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": 35,
-  "yds": false,
-  "belgeler": [
-   "SGK dökümü"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "herhangi bir lisans / bölüm kısıtı yok",
-   "uyarilar": [
-    "asgari puan: P3≥50, P94≥50",
-    "yaş sınırı: 35",
-    "belge/sertifika: SGK dökümü"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/izmir-demokrasi-universitesi-10-sozlesmeli-memur-alim-ilani",
-  "baslik": "İzmir Demokrasi Üniversitesi 10 Sözleşmeli Memur Alım İlanı",
-  "unvanlar": [
-   "Diyetisyen",
-   "Destek Personeli",
-   "Bilgisayar Mühendisi",
-   "Büro Personeli",
-   "İzmir",
-   "Açık Diyetisyen alımları →",
-   "İzmir memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı / Şahsen / Posta / E-posta",
-  "son_basvuru": "2026-12-25",
-  "baslangic": "2026-07-24",
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS",
-  "basvuru_yolu": "e-Devlet / Kariyer Kapısı / Şahsen / Posta / E-posta",
-  "yer": "İzmir",
-  "kadro": 10,
-  "ogrenim": [
-   "Lisans · Pozisyona göre değişmektedir: Bilgisayar Mühendisliği / Bilişim Sistemleri Mühendisliği, Maliye / Muhasebe ve Finans Yönetimi / İktisat / İşletme / İnsan Kaynakları Yönetimi, Beslenme ve Diyetetik (Mühendis, Büro Personeli, Diyetisyen için Lisans); Destek Personeli için Lise"
-  ],
-  "kpss_turleri": [
-   3,
-   94
-  ],
-  "kpss_asgari": {
-   "3": 50.0,
-   "94": 50.0
-  },
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": 35,
-  "yds": false,
-  "belgeler": [
-   "SGK dökümü"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "herhangi bir lisans / bölüm kısıtı yok",
-   "uyarilar": [
-    "asgari puan: P3≥50, P94≥50",
-    "yaş sınırı: 35",
-    "belge/sertifika: SGK dökümü"
    ],
    "oncelikli": false
   }
@@ -1974,116 +1800,6 @@
     "asgari puan: P3≥60, P93≥60, P94≥60",
     "yaş sınırı: 35",
     "belge/sertifika: silahlı güvenlik belgesi, sürücü belgesi, sertifika"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-memur-alim-ilani",
-  "baslik": "Yıldız Teknik Üniversitesi 25 Sözleşmeli Memur Alım İlanı",
-  "unvanlar": [
-   "Büro Personeli",
-   "Destek Personeli",
-   "İstanbul",
-   "Açık Büro Personeli alımları →",
-   "İstanbul memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS · Kariyer Kapısı / Şahsen / Posta",
-  "son_basvuru": "2026-12-25",
-  "baslangic": "2026-07-23",
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS",
-  "basvuru_yolu": "Kariyer Kapısı / Şahsen / Posta",
-  "yer": "İstanbul",
-  "kadro": 25,
-  "ogrenim": [
-   "Lisans · Pozisyona göre değişmektedir (Büro Personeli: Lisans/Ön Lisans; Destek Personeli: Lise)"
-  ],
-  "kpss_turleri": [
-   3,
-   93,
-   94
-  ],
-  "kpss_asgari": {
-   "3": 70.0,
-   "93": 70.0,
-   "94": 70.0
-  },
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": 35,
-  "yds": true,
-  "belgeler": [],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "herhangi bir lisans / bölüm kısıtı yok",
-   "uyarilar": [
-    "asgari puan: P3≥70, P93≥70, P94≥70",
-    "yaş sınırı: 35",
-    "YDS/yabancı dil belgesi geçiyor"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-personel-alim-ilani",
-  "baslik": "Yıldız Teknik Üniversitesi 25 Sözleşmeli Personel Alım İlanı",
-  "unvanlar": [
-   "Büro Personeli",
-   "Destek Personeli",
-   "İstanbul",
-   "Açık Büro Personeli alımları →",
-   "İstanbul memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı / Şahsen / Posta",
-  "son_basvuru": "2026-12-25",
-  "baslangic": "2026-07-23",
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS",
-  "basvuru_yolu": "e-Devlet / Kariyer Kapısı / Şahsen / Posta",
-  "yer": "İstanbul",
-  "kadro": 25,
-  "ogrenim": [
-   "Lisans · Pozisyona göre değişmektedir (Büro Personeli: Lisans/Önlisans; Destek Personeli: Lise)"
-  ],
-  "kpss_turleri": [
-   3,
-   93,
-   94
-  ],
-  "kpss_asgari": {
-   "3": 70.0,
-   "93": 70.0,
-   "94": 70.0
-  },
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": 35,
-  "yds": true,
-  "belgeler": [],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "herhangi bir lisans / bölüm kısıtı yok",
-   "uyarilar": [
-    "asgari puan: P3≥70, P93≥70, P94≥70",
-    "yaş sınırı: 35",
-    "YDS/yabancı dil belgesi geçiyor"
    ],
    "oncelikli": false
   }
@@ -2988,7 +2704,7 @@
   "istihdam": "Sözlü sınav",
   "sinav": "Kariyer Kapısı",
   "basvuru_yolu": null,
-  "yer": "Kırşehir, Nevşehir, Niğde +2 il Çalışma yerleri Bu ilanla 5 ilde alım yapılıyor Aksaray Kırıkkale Kırşehir Nevşehir Niğde Aramanla eşleşen il yok. Bu ilanın başvurusu kapandı Başvurusu şu an açık benzer alımlar aşağıda. İlanın şartları ve kadroları bilgi için sayfada kalıyor. Başvurusu açık Uzman Personel alımları İpekyolu Kalkınma Ajansı 2 Sözleşmeli Personel Alımı 2 kadro · Son başvuru 20 Ocak 2027 Kuzey Anadolu Kalkınma Ajansı 4 Uzman Personel Alımı 4 kadro · Son başvuru 14 Ocak 2027 Dicle Kalkınma Ajansı 4 Uzman Personel Alımı 4 kadro · Son başvuru 18 Aralık 2026 Ahiler Kalkınma Ajansı: tüm alımlar ve alım geçmişi → Açık Uzman Personel alımları → Kırşehir memur alımı → Nevşehir memur alımı → Niğde memur alımı →",
+  "yer": "Kırşehir, Nevşehir, Niğde +2 il Çalışma yerleri Bu ilanla 5 ilde alım yapılıyor Aksaray Kırıkkale Kırşehir Nevşehir Niğde Aramanla eşleşen il yok. Bu ilanın başvurusu kapandı Başvurusu şu an açık benzer alımlar aşağıda. İlanın şartları ve kadroları bilgi için sayfada kalıyor. Başvurusu açık Uzman Personel alımları İpekyolu Kalkınma Ajansı 2 Sözleşmeli Personel Alımı 2 kadro · Son başvuru 20 Ocak 2027 Kuzey Anadolu Kalkınma Ajansı 4 Uzman Personel Alımı 4 kadro · Son başvuru 14 Ocak 2027 Ahiler Kalkınma Ajansı: tüm alımlar ve alım geçmişi → Açık Uzman Personel alımları → Kırşehir memur alımı → Nevşehir memur alımı → Niğde memur alımı →",
   "kadro": 6,
   "ogrenim": [],
   "kpss_turleri": [],
@@ -3303,6 +3019,49 @@
     "asgari puan: P3≥60, P93≥60",
     "YDS/yabancı dil belgesi geçiyor",
     "belge/sertifika: sürücü belgesi"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/silopi-belediyesi-5-memur-alim-ilani",
+  "baslik": "Silopi Belediyesi 5 Memur Alım İlanı",
+  "unvanlar": [
+   "Şehir Plancısı",
+   "Psikolog",
+   "Memur",
+   "Açık Şehir Plancısı alımları →",
+   "Şırnak memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Kadrolu memur · KPSS · Online",
+  "son_basvuru": "2027-02-11",
+  "baslangic": null,
+  "son_saat": null,
+  "istihdam": "Kadrolu memur",
+  "sinav": "KPSS",
+  "basvuru_yolu": "Online",
+  "yer": "Şırnak",
+  "kadro": 5,
+  "ogrenim": [],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et"
    ],
    "oncelikli": false
   }
