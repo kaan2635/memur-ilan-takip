@@ -16,6 +16,13 @@ Profil: E-E lisans · KPSS 2026. Toplam **58** uygun/kontrol edilecek ilan.
    Yer: Kilis · Kadrolu memur · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    https://www.memurjet.com/is-ilanlari/kilis-il-ozel-idaresi-5-muhendis-memur-alim-ilani
 
+✅ Uygun  **Yozgat Bozok Üniversitesi 72 Personel Memur Alım İlanı**
+   Son başvuru: 22.12.2026 (3 gün kaldı)
+   Unvanlar: Hemşire, Mühendis, Destek Personeli, Sağlık Teknikeri
+   Yer: Yozgat · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   Başvuru: Kariyer Kapısı / Şahsen
+   https://www.memurjet.com/is-ilanlari/yozgat-bozok-universitesi-72-personel-memur-alim-ilani
+
 ✅ Uygun  **Kültür ve Turizm Bakanlığı 67 Sözleşmeli Personel Alım İlanı**
    Son başvuru: 23.12.2026 (4 gün kaldı)
    Unvanlar: Mimar, İnşaat Mühendisi, Tekniker, Arkeolog
@@ -23,21 +30,6 @@ Profil: E-E lisans · KPSS 2026. Toplam **58** uygun/kontrol edilecek ilan.
    • asgari puan: P3≥70
    • yaş sınırı: 35
    https://www.memurjet.com/is-ilanlari/kultur-ve-turizm-bakanligi-67-sozlesmeli-personel-alim-ilani
-
-✅ Uygun  **Narman Belediyesi 2 Mühendis Memur Alım İlanı**
-   Son başvuru: 24.12.2026 (5 gün kaldı)
-   Unvanlar: Mühendis, Açık Mühendis alımları →, Erzurum memur alımı →
-   Yer: Erzurum · Kadrolu memur · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
-   • belge/sertifika: sürücü belgesi
-   Başvuru: Online
-   https://www.memurjet.com/is-ilanlari/narman-belediyesi-2-muhendis-memur-alim-ilani
-
-✅ Uygun  **Yozgat Bozok Üniversitesi 72 Personel Memur Alım İlanı**
-   Son başvuru: 24.12.2026 (5 gün kaldı)
-   Unvanlar: Hemşire, Mühendis, Destek Personeli, Sağlık Teknikeri
-   Yer: Yozgat · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
-   Başvuru: Kariyer Kapısı / Şahsen
-   https://www.memurjet.com/is-ilanlari/yozgat-bozok-universitesi-72-personel-memur-alim-ilani
 
 ✅ Uygun  **Süleyman Demirel Üniversitesi 68 Sözleşmeli Memur Alımı**
    Son başvuru: 28.12.2026 (9 gün kaldı)
@@ -54,6 +46,14 @@ Profil: E-E lisans · KPSS 2026. Toplam **58** uygun/kontrol edilecek ilan.
    • belge/sertifika: SGK dökümü
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/kultur-ve-turizm-bak-6-sozlesmeli-restorator-alimi
+
+✅ Uygun  **Narman Belediyesi 2 Mühendis Memur Alım İlanı**
+   Son başvuru: 22.01.2027 (34 gün kaldı)
+   Unvanlar: Mühendis, Açık Mühendis alımları →, Erzurum memur alımı →
+   Yer: Erzurum · Kadrolu memur · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • belge/sertifika: sürücü belgesi
+   Başvuru: Online
+   https://www.memurjet.com/is-ilanlari/narman-belediyesi-2-muhendis-memur-alim-ilani
 
 ✅ Uygun  **Aile ve Sosyal Hizmetler Bakanlığı 680 Sözleşmeli Personel Alım İlanı**
    Son başvuru: 11.02.2027 (54 gün kaldı)
@@ -136,6 +136,22 @@ Profil: E-E lisans · KPSS 2026. Toplam **58** uygun/kontrol edilecek ilan.
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/alanya-alaaddin-keykubat-23-sozlesmeli-personel-alimi
 
+⚠️ Kontrol et  **Harran Üniversitesi 406 Sözleşmeli Personel Memor Alım İlanı**
+   Son başvuru: 22.12.2026 (3 gün kaldı)
+   Unvanlar: Hemşire, Mühendis, Destek Personeli, Sağlık Teknikeri
+   Yer: Şanlıurfa · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   https://www.memurjet.com/is-ilanlari/harran-universitesi-406-sozlesmeli-personel-memor-alim-ilani
+
+⚠️ Kontrol et  **Trakya Üniversitesi 6 Hemşire Memur Alım İlanı**
+   Son başvuru: 22.12.2026 (3 gün kaldı) · başvuru 06.04'de açılıyor
+   Unvanlar: Hemşire, Destek Personeli, Açık Hemşire alımları →, Edirne memur alımı →
+   Yer: Edirne · Kadrolu memur · lisans düzeyi
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   • belge/sertifika: sertifika
+   Başvuru: Online
+   https://www.memurjet.com/is-ilanlari/trakya-universitesi-6-hemsire-memur-alim-ilani
+
 ⚠️ Kontrol et  **TÜSEB 15 Mühendis ve Avukat Memur Alım İlanı**
    Son başvuru: 22.12.2026 (3 gün kaldı)
    Unvanlar: Tekniker, Endüstri Mühendisi, Makine Mühendisi, Biyomedikal Mühendisi
@@ -163,125 +179,13 @@ Profil: E-E lisans · KPSS 2026. Toplam **58** uygun/kontrol edilecek ilan.
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/tika-20-alan-uzmani-alimi
 
-⚠️ Kontrol et  **Bartın Üniversitesi 4 Sözleşmeli Personel Memur Alım İlanı**
-   Son başvuru: 24.12.2026 (5 gün kaldı)
-   Unvanlar: Mühendis, Tekniker, Teknisyen, Programcı
-   Yer: Bartın · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
-   • yaş sınırı: 35
-   • deneyim isteniyor: 2 yıl
-   • YDS/yabancı dil belgesi geçiyor
-   • belge/sertifika: SGK dökümü
-   Başvuru: e-Devlet / Kariyer Kapısı / Şahsen / Posta
-   https://www.memurjet.com/is-ilanlari/bartin-universitesi-4-sozlesmeli-personel-memur-alim-ilani
-
-⚠️ Kontrol et  **Çınarcık Belediyesi 4 Memur Alım İlanı**
-   Son başvuru: 24.12.2026 (5 gün kaldı) · başvuru 08.04'de açılıyor
-   Unvanlar: Mühendis, Mimar, Şehir Plancısı, Memur
-   Yer: Yalova · Kadrolu memur · lisans düzeyi
-   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
-   • belge/sertifika: sürücü belgesi
-   Başvuru: Online
-   https://www.memurjet.com/is-ilanlari/cinarcik-belediyesi-4-memur-alim-ilani
-
-⚠️ Kontrol et  **Düzce Üniversitesi 15 Sözleşmeli Personel Alım İlanı**
-   Son başvuru: 24.12.2026 (5 gün kaldı)
-   Unvanlar: Mühendis, Teknisyen, Destek Personeli, Koruma ve Güvenlik Görevlisi
-   Yer: Düzce · 4/B Sözleşmeli · lisans düzeyi
-   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
-   • belge/sertifika: sertifika
-   https://www.memurjet.com/is-ilanlari/duzce-universitesi-15-sozlesmeli-personel-alim-ilani
-
 ⚠️ Kontrol et  **Erzincan Binali Yıldırım Üni. 6 Memur Alım İlanı**
-   Son başvuru: 24.12.2026 (5 gün kaldı)
+   Son başvuru: 25.12.2026 (6 gün kaldı)
    Unvanlar: Büro Personeli, Diyetisyen, Mühendis, Açık Büro Personeli alımları →
    Yer: Erzincan · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
    • belge/sertifika: SGK dökümü
    Başvuru: Online / Şahsen / Posta
    https://www.memurjet.com/is-ilanlari/erzincan-binali-yildirim-uni-6-memur-alim-ilani
-
-⚠️ Kontrol et  **Harran Üniversitesi 406 Sözleşmeli Personel Memor Alım İlanı**
-   Son başvuru: 24.12.2026 (5 gün kaldı)
-   Unvanlar: Hemşire, Mühendis, Destek Personeli, Sağlık Teknikeri
-   Yer: Şanlıurfa · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
-   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
-   https://www.memurjet.com/is-ilanlari/harran-universitesi-406-sozlesmeli-personel-memor-alim-ilani
-
-⚠️ Kontrol et  **Iğdır Üniversitesi 2 Destek Personeli Memur Alım İlanı**
-   Son başvuru: 24.12.2026 (5 gün kaldı)
-   Unvanlar: Destek Personeli, Iğdır, Açık Destek Personeli alımları →, Iğdır memur alımı →
-   Yer: Iğdır · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
-   • belge/sertifika: sertifika
-   Başvuru: e-Devlet / Kariyer Kapısı
-   https://www.memurjet.com/is-ilanlari/igdir-universitesi-2-destek-personeli-memur-alim-ilani
-
-⚠️ Kontrol et  **Kastamonu Belediyesi 4 Sözleşmeli Personel Alım İlanı**
-   Son başvuru: 24.12.2026 (5 gün kaldı) · başvuru 01.06'de açılıyor
-   Unvanlar: Mühendis, Teknisyen, Arkeolog, Sanat Tarihçisi
-   Yer: Kastamonu · 4/B Sözleşmeli · lisans düzeyi
-   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
-   • belge/sertifika: sürücü belgesi
-   Başvuru: Online
-   https://www.memurjet.com/is-ilanlari/kastamonu-belediyesi-4-sozlesmeli-personel-alim-ilani
-
-⚠️ Kontrol et  **Kıyı Emniyeti Genel Müdürlüğü 18 İşçi Alımı**
-   Son başvuru: 24.12.2026 (5 gün kaldı)
-   Unvanlar: Mühendis, İkinci Mühendis, Büro Personeli, İkinci Kaptan
-   Yer: İstanbul · Sürekli işçi · lisans düzeyi
-   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
-   https://www.memurjet.com/is-ilanlari/kiyi-emniyeti-genel-mudurlugu-18-isci-alimi
-
-⚠️ Kontrol et  **Malatya Su ve Kanalizasyon İdaresi 20 Memur Alım İlanı**
-   Son başvuru: 24.12.2026 (5 gün kaldı)
-   Unvanlar: Mühendis, Tekniker, Açık Mühendis alımları →, Malatya memur alımı →
-   Yer: Malatya · Kadrolu memur · lisans düzeyi
-   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
-   https://www.memurjet.com/is-ilanlari/malatya-su-ve-kanalizasyon-idaresi-20-memur-alim-ilani
-
-⚠️ Kontrol et  **Manavgat Belediyesi 20 Memur Alım İlanı**
-   Son başvuru: 24.12.2026 (5 gün kaldı)
-   Unvanlar: Mühendis, Şehir Plancısı, Tekniker, Veteriner Hekim
-   Yer: Antalya · Kadrolu memur · lisans düzeyi
-   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
-   Başvuru: Online
-   https://www.memurjet.com/is-ilanlari/manavgat-belediyesi-20-memur-alim-ilani
-
-⚠️ Kontrol et  **Pazaryolu Belediyesi 3 Memur Alım İlanı**
-   Son başvuru: 24.12.2026 (5 gün kaldı)
-   Unvanlar: Mühendis, Memur, Açık Mühendis alımları →, Erzurum memur alımı →
-   Yer: Erzurum · Kadrolu memur · lisans düzeyi
-   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
-   • YDS/yabancı dil belgesi geçiyor
-   • belge/sertifika: sürücü belgesi
-   https://www.memurjet.com/is-ilanlari/pazaryolu-belediyesi-3-memur-alim-ilani
-
-⚠️ Kontrol et  **Trakya Üniversitesi 6 Hemşire Memur Alım İlanı**
-   Son başvuru: 24.12.2026 (5 gün kaldı) · başvuru 06.04'de açılıyor
-   Unvanlar: Hemşire, Destek Personeli, Açık Hemşire alımları →, Edirne memur alımı →
-   Yer: Edirne · Kadrolu memur · lisans düzeyi
-   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
-   • belge/sertifika: sertifika
-   Başvuru: Online
-   https://www.memurjet.com/is-ilanlari/trakya-universitesi-6-hemsire-memur-alim-ilani
-
-⚠️ Kontrol et  **Yıldız Teknik Üniversitesi 25 Sözleşmeli Memur Alım İlanı**
-   Son başvuru: 24.12.2026 (5 gün kaldı)
-   Unvanlar: Büro Personeli, Destek Personeli, İstanbul, Açık Büro Personeli alımları →
-   Yer: İstanbul · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
-   • asgari puan: P3≥70, P93≥70, P94≥70
-   • yaş sınırı: 35
-   • YDS/yabancı dil belgesi geçiyor
-   Başvuru: Kariyer Kapısı / Şahsen / Posta
-   https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-memur-alim-ilani
-
-⚠️ Kontrol et  **Yıldız Teknik Üniversitesi 25 Sözleşmeli Personel Alım İlanı**
-   Son başvuru: 24.12.2026 (5 gün kaldı)
-   Unvanlar: Büro Personeli, Destek Personeli, İstanbul, Açık Büro Personeli alımları →
-   Yer: İstanbul · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
-   • asgari puan: P3≥70, P93≥70, P94≥70
-   • yaş sınırı: 35
-   • YDS/yabancı dil belgesi geçiyor
-   Başvuru: e-Devlet / Kariyer Kapısı / Şahsen / Posta
-   https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-personel-alim-ilani
 
 ⚠️ Kontrol et  **Eskişehir Osmangazi Üniversitesi 107 Memur Alım İlanı**
    Son başvuru: 25.12.2026 (6 gün kaldı)
@@ -302,6 +206,26 @@ Profil: E-E lisans · KPSS 2026. Toplam **58** uygun/kontrol edilecek ilan.
    • belge/sertifika: silahlı güvenlik belgesi, sürücü belgesi, sertifika
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alimi
+
+⚠️ Kontrol et  **Yıldız Teknik Üniversitesi 25 Sözleşmeli Memur Alım İlanı**
+   Son başvuru: 25.12.2026 (6 gün kaldı)
+   Unvanlar: Büro Personeli, Destek Personeli, İstanbul, Açık Büro Personeli alımları →
+   Yer: İstanbul · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
+   • asgari puan: P3≥70, P93≥70, P94≥70
+   • yaş sınırı: 35
+   • YDS/yabancı dil belgesi geçiyor
+   Başvuru: Kariyer Kapısı / Şahsen / Posta
+   https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-memur-alim-ilani
+
+⚠️ Kontrol et  **Yıldız Teknik Üniversitesi 25 Sözleşmeli Personel Alım İlanı**
+   Son başvuru: 25.12.2026 (6 gün kaldı)
+   Unvanlar: Büro Personeli, Destek Personeli, İstanbul, Açık Büro Personeli alımları →
+   Yer: İstanbul · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
+   • asgari puan: P3≥70, P93≥70, P94≥70
+   • yaş sınırı: 35
+   • YDS/yabancı dil belgesi geçiyor
+   Başvuru: e-Devlet / Kariyer Kapısı / Şahsen / Posta
+   https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-personel-alim-ilani
 
 ⚠️ Kontrol et  **Yurtdışı Türkler ve Akraba 11 Alan Uzmanı Alımı**
    Son başvuru: 25.12.2026 18:00 (6 gün kaldı)
@@ -463,6 +387,17 @@ Profil: E-E lisans · KPSS 2026. Toplam **58** uygun/kontrol edilecek ilan.
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/ankara-kalkinma-ajansi-2-sozlesmeli-personel-alimi
 
+⚠️ Kontrol et  **TMO 8 Müfettiş Yardımcısı Memur Alım İlanı**
+   Son başvuru: 15.01.2027 (27 gün kaldı)
+   Unvanlar: Müfettiş Yardımcısı, Açık Müfettiş Yardımcısı alımları →, Ankara memur alımı →
+   Yer: Ankara · Kadrolu memur · herhangi bir lisans / bölüm kısıtı yok
+   • asgari puan: P3≥70
+   • yaş sınırı: 35
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sürücü belgesi
+   Başvuru: Kariyer Kapısı / Şahsen / Posta
+   https://www.memurjet.com/is-ilanlari/tmo-8-mufettis-yardimcisi-memur-alim-ilani
+
 ⚠️ Kontrol et  **Ahiler Kalkınma Ajansı 6 Uzman Personel Memur Alım İlanı**
    Son başvuru: 20.01.2027 (32 gün kaldı)
    Unvanlar: Uzman Personel, Basın Sorumlusu, Açık Uzman Personel alımları →, Kırşehir memur alımı →
@@ -487,6 +422,14 @@ Profil: E-E lisans · KPSS 2026. Toplam **58** uygun/kontrol edilecek ilan.
    • belge/sertifika: SGK dökümü
    https://www.memurjet.com/is-ilanlari/bati-karadeniz-kalkinma-ajansi-4-uzman-memur-alim-ilani
 
+⚠️ Kontrol et  **Iğdır Üniversitesi 2 Destek Personeli Memur Alım İlanı**
+   Son başvuru: 20.01.2027 (32 gün kaldı)
+   Unvanlar: Destek Personeli, Iğdır, Açık Destek Personeli alımları →, Iğdır memur alımı →
+   Yer: Iğdır · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
+   • belge/sertifika: sertifika
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/igdir-universitesi-2-destek-personeli-memur-alim-ilani
+
 ⚠️ Kontrol et  **İpekyolu Kalkınma Ajansı 2 Sözleşmeli Personel Alımı**
    Son başvuru: 20.01.2027 23:59 (32 gün kaldı) · başvuru 06.01'de açılıyor
    Unvanlar: Uzman Personel, Destek Personeli
@@ -495,6 +438,74 @@ Profil: E-E lisans · KPSS 2026. Toplam **58** uygun/kontrol edilecek ilan.
    • YDS/yabancı dil belgesi geçiyor
    Başvuru: Online
    https://www.memurjet.com/is-ilanlari/ipekyolu-kalkinma-ajansi-2-sozlesmeli-personel-alimi
+
+⚠️ Kontrol et  **Bartın Üniversitesi 4 Sözleşmeli Personel Memur Alım İlanı**
+   Son başvuru: 22.01.2027 (34 gün kaldı)
+   Unvanlar: Mühendis, Tekniker, Teknisyen, Programcı
+   Yer: Bartın · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • yaş sınırı: 35
+   • deneyim isteniyor: 2 yıl
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: SGK dökümü
+   Başvuru: e-Devlet / Kariyer Kapısı / Şahsen / Posta
+   https://www.memurjet.com/is-ilanlari/bartin-universitesi-4-sozlesmeli-personel-memur-alim-ilani
+
+⚠️ Kontrol et  **Çınarcık Belediyesi 4 Memur Alım İlanı**
+   Son başvuru: 22.01.2027 (34 gün kaldı) · başvuru 08.04'de açılıyor
+   Unvanlar: Mühendis, Mimar, Şehir Plancısı, Memur
+   Yer: Yalova · Kadrolu memur · lisans düzeyi
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   • belge/sertifika: sürücü belgesi
+   Başvuru: Online
+   https://www.memurjet.com/is-ilanlari/cinarcik-belediyesi-4-memur-alim-ilani
+
+⚠️ Kontrol et  **Düzce Üniversitesi 15 Sözleşmeli Personel Alım İlanı**
+   Son başvuru: 22.01.2027 (34 gün kaldı)
+   Unvanlar: Mühendis, Teknisyen, Destek Personeli, Koruma ve Güvenlik Görevlisi
+   Yer: Düzce · 4/B Sözleşmeli · lisans düzeyi
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   • belge/sertifika: sertifika
+   https://www.memurjet.com/is-ilanlari/duzce-universitesi-15-sozlesmeli-personel-alim-ilani
+
+⚠️ Kontrol et  **Kastamonu Belediyesi 4 Sözleşmeli Personel Alım İlanı**
+   Son başvuru: 22.01.2027 (34 gün kaldı) · başvuru 01.06'de açılıyor
+   Unvanlar: Mühendis, Teknisyen, Arkeolog, Sanat Tarihçisi
+   Yer: Kastamonu · 4/B Sözleşmeli · lisans düzeyi
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   • belge/sertifika: sürücü belgesi
+   Başvuru: Online
+   https://www.memurjet.com/is-ilanlari/kastamonu-belediyesi-4-sozlesmeli-personel-alim-ilani
+
+⚠️ Kontrol et  **Kıyı Emniyeti Genel Müdürlüğü 18 İşçi Alımı**
+   Son başvuru: 22.01.2027 (34 gün kaldı)
+   Unvanlar: Mühendis, İkinci Mühendis, Büro Personeli, İkinci Kaptan
+   Yer: İstanbul · Sürekli işçi · lisans düzeyi
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   https://www.memurjet.com/is-ilanlari/kiyi-emniyeti-genel-mudurlugu-18-isci-alimi
+
+⚠️ Kontrol et  **Malatya Su ve Kanalizasyon İdaresi 20 Memur Alım İlanı**
+   Son başvuru: 22.01.2027 (34 gün kaldı)
+   Unvanlar: Mühendis, Tekniker, Açık Mühendis alımları →, Malatya memur alımı →
+   Yer: Malatya · Kadrolu memur · lisans düzeyi
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   https://www.memurjet.com/is-ilanlari/malatya-su-ve-kanalizasyon-idaresi-20-memur-alim-ilani
+
+⚠️ Kontrol et  **Manavgat Belediyesi 20 Memur Alım İlanı**
+   Son başvuru: 22.01.2027 (34 gün kaldı)
+   Unvanlar: Mühendis, Şehir Plancısı, Tekniker, Veteriner Hekim
+   Yer: Antalya · Kadrolu memur · lisans düzeyi
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   Başvuru: Online
+   https://www.memurjet.com/is-ilanlari/manavgat-belediyesi-20-memur-alim-ilani
+
+⚠️ Kontrol et  **Pazaryolu Belediyesi 3 Memur Alım İlanı**
+   Son başvuru: 22.01.2027 (34 gün kaldı)
+   Unvanlar: Mühendis, Memur, Açık Mühendis alımları →, Erzurum memur alımı →
+   Yer: Erzurum · Kadrolu memur · lisans düzeyi
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sürücü belgesi
+   https://www.memurjet.com/is-ilanlari/pazaryolu-belediyesi-3-memur-alim-ilani
 
 ⚠️ Kontrol et  **Safranbolu Belediye Başkanlığı 4 Mühendis Memur Alım İlanı**
    Son başvuru: 27.01.2027 (39 gün kaldı)
@@ -523,14 +534,3 @@ Profil: E-E lisans · KPSS 2026. Toplam **58** uygun/kontrol edilecek ilan.
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    Başvuru: Online
    https://www.memurjet.com/is-ilanlari/silopi-belediyesi-5-memur-alim-ilani
-
-⚠️ Kontrol et  **TMO 8 Müfettiş Yardımcısı Memur Alım İlanı**
-   Son başvuru: 12.03.2027 (83 gün kaldı)
-   Unvanlar: Müfettiş Yardımcısı, Açık Müfettiş Yardımcısı alımları →, Ankara memur alımı →
-   Yer: Ankara · Kadrolu memur · herhangi bir lisans / bölüm kısıtı yok
-   • asgari puan: P3≥70
-   • yaş sınırı: 35
-   • YDS/yabancı dil belgesi geçiyor
-   • belge/sertifika: sürücü belgesi
-   Başvuru: Kariyer Kapısı / Şahsen / Posta
-   https://www.memurjet.com/is-ilanlari/tmo-8-mufettis-yardimcisi-memur-alim-ilani
