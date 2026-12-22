@@ -448,54 +448,6 @@
   }
  },
  {
-  "url": "https://www.memurjet.com/is-ilanlari/aile-ve-sosyal-hizmetler-bakanligi-680-sozlesmeli-personel-alim-ilani",
-  "baslik": "Aile ve Sosyal Hizmetler Bakanlığı 680 Sözleşmeli Personel Alım İlanı",
-  "unvanlar": [
-   "Mimar",
-   "Elektrik-Elektronik Teknikeri",
-   "Jeofizik Mühendisi",
-   "İnşaat Mühendisi",
-   "Sosyal Çalışmacı",
-   "Makine Mühendisi",
-   "Avukat",
-   "Elektrik-Elektronik Mühendisi",
-   "Jeoloji Mühendisi",
-   "Makine Teknisyeni",
-   "Açık Mimar alımları →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS",
-  "son_basvuru": "2027-01-11",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS",
-  "basvuru_yolu": null,
-  "yer": "Türkiye geneli",
-  "kadro": 680,
-  "ogrenim": [
-   "Lisans · İnşaat Mühendisliği, Makine Mühendisliği, Elektrik Mühendisliği, Jeoloji Mühendisliği, Jeofizik Mühendisliği, Mimarlık, Hukuk, Sosyal Hizmet"
-  ],
-  "kpss_turleri": [],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "KESIN",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [],
-   "oncelikli": false
-  }
- },
- {
   "url": "https://www.memurjet.com/is-ilanlari/genclik-ve-spor-bakanligi-190-sozlesmeli-memur-alim-ilani",
   "baslik": "Gençlik ve Spor Bakanlığı 190 Sözleşmeli Memur Alım İlanı",
   "unvanlar": [
@@ -575,6 +527,54 @@
   "kpss_turleri": [
    3
   ],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "KESIN",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/aile-ve-sosyal-hizmetler-bakanligi-680-sozlesmeli-personel-alim-ilani",
+  "baslik": "Aile ve Sosyal Hizmetler Bakanlığı 680 Sözleşmeli Personel Alım İlanı",
+  "unvanlar": [
+   "Mimar",
+   "Elektrik-Elektronik Teknikeri",
+   "Jeofizik Mühendisi",
+   "İnşaat Mühendisi",
+   "Sosyal Çalışmacı",
+   "Makine Mühendisi",
+   "Avukat",
+   "Elektrik-Elektronik Mühendisi",
+   "Jeoloji Mühendisi",
+   "Makine Teknisyeni",
+   "Açık Mimar alımları →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · KPSS",
+  "son_basvuru": "2027-02-11",
+  "baslangic": null,
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS",
+  "basvuru_yolu": null,
+  "yer": "Türkiye geneli",
+  "kadro": 680,
+  "ogrenim": [
+   "Lisans · İnşaat Mühendisliği, Makine Mühendisliği, Elektrik Mühendisliği, Jeoloji Mühendisliği, Jeofizik Mühendisliği, Mimarlık, Hukuk, Sosyal Hizmet"
+  ],
+  "kpss_turleri": [],
   "kpss_asgari": {},
   "kpss_yillari": [
    2026
@@ -2760,49 +2760,6 @@
   }
  },
  {
-  "url": "https://www.memurjet.com/is-ilanlari/silopi-belediyesi-5-memur-alim-ilani",
-  "baslik": "Silopi Belediyesi 5 Memur Alım İlanı",
-  "unvanlar": [
-   "Şehir Plancısı",
-   "Psikolog",
-   "Memur",
-   "Açık Şehir Plancısı alımları →",
-   "Şırnak memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "Kadrolu memur · KPSS · Online",
-  "son_basvuru": "2027-01-11",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "Kadrolu memur",
-  "sinav": "KPSS",
-  "basvuru_yolu": "Online",
-  "yer": "Şırnak",
-  "kadro": 5,
-  "ogrenim": [],
-  "kpss_turleri": [],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "lisans düzeyi",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et"
-   ],
-   "oncelikli": false
-  }
- },
- {
   "url": "https://www.memurjet.com/is-ilanlari/tmo-8-mufettis-yardimcisi-memur-alim-ilani",
   "baslik": "TMO 8 Müfettiş Yardımcısı Memur Alım İlanı",
   "unvanlar": [
@@ -3237,6 +3194,49 @@
     "asgari puan: P3≥60, P93≥60",
     "YDS/yabancı dil belgesi geçiyor",
     "belge/sertifika: sürücü belgesi"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/silopi-belediyesi-5-memur-alim-ilani",
+  "baslik": "Silopi Belediyesi 5 Memur Alım İlanı",
+  "unvanlar": [
+   "Şehir Plancısı",
+   "Psikolog",
+   "Memur",
+   "Açık Şehir Plancısı alımları →",
+   "Şırnak memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Kadrolu memur · KPSS · Online",
+  "son_basvuru": "2027-02-11",
+  "baslangic": null,
+  "son_saat": null,
+  "istihdam": "Kadrolu memur",
+  "sinav": "KPSS",
+  "basvuru_yolu": "Online",
+  "yer": "Şırnak",
+  "kadro": 5,
+  "ogrenim": [],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et"
    ],
    "oncelikli": false
   }

@@ -71,12 +71,6 @@ Profil: E-E lisans · KPSS 2026. Toplam **60** uygun/kontrol edilecek ilan.
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/kultur-ve-turizm-bak-6-sozlesmeli-restorator-alimi
 
-✅ Uygun  **Aile ve Sosyal Hizmetler Bakanlığı 680 Sözleşmeli Personel Alım İlanı**
-   Son başvuru: 11.01.2027 (20 gün kaldı)
-   Unvanlar: Mimar, Elektrik-Elektronik Teknikeri, Jeofizik Mühendisi, İnşaat Mühendisi
-   Yer: Türkiye geneli · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
-   https://www.memurjet.com/is-ilanlari/aile-ve-sosyal-hizmetler-bakanligi-680-sozlesmeli-personel-alim-ilani
-
 ✅ Uygun  **Gençlik ve Spor Bakanlığı 190 Sözleşmeli Memur Alım İlanı**
    Son başvuru: 11.01.2027 (20 gün kaldı) · başvuru 22.06'de açılıyor
    Unvanlar: İnşaat Mühendisi, Makine Mühendisi, Harita Mühendisi, Elektrik-Elektronik Mühendisi
@@ -90,6 +84,12 @@ Profil: E-E lisans · KPSS 2026. Toplam **60** uygun/kontrol edilecek ilan.
    Unvanlar: İnşaat Mühendisi, Jeofizik Mühendisi, Maden Mühendisi, Şehir Plancısı
    Yer: Kilis · Kadrolu memur · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    https://www.memurjet.com/is-ilanlari/kilis-il-ozel-idaresi-5-muhendis-memur-alim-ilani
+
+✅ Uygun  **Aile ve Sosyal Hizmetler Bakanlığı 680 Sözleşmeli Personel Alım İlanı**
+   Son başvuru: 11.02.2027 (51 gün kaldı)
+   Unvanlar: Mimar, Elektrik-Elektronik Teknikeri, Jeofizik Mühendisi, İnşaat Mühendisi
+   Yer: Türkiye geneli · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   https://www.memurjet.com/is-ilanlari/aile-ve-sosyal-hizmetler-bakanligi-680-sozlesmeli-personel-alim-ilani
 
 ⚠️ Kontrol et  **Alanya Alaaddin Keykubat 23 Sözleşmeli Personel Alımı**
    Son başvuru: 22.12.2026 13:00 (bugün)
@@ -472,14 +472,6 @@ Profil: E-E lisans · KPSS 2026. Toplam **60** uygun/kontrol edilecek ilan.
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/ankara-kalkinma-ajansi-2-sozlesmeli-personel-alimi
 
-⚠️ Kontrol et  **Silopi Belediyesi 5 Memur Alım İlanı**
-   Son başvuru: 11.01.2027 (20 gün kaldı)
-   Unvanlar: Şehir Plancısı, Psikolog, Memur, Açık Şehir Plancısı alımları →
-   Yer: Şırnak · Kadrolu memur · lisans düzeyi
-   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
-   Başvuru: Online
-   https://www.memurjet.com/is-ilanlari/silopi-belediyesi-5-memur-alim-ilani
-
 ⚠️ Kontrol et  **TMO 8 Müfettiş Yardımcısı Memur Alım İlanı**
    Son başvuru: 15.01.2027 (24 gün kaldı)
    Unvanlar: Müfettiş Yardımcısı, Açık Müfettiş Yardımcısı alımları →, Ankara memur alımı →
@@ -551,3 +543,11 @@ Profil: E-E lisans · KPSS 2026. Toplam **60** uygun/kontrol edilecek ilan.
    • belge/sertifika: sürücü belgesi
    Başvuru: Online
    https://www.memurjet.com/is-ilanlari/konya-buyuksehir-belediyesi-146-memur-alimi
+
+⚠️ Kontrol et  **Silopi Belediyesi 5 Memur Alım İlanı**
+   Son başvuru: 11.02.2027 (51 gün kaldı)
+   Unvanlar: Şehir Plancısı, Psikolog, Memur, Açık Şehir Plancısı alımları →
+   Yer: Şırnak · Kadrolu memur · lisans düzeyi
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   Başvuru: Online
+   https://www.memurjet.com/is-ilanlari/silopi-belediyesi-5-memur-alim-ilani
