@@ -116,7 +116,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/abdullah-gul-universitesi-6-ogretim-elemani-alimi": {
@@ -212,7 +212,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-06",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/adana-alparslan-turkes-uni-25-ogretim-elemani-alim-ilani": {
@@ -367,12 +367,28 @@
   "son_basvuru": "2026-11-04",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/agri-ibrahim-cecen-universitesi-10-ogretim-elemani-alimi": {
+  "baslik": "Ağrı İbrahim Çeçen Üniversitesi 10 Öğretim Elemanı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2027-01-06",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/agri-ibrahim-cecen-universitesi-30-ogretim-uyesi-alimi": {
   "baslik": "Ağrı İbrahim Çeçen Üniversitesi 30 Öğretim Üyesi Alımı",
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-11-04",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/agri-ibrahim-cecen-universitesi-44-ogretim-uyesi-alimi": {
+  "baslik": "Ağrı İbrahim Çeçen Üniversitesi 44 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2027-01-06",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/ahiler-kalkinma-ajansi-6-uzman-personel-memur-alim-ilani": {
@@ -404,7 +420,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-02-05",
+  "son_basvuru": "2027-02-10",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/akdeniz-universitesi-1-hayvan-bakicisi-alimi": {
@@ -420,7 +436,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/akdeniz-universitesi-2-tarim-iscisi-alimi": {
@@ -436,7 +452,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-07",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/akdeniz-universitesi-261-sozlesmeli-personel-alim-ilani": {
@@ -596,7 +612,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-03-19",
+  "son_basvuru": "2027-01-29",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/amasya-universitesi-13-ogretim-uyesi-alim-ilani": {
@@ -620,7 +636,7 @@
   "bildirilen": true,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-15",
-  "son_basvuru": "2026-12-29",
+  "son_basvuru": "2027-01-05",
   "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/anadolu-universitesi-1-cevre-muhendisi-alimi": {
@@ -637,6 +653,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-09-30",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/anadolu-universitesi-30-ogretim-uyesi-alimi": {
+  "baslik": "Anadolu Üniversitesi 30 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/anadolu-universitesi-34-ogretim-uyesi-alim-ilani": {
@@ -836,7 +860,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-13",
-  "son_basvuru": "2027-03-19",
+  "son_basvuru": "2027-01-29",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/aralik-belediye-baskanligi-3-itfaiye-eri-alimi": {
@@ -956,7 +980,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-13",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/aydin-adnan-menderes-uni-84-ogretim-uyesi-alimi": {
@@ -1004,7 +1028,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-16",
-  "son_basvuru": "2027-01-29",
+  "son_basvuru": "2027-02-03",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/bagtasi-belediye-baskanligi-4-beden-isci-alimi": {
@@ -1068,7 +1092,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/balikesir-universitesi-27-ogretim-uyesi-alimi": {
@@ -1132,7 +1156,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-03",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/bandirma-onyedi-eylul-uni-18-ogretim-uyesi-alimi": {
@@ -1228,7 +1252,7 @@
   "bildirilen": true,
   "hatirlatilan": true,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-02-05",
+  "son_basvuru": "2027-02-10",
   "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/basyayla-belediye-1-muhendis-alimi": {
@@ -1308,7 +1332,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-04",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/bayburt-universitesi-11-ogretim-uyesi-alimi": {
@@ -1380,7 +1404,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-03-19",
+  "son_basvuru": "2027-01-29",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/bilecik-seyh-edebali-uni-11-ogretim-uyesi-alim-ilani": {
@@ -1735,6 +1759,22 @@
   "son_basvuru": "2026-09-17",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/bursa-uludag-universitesi-109-sozlesmeli-memur-alim-ilani": {
+  "baslik": "Bursa Uludağ Üniversitesi 109 Sözleşmeli Memur Alım İlanı",
+  "bildirilen": true,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2026-12-25",
+  "sonuc": "DIKKAT"
+ },
+ "https://www.memurjet.com/is-ilanlari/bursa-uludag-universitesi-109-sozlesmeli-personel-alim-ilani": {
+  "baslik": "Bursa Uludağ Üniversitesi 109 Sözleşmeli Personel Alım İlanı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2026-12-25",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/bursa-uludag-universitesi-37-ogretim-uyesi-alimi": {
   "baslik": "Bursa Uludağ Üniversitesi 37 Öğretim Üyesi Alımı",
   "bildirilen": false,
@@ -1748,7 +1788,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-03-19",
+  "son_basvuru": "2027-01-29",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/caldiran-belediyesi-2-sozlesmeli-personel-memur-alim-ilani": {
@@ -1756,7 +1796,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-20",
-  "son_basvuru": "2027-02-05",
+  "son_basvuru": "2027-02-10",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/calisma-ve-sosyal-guvenlik-5-bilisim-personeli-alimi": {
@@ -1932,7 +1972,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-03-19",
+  "son_basvuru": "2027-01-29",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/cinarcik-belediyesi-4-memur-alim-ilani": {
@@ -1940,7 +1980,7 @@
   "bildirilen": true,
   "hatirlatilan": true,
   "ilk_gorulme": "2026-12-13",
-  "son_basvuru": "2027-02-05",
+  "son_basvuru": "2027-02-10",
   "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/civril-belediyesi-6-zabita-memuru-alim-ilani": {
@@ -1948,7 +1988,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-03-19",
+  "son_basvuru": "2027-01-29",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/corum-il-saglik-mudurlugu-2-beden-isci-alimi": {
@@ -1980,7 +2020,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-02",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/cumhurbaskanligi-iletisim-bsk-15-uzman-yrd-alim-ilani": {
@@ -2060,7 +2100,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-16",
-  "son_basvuru": "2027-01-29",
+  "son_basvuru": "2027-02-03",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/demre-belediyesi-4-muhendis-ve-mimar-memur-alim-ilani": {
@@ -2156,7 +2196,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/dicle-universitesi-21-sozlesmeli-personel-alim-ilani": {
@@ -2215,12 +2255,20 @@
   "son_basvuru": "2026-10-23",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/dikili-belediye-baskanligi-3-memur-alimi": {
+  "baslik": "Dikili Belediye Başkanlığı 3 Memur Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2027-02-10",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/dilovasi-belediye-baskanligi-10-zabita-memuru-alim-ilani": {
   "baslik": "Dilovası Belediye Başkanlığı 10 Zabıta Memuru Alım İlanı",
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-03-19",
+  "son_basvuru": "2027-01-29",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/disisleri-bak-avrupa-birligi-baskanligi-5-sofor-alimi": {
@@ -2484,7 +2532,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/duzce-universitesi-15-sozlesmeli-personel-alim-ilani": {
@@ -2492,7 +2540,7 @@
   "bildirilen": true,
   "hatirlatilan": true,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-02-05",
+  "son_basvuru": "2027-02-10",
   "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/duzce-universitesi-153-sozlesmeli-personel-alimi": {
@@ -2516,7 +2564,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/duzce-universitesi-4-ogretim-uyesi-alimi": {
@@ -2540,7 +2588,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/duzce-universitesi-7-temizlik-gorevlisi-alimi": {
@@ -2564,7 +2612,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/ege-universitesi-40-hemsire-memur-alim-ilani": {
@@ -2839,6 +2887,14 @@
   "son_basvuru": "2026-10-12",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/eskisehir-teknik-universitesi-17-ogretim-uyesi-alimi": {
+  "baslik": "Eskişehir Teknik Üniversitesi 17 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2027-01-06",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/eskisehir-teknik-universitesi-5-ogretim-elemani-alimi": {
   "baslik": "Eskişehir Teknik Üniversitesi 5 Öğretim Elemanı Alımı",
   "bildirilen": false,
@@ -2908,7 +2964,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-02-05",
+  "son_basvuru": "2027-02-10",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/fethiye-polisevi-1-temizlik-gorevlisi-alimi": {
@@ -3076,7 +3132,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-29",
-  "son_basvuru": "2027-03-19",
+  "son_basvuru": "2027-01-29",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/gebze-teknik-uni-5-arastirma-gorevlisi-alimi": {
@@ -3116,7 +3172,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-07",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/gebze-teknik-universitesi-4-ogretim-elemani-alimi": {
@@ -3132,7 +3188,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-07",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/gelir-idaresi-40-devlet-gelir-uzman-yardimcisi-alimi": {
@@ -3260,7 +3316,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-04",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/giresun-universitesi-16-sozlesmeli-personel-alim-ilani": {
@@ -3788,7 +3844,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-02-05",
+  "son_basvuru": "2027-02-10",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/istanbul-buyuksehir-belediyesi-1-uygulama-memur-alim-ilani": {
@@ -3812,7 +3868,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/istanbul-medeniyet-universitesi-27-ogretim-uyesi-alimi": {
@@ -3836,7 +3892,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-03",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/istanbul-su-ve-kanalizasyon-5-mufettis-yardimcisi-alimi": {
@@ -4095,6 +4151,14 @@
   "son_basvuru": "2026-12-18",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/izmir-dsi-2-bolge-md-1-buro-iscisi-alimi": {
+  "baslik": "İzmir DSİ 2. Bölge Md. 1 Büro İşçisi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2026-12-25",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/izmir-kalkinma-ajansi-6-uzman-personel-alim-ilani": {
   "baslik": "İzmir Kalkınma Ajansı 6 Uzman Personel Alım İlanı",
   "bildirilen": false,
@@ -4252,7 +4316,15 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-30",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/kahramanmaras-istiklal-univ-19-memur-alim-ilani": {
+  "baslik": "Kahramanmaraş İstiklal Üniv. 19 Memur Alım İlanı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2026-12-25",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/kahramanmaras-istiklal-univ-7-ogretim-elemani-alim-ilani": {
@@ -4268,7 +4340,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-26",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/kahramanmaras-sutcu-imam-uni-11-ogretim-uyesi-alim-ilani": {
@@ -4276,7 +4348,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/kahramanmaras-sutcu-imam-uni-4-ogretim-elemani-alimi": {
@@ -4292,7 +4364,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-09",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/kalecik-ogretmen-evi-1-sofor-yuk-tasima-alimi": {
@@ -4372,7 +4444,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-03-19",
+  "son_basvuru": "2027-01-29",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/karabaglar-belediyesi-39-beden-iscisi-alimi": {
@@ -4436,7 +4508,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/karadeniz-teknik-universitesi-3-ogretim-elemani-alimi": {
@@ -4468,7 +4540,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/karamanoglu-mehmetbey-uni-3-ogretim-uyesi-alimi": {
@@ -4476,7 +4548,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-04",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/karamanoglu-mehmetbey-uni-34-ogretim-uyesi-alimi": {
@@ -4620,7 +4692,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-03-19",
+  "son_basvuru": "2027-01-29",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/kastamonu-belediyesi-4-sozlesmeli-personel-alim-ilani": {
@@ -4628,7 +4700,7 @@
   "bildirilen": true,
   "hatirlatilan": true,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-02-05",
+  "son_basvuru": "2027-02-10",
   "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/kastamonu-sulama-birligi-1-ziraat-muhendisi-alimi": {
@@ -4669,6 +4741,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-22",
   "son_basvuru": "2026-09-25",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/kayseri-karayollari-6-bolge-md-1-beden-iscisi-alimi": {
+  "baslik": "Kayseri Karayolları 6. Bölge Md. 1 Beden İşçisi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2026-12-25",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/kayseri-universitesi-1-ogretim-gorevlisi-alimi": {
@@ -4852,7 +4932,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/kirikkale-universitesi-6-ogretim-uyesi-memur-alim-ilani": {
@@ -5052,7 +5132,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/kocaeli-universitesi-25-ogretim-uyesi-alimi": {
@@ -5076,7 +5156,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-03-19",
+  "son_basvuru": "2027-01-29",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/konya-buyuksehir-belediyesi-100-itfaiye-eri-alimi": {
@@ -5140,7 +5220,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-16",
-  "son_basvuru": "2027-01-29",
+  "son_basvuru": "2027-02-03",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/kozakli-belediyesi-1-sofor-memur-alim-ilani": {
@@ -5284,7 +5364,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-30",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/kutahya-saglik-bilimleri-universitesi-11-memur-alim-ilani": {
@@ -5332,7 +5412,7 @@
   "bildirilen": true,
   "hatirlatilan": true,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-02-05",
+  "son_basvuru": "2027-02-10",
   "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/malatya-turgut-ozal-uni-13-sozlesmeli-personel-alim-ilani": {
@@ -5364,7 +5444,7 @@
   "bildirilen": true,
   "hatirlatilan": true,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-02-05",
+  "son_basvuru": "2027-02-10",
   "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/manisa-buyuksehir-belediyesi-5-mufettis-memur-alim-ilani": {
@@ -5500,7 +5580,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/merkezi-finans-ve-ihale-birimi-5-uzman-personel-alim-ilani": {
@@ -5548,7 +5628,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-03",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/mersin-universitesi-79-ogretim-uyesi-alimi": {
@@ -5556,7 +5636,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-03",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/mersin-yenisehir-belediyesi-70-beden-isci-alimi": {
@@ -5716,7 +5796,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/msb-120-pilot-sinifi-muvazzaf-subay-alimi": {
@@ -5820,7 +5900,7 @@
   "bildirilen": true,
   "hatirlatilan": true,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-02-05",
+  "son_basvuru": "2027-02-10",
   "sonuc": "KESIN"
  },
  "https://www.memurjet.com/is-ilanlari/necmettin-erbakan-uni-32-ogretim-uyesi-alimi": {
@@ -5852,7 +5932,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-02",
-  "son_basvuru": "2027-01-05",
+  "son_basvuru": "2027-01-07",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/necmettin-erbakan-universitesi-1-arastirma-gorevlisi-alimi": {
@@ -5861,6 +5941,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-22",
   "son_basvuru": "2027-01-05",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/necmettin-erbakan-universitesi-22-ogretim-uyesi-alimi": {
+  "baslik": "Necmettin Erbakan Üniversitesi 22 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2027-01-07",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/necmettin-erbakan-universitesi-44-ogretim-uyesi-alim-ilani": {
@@ -5980,7 +6068,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/ondokuz-mayis-universitesi-141-sozlesmeli-memur-alim-ilani": {
@@ -6020,7 +6108,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-30",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/ordu-universitesi-20-ogretim-uyesi-alim-ilani": {
@@ -6036,7 +6124,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-30",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/ordu-universitesi-5-ogretim-elemani-alim-ilani": {
@@ -6191,12 +6279,36 @@
   "son_basvuru": "2026-11-04",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/pazar-belediye-baskanligi-4-zabita-memuru-alimi": {
+  "baslik": "Pazar Belediye Başkanlığı 4 Zabıta Memuru Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2027-01-29",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/pazar-belediyesi-1-mimar-alimi": {
+  "baslik": "Pazar Belediyesi 1 Mimar Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2027-02-17",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/pazaryolu-belediyesi-1-memur-alimi": {
+  "baslik": "Pazaryolu Belediyesi 1 Memur Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2027-02-03",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/pazaryolu-belediyesi-3-memur-alim-ilani": {
   "baslik": "Pazaryolu Belediyesi 3 Memur Alım İlanı",
   "bildirilen": true,
   "hatirlatilan": true,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-02-05",
+  "son_basvuru": "2027-02-03",
   "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/pinarhisar-belediyesi-1-greyder-operatoru-alimi": {
@@ -6604,7 +6716,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-30",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-06",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/saglik-bilimleri-universitesi-105-ogretim-uyesi-alimi": {
@@ -6613,6 +6725,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-09",
   "son_basvuru": "2026-11-23",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/saglik-bilimleri-universitesi-143-ogretim-uyesi-alimi": {
+  "baslik": "Sağlık Bilimleri Üniversitesi 143 Öğretim Üyesi Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2027-01-06",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/saglik-bilimleri-universitesi-2-bilisim-personeli-alim-ilani": {
@@ -6732,7 +6852,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/sakarya-universitesi-8-ogretim-uyesi-alimi": {
@@ -6855,6 +6975,14 @@
   "son_basvuru": "2026-09-23",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/saraykent-belediyesi-5-itfaiye-eri-alimi": {
+  "baslik": "Saraykent Belediyesi 5 İtfaiye Eri Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2027-02-03",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/sariidris-belediye-baskanligi-1-zabita-memuru-alimi": {
   "baslik": "Sarıidris Belediye Başkanlığı 1 Zabıta Memuru Alımı",
   "bildirilen": false,
@@ -6868,7 +6996,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-13",
-  "son_basvuru": "2027-03-19",
+  "son_basvuru": "2027-01-29",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/sarikamis-ogretmenevi-1-temizlik-gorevlisi-alimi": {
@@ -6981,6 +7109,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-09-14",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/siirt-universitesi-58-ogretim-elemani-alimi": {
+  "baslik": "Siirt Üniversitesi 58 Öğretim Elemanı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/siirt-universitesi-6-ogretim-uyesi-alimi": {
@@ -7324,7 +7460,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-23",
-  "son_basvuru": "2026-12-28",
+  "son_basvuru": "2026-12-25",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/tarim-isletmeleri-gm-24-isci-alim-ilani": {
@@ -7332,7 +7468,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-23",
-  "son_basvuru": "2026-12-28",
+  "son_basvuru": "2026-12-25",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/tarim-ve-orman-13-sozlesmeli-bilisim-personeli-alimi": {
@@ -7524,7 +7660,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-02-05",
+  "son_basvuru": "2027-02-10",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/tavsanli-belediye-baskanligi-1-mimar-memur-alim-ilani": {
@@ -7708,7 +7844,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-03-19",
+  "son_basvuru": "2027-01-29",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/tmo-8-mufettis-yardimcisi-memur-alim-ilani": {
@@ -7724,7 +7860,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/tokat-gaziosmanpasa-uni-8-ogretim-elemani-alimi": {
@@ -8295,6 +8431,14 @@
   "son_basvuru": "2027-01-15",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/vakiflar-genel-mudurlugu-8-mufettis-yardimcisi-alimi": {
+  "baslik": "Vakıflar Genel Müdürlüğü 8 Müfettiş Yardımcısı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-23",
+  "son_basvuru": "2027-01-15",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/van-yuzuncu-yil-universitesi-86-ogretim-uyesi-alimi": {
   "baslik": "Van Yüzüncü Yıl Üniversitesi 86 Öğretim Üyesi Alımı",
   "bildirilen": false,
@@ -8308,7 +8452,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-02",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/yalova-universitesi-4-ogretim-uyesi-alim-ilani": {
@@ -8332,7 +8476,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-02-05",
+  "son_basvuru": "2027-02-10",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/yenipazar-belediyesi-1-beden-iscisi-alimi": {
@@ -8412,7 +8556,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-12",
-  "son_basvuru": "2027-01-04",
+  "son_basvuru": "2027-01-05",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/yozgat-bozok-universitesi-7-ogretim-uyesi-alimi": {
