@@ -3111,6 +3111,14 @@
   "son_basvuru": "2027-01-04",
   "sonuc": null
  },
+ "https://www.memurjet.com/is-ilanlari/gaziantep-universitesi-3-ogretim-elemani-alim-ilani": {
+  "baslik": "Gaziantep Üniversitesi 3 Öğretim Elemanı Alım İlanı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-24",
+  "son_basvuru": "2027-01-04",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/gaziantep-universitesi-40-ogretim-uyesi-alimi": {
   "baslik": "Gaziantep Üniversitesi 40 Öğretim Üyesi Alımı",
   "bildirilen": false,
@@ -5254,6 +5262,14 @@
   "ilk_gorulme": "2026-12-08",
   "son_basvuru": "2026-12-30",
   "sonuc": "KESIN"
+ },
+ "https://www.memurjet.com/is-ilanlari/kultur-ve-turizm-bakanligi-11-personel-memur-alim-ilani": {
+  "baslik": "Kültür ve Turizm Bakanlığı 11 Personel Memur Alım İlanı",
+  "bildirilen": true,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-24",
+  "son_basvuru": "2027-01-11",
+  "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/kultur-ve-turizm-bakanligi-162-kutuphaneci-alimi": {
   "baslik": "Kültür ve Turizm Bakanlığı 162 Kütüphaneci Alımı",

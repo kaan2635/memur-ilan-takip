@@ -1,6 +1,6 @@
 # Açık ilanlar — 24.12.2026
 
-Profil: E-E lisans · KPSS 2026. Toplam **56** uygun/kontrol edilecek ilan.
+Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et 📍 **Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı**
    Son başvuru: 28.12.2026 (4 gün kaldı)
@@ -389,6 +389,16 @@ Profil: E-E lisans · KPSS 2026. Toplam **56** uygun/kontrol edilecek ilan.
    • belge/sertifika: sertifika, SGK dökümü
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/ankara-kalkinma-ajansi-2-sozlesmeli-personel-alimi
+
+⚠️ Kontrol et  **Kültür ve Turizm Bakanlığı 11 Personel Memur Alım İlanı**
+   Son başvuru: 11.01.2027 (18 gün kaldı)
+   Unvanlar: Mimar, İdari Uzman, Destek Personeli, Büro Görevlisi
+   Yer: Bursa · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   • asgari puan: P3≥60, P93≥60, P94≥60
+   • deneyim isteniyor: 1 yıl
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/kultur-ve-turizm-bakanligi-11-personel-memur-alim-ilani
 
 ⚠️ Kontrol et  **TMO 8 Müfettiş Yardımcısı Memur Alım İlanı**
    Son başvuru: 15.01.2027 (22 gün kaldı) · başvuru 25.06'de açılıyor
