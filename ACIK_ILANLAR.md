@@ -13,7 +13,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
    https://www.memurjet.com/is-ilanlari/saglik-bakanligi-8939-surekli-isci-alimi
 
 ⚠️ Kontrol et 📍 **İçişleri Bak. 1170 Sözleşmeli Personel Alımı**
-   Son başvuru: 31.12.2026 16:00 (6 gün kaldı)
+   Son başvuru: 02.04.2027 16:00 (98 gün kaldı)
    Unvanlar: Arşiv Uzmanı, Avukat, Programcı, Mimar
    Yer: Türkiye geneli · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et

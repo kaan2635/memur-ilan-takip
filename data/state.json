@@ -3676,8 +3676,16 @@
   "bildirilen": true,
   "hatirlatilan": true,
   "ilk_gorulme": "2026-11-23",
-  "son_basvuru": "2026-12-31",
+  "son_basvuru": "2027-04-02",
   "sonuc": "DIKKAT"
+ },
+ "https://www.memurjet.com/is-ilanlari/icisleri-bakanligi-20-il-planlama-uzman-yardimcisi-alimi": {
+  "baslik": "İçişleri Bakanlığı 20 İl Planlama Uzman Yardımcısı Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-25",
+  "son_basvuru": "2027-04-02",
+  "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/icisleri-bakanligi-60-kaymakam-adayi-alimi": {
   "baslik": "İçişleri Bakanlığı 60 Kaymakam Adayı Alımı",
@@ -3837,6 +3845,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-10-12",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/iskenderun-teknik-universitesi-25-memur-alim-ilani": {
+  "baslik": "İskenderun Teknik Üniversitesi 25 Memur Alım İlanı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-25",
+  "son_basvuru": "2027-01-11",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/isparta-uygulamali-bilimler-uni-26-ogretim-uyesi-alimi": {
@@ -5853,6 +5869,14 @@
   "hatirlatilan": false,
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-10-08",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/mucur-belediyesi-1-memur-alimi": {
+  "baslik": "Mucur Belediyesi 1 Memur Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-25",
+  "son_basvuru": "2027-01-20",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/mucur-belediyesi-4-memur-itfaiye-eri-alim-ilani-duzeltme-ilani": {
@@ -8253,6 +8277,14 @@
   "hatirlatilan": true,
   "ilk_gorulme": "2026-11-05",
   "son_basvuru": "2026-11-15",
+  "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/turkiye-seker-fabrikalari-6-marangoz-alimi": {
+  "baslik": "Türkiye Şeker Fabrikaları 6 Marangoz Alımı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-25",
+  "son_basvuru": "2026-12-29",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/turkiye-seker-fabrikalari-83-surekli-isci-alim-ilani": {
