@@ -135,55 +135,6 @@
   }
  },
  {
-  "url": "https://www.memurjet.com/is-ilanlari/kiyi-emniyeti-mud-19-isci-alim-ilani",
-  "baslik": "Kıyı Emniyeti Müd. 19 İşçi Alım İlanı",
-  "unvanlar": [
-   "İkinci Kaptan",
-   "İkinci Mühendis",
-   "Mühendis",
-   "Kılavuz Kaptan",
-   "Açık İkinci Kaptan alımları →",
-   "Çanakkale memur alımı →"
-  ],
-  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-411907-kiyi-emniyeti-genel-mudurlugu-19-surekli-isci-alacak-20260817",
-  "meta": "Sürekli işçi · KPSS + Sözlü sınav · Online",
-  "son_basvuru": "2026-12-25",
-  "baslangic": "2026-08-17",
-  "son_saat": null,
-  "istihdam": "Sürekli işçi",
-  "sinav": "KPSS + Sözlü sınav",
-  "basvuru_yolu": "Online",
-  "yer": "Çanakkale",
-  "kadro": 19,
-  "ogrenim": [
-   "Lisans · Denizcilik alanında, Güverte, Deniz Ulaştırma İşletme Mühendisliği, Gemi Makineleri İşletme Mühendisliği, Gemi İnşaatı ve Gemi Makineleri Mühendisliği, Gemi Makinaları İşletme Mühendisliği, Gemi ve Deniz Teknolojisi Mühendisliği bölümlerinden biri"
-  ],
-  "kpss_turleri": [
-   3
-  ],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [
-   "sertifika"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "KESIN",
-   "neden": "herhangi bir lisans / bölüm kısıtı yok",
-   "uyarilar": [
-    "belge/sertifika: sertifika"
-   ],
-   "oncelikli": false
-  }
- },
- {
   "url": "https://www.memurjet.com/is-ilanlari/suleyman-demirel-universitesi-68-sozlesmeli-memur-alimi",
   "baslik": "Süleyman Demirel Üniversitesi 68 Sözleşmeli Memur Alımı",
   "unvanlar": [
@@ -531,410 +482,6 @@
    "sonuc": "KESIN",
    "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
    "uyarilar": [],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/bursa-uludag-universitesi-109-sozlesmeli-memur-alim-ilani",
-  "baslik": "Bursa Uludağ Üniversitesi 109 Sözleşmeli Memur Alım İlanı",
-  "unvanlar": [
-   "İklimlendirme ve Soğutma Teknisyeni",
-   "Hemşire",
-   "Destek Personeli",
-   "Bilgisayar Teknikeri",
-   "Veteriner Hekim",
-   "Hastabakıcı",
-   "Makine Teknisyeni",
-   "Sıhhi Tesisat Teknisyeni",
-   "Açık İklimlendirme ve Soğutma Teknisyeni alımları →",
-   "Bursa memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı",
-  "son_basvuru": "2026-12-25",
-  "baslangic": "2026-08-10",
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS",
-  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
-  "yer": "Bursa",
-  "kadro": 109,
-  "ogrenim": [
-   "Lisans · İlgili alan: Hemşirelik lisans, Veterinerlik lisans, Bilgisayar Teknolojisi ön lisans, Makine ön lisans, İklimlendirme ve Soğutma Teknolojisi ön lisans, Yapı Tesisat Teknolojisi ön lisans, ortaöğretim kurumları ilgili alanları"
-  ],
-  "kpss_turleri": [
-   3,
-   93,
-   94
-  ],
-  "kpss_asgari": {
-   "3": 60.0,
-   "93": 60.0,
-   "94": 60.0
-  },
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [
-   1
-  ],
-  "yas_siniri": 35,
-  "yds": false,
-  "belgeler": [],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "herhangi bir lisans / bölüm kısıtı yok",
-   "uyarilar": [
-    "asgari puan: P3≥60, P93≥60, P94≥60",
-    "yaş sınırı: 35",
-    "deneyim isteniyor: 1 yıl"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/eskisehir-osmangazi-universitesi-107-memur-alim-ilani",
-  "baslik": "Eskişehir Osmangazi Üniversitesi 107 Memur Alım İlanı",
-  "unvanlar": [
-   "İklimlendirme ve Soğutma Teknisyeni",
-   "Hemşire",
-   "Elektrik-Elektronik Teknikeri",
-   "Aşçı",
-   "Destek Personeli",
-   "Psikolog",
-   "Bilgisayar Mühendisi",
-   "Büro Personeli",
-   "Elektrik-Elektronik Teknisyeni",
-   "Gıda Teknolojisi Teknikeri",
-   "Hastabakıcı",
-   "Koruma ve Güvenlik Görevlisi",
-   "Sağlık Teknikeri",
-   "Şoför",
-   "Açık İklimlendirme ve Soğutma Teknisyeni alımları →",
-   "Eskişehir memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS · Şahsen / Posta / E-posta",
-  "son_basvuru": "2026-12-25",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS",
-  "basvuru_yolu": "Şahsen / Posta / E-posta",
-  "yer": "Eskişehir",
-  "kadro": 107,
-  "ogrenim": [],
-  "kpss_turleri": [
-   3,
-   93,
-   94
-  ],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [
-   "sürücü belgesi",
-   "sertifika",
-   "SGK dökümü"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "lisans düzeyi",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
-    "belge/sertifika: sürücü belgesi, sertifika, SGK dökümü"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/kiyi-emniyeti-genel-mud-19-personel-memur-alim-ilani",
-  "baslik": "Kıyı Emniyeti Genel Müd. 19 Personel Memur Alım İlanı",
-  "unvanlar": [
-   "Deniz Trafik Operatörü (Türk Boğazları)",
-   "Mühendis",
-   "Büro Personeli",
-   "İstanbul",
-   "Açık Deniz Trafik Operatörü (Türk Boğazları) alımları →",
-   "Çanakkale memur alımı →",
-   "İstanbul memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "Sürekli işçi · Sözlü sınav · Online / Şahsen",
-  "son_basvuru": "2026-12-25",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "Sürekli işçi",
-  "sinav": "Sözlü sınav",
-  "basvuru_yolu": "Online / Şahsen",
-  "yer": "Çanakkale, İstanbul",
-  "kadro": 19,
-  "ogrenim": [
-   "Lisans · Elektrik, Elektronik, Elektrik-Elektronik veya Elektronik ve Haberleşme Mühendisliği (Mühendis); Denizcilik alanında lisans (Deniz Trafik Operatörü); Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri veya YÖK denkliği kabul edilen kurumlar (Büro Personeli)"
-  ],
-  "kpss_turleri": [
-   3
-  ],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [
-   1,
-   3
-  ],
-  "yas_siniri": null,
-  "yds": true,
-  "belgeler": [
-   "SGK dökümü"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [
-    "deneyim isteniyor: 1–3 yıl (bazı unvanlarda)",
-    "YDS/yabancı dil belgesi geçiyor",
-    "belge/sertifika: SGK dökümü"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/kiyi-emniyeti-genel-mud-20-isci-memur-alim-ilani",
-  "baslik": "Kıyı Emniyeti Genel Müd. 20 İşçi Memur Alım İlanı",
-  "unvanlar": [
-   "Deniz Trafik Operatörü (Türk Boğazları)",
-   "Denizcilik Sörvey Mühendisi",
-   "Mühendis",
-   "Bilgisayar Mühendisi",
-   "Makine Mühendisi",
-   "Elektrik-Elektronik Mühendisi",
-   "İstanbul",
-   "İzmir",
-   "Açık Deniz Trafik Operatörü (Türk Boğazları) alımları →",
-   "Çanakkale memur alımı →",
-   "İstanbul memur alımı →",
-   "İzmir memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "Sürekli işçi · Yazılı sınav + Sözlü sınav · Online",
-  "son_basvuru": "2026-12-25",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "Sürekli işçi",
-  "sinav": "Yazılı sınav + Sözlü sınav",
-  "basvuru_yolu": "Online",
-  "yer": "Çanakkale, İstanbul, İzmir",
-  "kadro": 20,
-  "ogrenim": [
-   "Lisans · Denizcilik, Elektrik, Elektronik, Elektrik-Elektronik, Elektronik ve Haberleşme Mühendisliği, Makine Mühendisliği, Bilgisayar Mühendisliği, Gemi İnşaatı ve Gemi Makineleri Mühendisliği, Deniz Ulaştırma ve İşletme Mühendisliği, Gemi Makinaları İşletme Mühendisliği, Gemi ve Deniz Teknolojisi Mühendisliği (pozisyona göre ilgili bölüm)"
-  ],
-  "kpss_turleri": [
-   3
-  ],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [
-   1,
-   2
-  ],
-  "yas_siniri": null,
-  "yds": true,
-  "belgeler": [
-   "SGK dökümü"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [
-    "deneyim isteniyor: 1–2 yıl (bazı unvanlarda)",
-    "YDS/yabancı dil belgesi geçiyor",
-    "belge/sertifika: SGK dökümü"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/kiyi-emniyeti-genel-mudurlugu-18-isci-alimi",
-  "baslik": "Kıyı Emniyeti Genel Müdürlüğü 18 İşçi Alımı",
-  "unvanlar": [
-   "Mühendis",
-   "İkinci Mühendis",
-   "Büro Personeli",
-   "İkinci Kaptan",
-   "İstanbul",
-   "Açık Mühendis alımları →",
-   "İstanbul memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "Sürekli işçi · Yazılı sınav + Sözlü sınav",
-  "son_basvuru": "2026-12-25",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "Sürekli işçi",
-  "sinav": "Yazılı sınav + Sözlü sınav",
-  "basvuru_yolu": null,
-  "yer": "İstanbul",
-  "kadro": 18,
-  "ogrenim": [],
-  "kpss_turleri": [],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "lisans düzeyi",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alimi",
-  "baslik": "Siber Güvenlik Başkanlığı 255 Sözleşmeli Personel Alımı",
-  "unvanlar": [
-   "Avukat",
-   "Elektrik-Elektronik Mühendisi",
-   "Mühendis (Makine)",
-   "Diyetisyen",
-   "Büro Personeli",
-   "İklimlendirme ve Soğutma Teknisyeni",
-   "Bilgisayar Teknisyeni",
-   "Destek Personeli (Aşçı)",
-   "Destek Personeli (Şoför)",
-   "Destek Personeli (Temizlik Görevlisi)",
-   "Fayansçı",
-   "Kaynak Teknikeri",
-   "Koruma ve Güvenlik Görevlisi",
-   "Kuvvetli Akım Tesisatçısı",
-   "Mobilya ve Dekorasyon Teknisyeni",
-   "Teknisyen (Elektrik-Elektronik)",
-   "Teknisyen (Görüntü ve Ses)",
-   "Teknisyen (Marangoz)",
-   "Teknisyen (Sıhhi Tesisat)",
-   "Teknisyen (Sıva-Boya)",
-   "İstanbul"
-  ],
-  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-0-siber-guvenlik-baskanligi-sozlesmeli-4-b-personel-alimi-ilani-20261214",
-  "meta": "4/B Sözleşmeli · Sözlü sınav + Uygulamalı sınav + Fiziki yeterlilik · e-Devlet / Kariyer Kapısı",
-  "son_basvuru": "2026-12-25",
-  "baslangic": "2026-12-14",
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "Sözlü sınav + Uygulamalı sınav + Fiziki yeterlilik",
-  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
-  "yer": "Ankara, İstanbul",
-  "kadro": 255,
-  "ogrenim": [],
-  "kpss_turleri": [
-   3,
-   93,
-   94
-  ],
-  "kpss_asgari": {
-   "3": 60.0,
-   "93": 60.0,
-   "94": 60.0
-  },
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": 35,
-  "yds": false,
-  "belgeler": [
-   "silahlı güvenlik belgesi",
-   "sürücü belgesi",
-   "sertifika"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": true,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
-    "asgari puan: P3≥60, P93≥60, P94≥60",
-    "yaş sınırı: 35",
-    "belge/sertifika: silahlı güvenlik belgesi, sürücü belgesi, sertifika"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/yurtdisi-turkler-ve-akraba-11-alan-uzmani-alimi",
-  "baslik": "Yurtdışı Türkler ve Akraba 11 Alan Uzmanı Alımı",
-  "unvanlar": [
-   "Uzman"
-  ],
-  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-251-yurtdisi-turkler-ve-akraba-topluluklar-baskanligi-11-sozlesmeli-alan-uzmani-alac-20261202",
-  "meta": "4/B Sözleşmeli · Yazılı sınav + Sözlü sınav · e-Devlet / Kariyer Kapısı",
-  "son_basvuru": "2026-12-25",
-  "baslangic": "2026-12-02",
-  "son_saat": "18:00",
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "Yazılı sınav + Sözlü sınav",
-  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
-  "yer": "Ankara Yabancı dil Şart YDS veya eşdeğeri",
-  "kadro": 11,
-  "ogrenim": [
-   "Lisans · Her alanda"
-  ],
-  "kpss_turleri": [],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [
-   2,
-   3
-  ],
-  "yas_siniri": null,
-  "yds": true,
-  "belgeler": [
-   "SGK dökümü"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": true,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "herhangi bir lisans / bölüm kısıtı yok",
-   "uyarilar": [
-    "deneyim isteniyor: 2–3 yıl (bazı unvanlarda)",
-    "YDS/yabancı dil belgesi geçiyor",
-    "belge/sertifika: SGK dökümü"
-   ],
    "oncelikli": false
   }
  },
@@ -1409,52 +956,6 @@
   }
  },
  {
-  "url": "https://www.memurjet.com/is-ilanlari/hacettepe-universitesi-1-veri-tabani-uzmani-memur-alim-ilani",
-  "baslik": "Hacettepe Üniversitesi 1 Veri Tabanı Uzmanı Memur Alım İlanı",
-  "unvanlar": [
-   "Veri Tabanı Uzmanı",
-   "Açık Veri Tabanı Uzmanı alımları →",
-   "Ankara memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "Kadrolu memur · Yazılı sınav + Sözlü sınav · Şahsen / Posta",
-  "son_basvuru": "2026-12-29",
-  "baslangic": "2027-03-09",
-  "son_saat": null,
-  "istihdam": "Kadrolu memur",
-  "sinav": "Yazılı sınav + Sözlü sınav",
-  "basvuru_yolu": "Şahsen / Posta",
-  "yer": "Ankara",
-  "kadro": 1,
-  "ogrenim": [
-   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Endüstri Mühendisliği"
-  ],
-  "kpss_turleri": [
-   3
-  ],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [
-   5
-  ],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [
-    "deneyim isteniyor: 5 yıl"
-   ],
-   "oncelikli": false
-  }
- },
- {
   "url": "https://www.memurjet.com/is-ilanlari/istanbul-buyuksehir-belediyesi-1-uygulama-memur-alim-ilani",
   "baslik": "İstanbul Büyükşehir Belediyesi 1 Uygulama Memur Alım İlanı",
   "unvanlar": [
@@ -1496,6 +997,273 @@
    "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
    "uyarilar": [
     "deneyim isteniyor: 4–5 yıl (bazı unvanlarda)"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/hacettepe-universitesi-1-veri-tabani-uzmani-memur-alim-ilani",
+  "baslik": "Hacettepe Üniversitesi 1 Veri Tabanı Uzmanı Memur Alım İlanı",
+  "unvanlar": [
+   "Veri Tabanı Uzmanı",
+   "Açık Veri Tabanı Uzmanı alımları →",
+   "Ankara memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Kadrolu memur · Yazılı sınav + Sözlü sınav · Şahsen / Posta",
+  "son_basvuru": "2026-12-30",
+  "baslangic": "2027-03-09",
+  "son_saat": null,
+  "istihdam": "Kadrolu memur",
+  "sinav": "Yazılı sınav + Sözlü sınav",
+  "basvuru_yolu": "Şahsen / Posta",
+  "yer": "Ankara",
+  "kadro": 1,
+  "ogrenim": [
+   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Endüstri Mühendisliği"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   5
+  ],
+  "yas_siniri": null,
+  "yds": false,
+  "belgeler": [],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "deneyim isteniyor: 5 yıl"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/hacettepe-universitesi-3-bilisim-personeli-alimi",
+  "baslik": "Hacettepe Üniversitesi 3 Bilişim Personeli Alımı",
+  "unvanlar": [
+   "Java Yazılım Uzmanı",
+   "Web Yazılım Uzmanı",
+   "Sistem Uzmanı"
+  ],
+  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-470-hacettepe-universitesi-3-sozlesmeli-bilisim-personeli-alacak-20261215",
+  "meta": "4/B Sözleşmeli · Yazılı sınav + Sözlü sınav · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2026-12-30",
+  "baslangic": "2026-12-15",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "Yazılı sınav + Sözlü sınav",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Ankara",
+  "kadro": 3,
+  "ogrenim": [
+   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği veya diğer mühendislik bölümleri, Fen-Edebiyat, Eğitim, İstatistik, Matematik, Fizik"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {
+   "3": 70.0
+  },
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   5
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sertifika"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "asgari puan: P3≥70",
+    "deneyim isteniyor: 5 yıl",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sertifika"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/mersin-universitesi-2-bilisim-personeli-memur-alim-ilani",
+  "baslik": "Mersin Üniversitesi 2 Bilişim Personeli Memur Alım İlanı",
+  "unvanlar": [
+   "Web Yazılım Uzmanı",
+   "Sistem Yöneticisi",
+   "Açık Web Yazılım Uzmanı alımları →",
+   "Mersin memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · Yazılı sınav + Uygulamalı sınav + Dosya değerlendirme · e-Devlet / Kariyer Kapısı / Şahsen / Posta / E-posta",
+  "son_basvuru": "2026-12-30",
+  "baslangic": "2026-07-20",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "Yazılı sınav + Uygulamalı sınav + Dosya değerlendirme",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı / Şahsen / Posta / E-posta",
+  "yer": "Mersin",
+  "kadro": 2,
+  "ogrenim": [
+   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Endüstri Mühendisliği (ya da YÖK tarafından denkliği kabul edilmiş yurt dışı yükseköğretim kurumu)"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {
+   "3": 70.0
+  },
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   3
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sertifika",
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "asgari puan: P3≥70",
+    "deneyim isteniyor: 3 yıl",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sertifika, SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-alim-ilani",
+  "baslik": "Sakarya Üniversitesi 4 Bilişim Personeli Alım İlanı",
+  "unvanlar": [
+   "Sistem Uzmanı",
+   "Yazılım Geliştirme Uzmanı",
+   "Mobil Uygulama Geliştirme Uzmanı",
+   "Açık Sistem Uzmanı alımları →",
+   "Sakarya memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · KPSS + Sözlü sınav · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2026-12-30",
+  "baslangic": "2026-08-03",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS + Sözlü sınav",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Sakarya",
+  "kadro": 4,
+  "ogrenim": [
+   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektronik Mühendisliği veya Elektrik ve Elektronik Mühendisliği"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {
+   "3": 70.0
+  },
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   3
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sertifika"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "asgari puan: P3≥70",
+    "deneyim isteniyor: 3 yıl",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sertifika"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-memor-alim-ilani",
+  "baslik": "Sakarya Üniversitesi 4 Bilişim Personeli Memor Alım İlanı",
+  "unvanlar": [
+   "Sistem Uzmanı",
+   "Yazılım Geliştirme Uzmanı",
+   "Mobil Uygulama Geliştirme Uzmanı",
+   "Açık Sistem Uzmanı alımları →",
+   "Sakarya memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · KPSS + Sözlü sınav · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2026-12-30",
+  "baslangic": "2026-08-03",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS + Sözlü sınav",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Sakarya",
+  "kadro": 4,
+  "ogrenim": [
+   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {
+   "3": 70.0
+  },
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   3,
+   5
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sertifika"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "asgari puan: P3≥70",
+    "deneyim isteniyor: 3–5 yıl (bazı unvanlarda)",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sertifika"
    ],
    "oncelikli": false
   }
@@ -1753,118 +1521,6 @@
     "deneyim isteniyor: 3–5 yıl (bazı unvanlarda)",
     "YDS/yabancı dil belgesi geçiyor",
     "belge/sertifika: sertifika, SGK dökümü"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-alim-ilani",
-  "baslik": "Sakarya Üniversitesi 4 Bilişim Personeli Alım İlanı",
-  "unvanlar": [
-   "Sistem Uzmanı",
-   "Yazılım Geliştirme Uzmanı",
-   "Mobil Uygulama Geliştirme Uzmanı",
-   "Açık Sistem Uzmanı alımları →",
-   "Sakarya memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS + Sözlü sınav · e-Devlet / Kariyer Kapısı",
-  "son_basvuru": "2027-01-04",
-  "baslangic": "2026-08-03",
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS + Sözlü sınav",
-  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
-  "yer": "Sakarya",
-  "kadro": 4,
-  "ogrenim": [
-   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektronik Mühendisliği veya Elektrik ve Elektronik Mühendisliği"
-  ],
-  "kpss_turleri": [
-   3
-  ],
-  "kpss_asgari": {
-   "3": 70.0
-  },
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [
-   3
-  ],
-  "yas_siniri": null,
-  "yds": true,
-  "belgeler": [
-   "sertifika"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [
-    "asgari puan: P3≥70",
-    "deneyim isteniyor: 3 yıl",
-    "YDS/yabancı dil belgesi geçiyor",
-    "belge/sertifika: sertifika"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-memor-alim-ilani",
-  "baslik": "Sakarya Üniversitesi 4 Bilişim Personeli Memor Alım İlanı",
-  "unvanlar": [
-   "Sistem Uzmanı",
-   "Yazılım Geliştirme Uzmanı",
-   "Mobil Uygulama Geliştirme Uzmanı",
-   "Açık Sistem Uzmanı alımları →",
-   "Sakarya memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS + Sözlü sınav · e-Devlet / Kariyer Kapısı",
-  "son_basvuru": "2027-01-04",
-  "baslangic": "2026-08-03",
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS + Sözlü sınav",
-  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
-  "yer": "Sakarya",
-  "kadro": 4,
-  "ogrenim": [
-   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği"
-  ],
-  "kpss_turleri": [
-   3
-  ],
-  "kpss_asgari": {
-   "3": 70.0
-  },
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [
-   3,
-   5
-  ],
-  "yas_siniri": null,
-  "yds": true,
-  "belgeler": [
-   "sertifika"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [
-    "asgari puan: P3≥70",
-    "deneyim isteniyor: 3–5 yıl (bazı unvanlarda)",
-    "YDS/yabancı dil belgesi geçiyor",
-    "belge/sertifika: sertifika"
    ],
    "oncelikli": false
   }
@@ -2575,6 +2231,82 @@
   }
  },
  {
+  "url": "https://www.memurjet.com/is-ilanlari/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alimi",
+  "baslik": "Siber Güvenlik Başkanlığı 255 Sözleşmeli Personel Alımı",
+  "unvanlar": [
+   "Avukat",
+   "Elektrik-Elektronik Mühendisi",
+   "Mühendis (Makine)",
+   "Diyetisyen",
+   "Büro Personeli",
+   "İklimlendirme ve Soğutma Teknisyeni",
+   "Bilgisayar Teknisyeni",
+   "Destek Personeli (Aşçı)",
+   "Destek Personeli (Şoför)",
+   "Destek Personeli (Temizlik Görevlisi)",
+   "Fayansçı",
+   "Kaynak Teknikeri",
+   "Koruma ve Güvenlik Görevlisi",
+   "Kuvvetli Akım Tesisatçısı",
+   "Mobilya ve Dekorasyon Teknisyeni",
+   "Teknisyen (Elektrik-Elektronik)",
+   "Teknisyen (Görüntü ve Ses)",
+   "Teknisyen (Marangoz)",
+   "Teknisyen (Sıhhi Tesisat)",
+   "Teknisyen (Sıva-Boya)",
+   "İstanbul",
+   "Açık Avukat alımları →",
+   "Ankara memur alımı →",
+   "İstanbul memur alımı →"
+  ],
+  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-0-siber-guvenlik-baskanligi-sozlesmeli-4-b-personel-alimi-ilani-20261214",
+  "meta": "4/B Sözleşmeli · Sözlü sınav + Uygulamalı sınav + Fiziki yeterlilik · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2027-01-11",
+  "baslangic": "2026-12-14",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "Sözlü sınav + Uygulamalı sınav + Fiziki yeterlilik",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Ankara, İstanbul",
+  "kadro": 255,
+  "ogrenim": [],
+  "kpss_turleri": [
+   3,
+   93,
+   94
+  ],
+  "kpss_asgari": {
+   "3": 60.0,
+   "93": 60.0,
+   "94": 60.0
+  },
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": 35,
+  "yds": false,
+  "belgeler": [
+   "silahlı güvenlik belgesi",
+   "sürücü belgesi",
+   "sertifika"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
+    "asgari puan: P3≥60, P93≥60, P94≥60",
+    "yaş sınırı: 35",
+    "belge/sertifika: silahlı güvenlik belgesi, sürücü belgesi, sertifika"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
   "url": "https://www.memurjet.com/is-ilanlari/sirnak-universitesi-16-sozlesmeli-personel-alimi",
   "baslik": "Şırnak Üniversitesi 16 Sözleşmeli Personel Alımı",
   "unvanlar": [
@@ -2621,6 +2353,55 @@
    "uyarilar": [
     "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
     "asgari puan: P3≥60, P93≥60, P94≥60"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/yurtdisi-turkler-ve-akraba-11-alan-uzmani-alimi",
+  "baslik": "Yurtdışı Türkler ve Akraba 11 Alan Uzmanı Alımı",
+  "unvanlar": [
+   "Uzman",
+   "Açık Uzman alımları →",
+   "Ankara memur alımı →"
+  ],
+  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-251-yurtdisi-turkler-ve-akraba-topluluklar-baskanligi-11-sozlesmeli-alan-uzmani-alac-20261202",
+  "meta": "4/B Sözleşmeli · Yazılı sınav + Sözlü sınav · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2027-01-11",
+  "baslangic": "2026-12-02",
+  "son_saat": "18:00",
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "Yazılı sınav + Sözlü sınav",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Ankara Yabancı dil Şart YDS veya eşdeğeri",
+  "kadro": 11,
+  "ogrenim": [
+   "Lisans · Her alanda"
+  ],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   2,
+   3
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "herhangi bir lisans / bölüm kısıtı yok",
+   "uyarilar": [
+    "deneyim isteniyor: 2–3 yıl (bazı unvanlarda)",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: SGK dökümü"
    ],
    "oncelikli": false
   }
