@@ -45,7 +45,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **53** uygun/kontrol edilecek ilan.
    Unvanlar: İnşaat Mühendisi, Makine Mühendisi, Harita Mühendisi, Elektrik-Elektronik Mühendisi
    Yer: Adana, Adıyaman, Afyonkarahisar +2 il · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • asgari puan: P3≥70
-   Başvuru: Kariyer Kapısı / Şahsen / Posta
+   Başvuru: Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/genclik-ve-spor-bakanligi-190-sozlesmeli-memur-alim-ilani
 
 ✅ Uygun  **Kilis İl Özel İdaresi 5 Mühendis Memur Alım İlanı**
@@ -115,7 +115,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **53** uygun/kontrol edilecek ilan.
    Yer: Kayseri · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
    • asgari puan: P3≥55
    • yaş sınırı: 45
-   Başvuru: e-Devlet / Kariyer Kapısı / Şahsen / Posta
+   Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/kayseri-universitesi-3-sozlesmeli-personel-memur-alim-ilani
 
 ⚠️ Kontrol et  **Millî Savunma Bakanlığı 57 Kıdemli Memur Alım İlanı**
@@ -194,7 +194,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **53** uygun/kontrol edilecek ilan.
    • deneyim isteniyor: 3 yıl
    • YDS/yabancı dil belgesi geçiyor
    • belge/sertifika: sertifika, SGK dökümü
-   Başvuru: e-Devlet / Kariyer Kapısı / Şahsen / Posta / E-posta
+   Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/mersin-universitesi-2-bilisim-personeli-memur-alim-ilani
 
 ⚠️ Kontrol et  **Sakarya Üniversitesi 4 Bilişim Personeli Alım İlanı**
@@ -285,7 +285,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **53** uygun/kontrol edilecek ilan.
    Unvanlar: Büro Personeli, Diyetisyen, Mühendis, Açık Büro Personeli alımları →
    Yer: Erzincan · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
    • belge/sertifika: SGK dökümü
-   Başvuru: Online / Şahsen / Posta
+   Başvuru: Online
    https://www.memurjet.com/is-ilanlari/erzincan-binali-yildirim-uni-6-memur-alim-ilani
 
 ⚠️ Kontrol et  **Yıldız Teknik Üniversitesi 25 Sözleşmeli Memur Alım İlanı**
@@ -295,7 +295,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **53** uygun/kontrol edilecek ilan.
    • asgari puan: P3≥70, P93≥70, P94≥70
    • yaş sınırı: 35
    • YDS/yabancı dil belgesi geçiyor
-   Başvuru: Kariyer Kapısı / Şahsen / Posta
+   Başvuru: Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-memur-alim-ilani
 
 ⚠️ Kontrol et  **Yıldız Teknik Üniversitesi 25 Sözleşmeli Personel Alım İlanı**
@@ -305,7 +305,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **53** uygun/kontrol edilecek ilan.
    • asgari puan: P3≥70, P93≥70, P94≥70
    • yaş sınırı: 35
    • YDS/yabancı dil belgesi geçiyor
-   Başvuru: e-Devlet / Kariyer Kapısı / Şahsen / Posta
+   Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-personel-alim-ilani
 
 ⚠️ Kontrol et  **Ankara Kalkınma Ajansı 2 Sözleşmeli Personel Alımı**
@@ -326,7 +326,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **53** uygun/kontrol edilecek ilan.
    • deneyim isteniyor: 2 yıl
    • YDS/yabancı dil belgesi geçiyor
    • belge/sertifika: SGK dökümü
-   Başvuru: e-Devlet / Kariyer Kapısı / Şahsen / Posta
+   Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/bartin-universitesi-4-sozlesmeli-personel-memur-alim-ilani
 
 ⚠️ Kontrol et  **Çınarcık Belediyesi 4 Memur Alım İlanı**
@@ -426,7 +426,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **53** uygun/kontrol edilecek ilan.
    • yaş sınırı: 35
    • YDS/yabancı dil belgesi geçiyor
    • belge/sertifika: sürücü belgesi
-   Başvuru: Kariyer Kapısı / Şahsen / Posta
+   Başvuru: Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/tmo-8-mufettis-yardimcisi-memur-alim-ilani
 
 ⚠️ Kontrol et  **Ahiler Kalkınma Ajansı 6 Uzman Personel Memur Alım İlanı**
