@@ -1,6 +1,6 @@
 # Açık ilanlar — 27.12.2026
 
-Profil: E-E lisans · KPSS 2026. Toplam **53** uygun/kontrol edilecek ilan.
+Profil: E-E lisans · KPSS 2026. Toplam **54** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et 📍 **Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı**
    Son başvuru: 28.12.2026 (1 gün kaldı)
@@ -97,17 +97,6 @@ Profil: E-E lisans · KPSS 2026. Toplam **53** uygun/kontrol edilecek ilan.
    • belge/sertifika: sertifika
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/doga-koruma-ve-milli-parklar-8-bilisim-personeli-alimi
-
-⚠️ Kontrol et  **Sağlık Bilimleri Üniversitesi 2 Bilişim Personeli Alım İlanı**
-   Son başvuru: 27.12.2026 (bugün) · başvuru 26.06'de açılıyor
-   Unvanlar: Yapay Zekâ Uzmanı, Sözleşmeli Bilişim Personeli, İstanbul, Açık Yapay Zekâ Uzmanı alımları →
-   Yer: İstanbul · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
-   • asgari puan: P3≥70
-   • deneyim isteniyor: 3 yıl
-   • YDS/yabancı dil belgesi geçiyor
-   • belge/sertifika: sertifika
-   Başvuru: Kariyer Kapısı
-   https://www.memurjet.com/is-ilanlari/saglik-bilimleri-universitesi-2-bilisim-personeli-alim-ilani
 
 ⚠️ Kontrol et  **Kayseri Üniversitesi 3 Sözleşmeli Personel Memur Alım İlanı**
    Son başvuru: 28.12.2026 (1 gün kaldı) · başvuru 22.06'de açılıyor
@@ -250,6 +239,14 @@ Profil: E-E lisans · KPSS 2026. Toplam **53** uygun/kontrol edilecek ilan.
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/devlet-tiyatrolari-60-sozlesmeli-personel-alim-ilani
 
+⚠️ Kontrol et  **Erzincan Binali Yıldırım Üni. 6 Memur Alım İlanı**
+   Son başvuru: 04.01.2027 (8 gün kaldı)
+   Unvanlar: Büro Personeli, Diyetisyen, Mühendis, Açık Büro Personeli alımları →
+   Yer: Erzincan · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
+   • belge/sertifika: SGK dökümü
+   Başvuru: Online
+   https://www.memurjet.com/is-ilanlari/erzincan-binali-yildirim-uni-6-memur-alim-ilani
+
 ⚠️ Kontrol et  **Sağlık Bakanlığı 9 Sözleşmeli Bilişim Personeli Alımı**
    Son başvuru: 04.01.2027 15:00 (8 gün kaldı)
    Unvanlar: Kıdemli Yazılım Uzmanı, Yapay Zekâ Uzmanı, Kıdemli Siber Güvenlik Uzmanı, Kıdemli Sistem Uzmanı
@@ -270,6 +267,17 @@ Profil: E-E lisans · KPSS 2026. Toplam **53** uygun/kontrol edilecek ilan.
    • belge/sertifika: sürücü belgesi
    https://www.memurjet.com/is-ilanlari/anadolu-universitesi-1-bilisim-personeli-memur-alim-ilani
 
+⚠️ Kontrol et  **Sağlık Bilimleri Üniversitesi 2 Bilişim Personeli Alım İlanı**
+   Son başvuru: 06.01.2027 (10 gün kaldı) · başvuru 26.06'de açılıyor
+   Unvanlar: Yapay Zekâ Uzmanı, Sözleşmeli Bilişim Personeli, İstanbul, Açık Yapay Zekâ Uzmanı alımları →
+   Yer: İstanbul · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • asgari puan: P3≥70
+   • deneyim isteniyor: 3 yıl
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sertifika
+   Başvuru: Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/saglik-bilimleri-universitesi-2-bilisim-personeli-alim-ilani
+
 ⚠️ Kontrol et  **Ankara Hacı Bayram Veli Üniversitesi 13 Sözleşmeli Personel Alımı**
    Son başvuru: 07.01.2027 13:00 (11 gün kaldı)
    Unvanlar: Büro Personeli, Destek Personeli
@@ -280,13 +288,30 @@ Profil: E-E lisans · KPSS 2026. Toplam **53** uygun/kontrol edilecek ilan.
    Başvuru: Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/ankara-haci-bayram-veli-universitesi-13-sozlesmeli-personel-alimi
 
-⚠️ Kontrol et  **Erzincan Binali Yıldırım Üni. 6 Memur Alım İlanı**
+⚠️ Kontrol et  **Düzce Üniversitesi 15 Sözleşmeli Personel Alım İlanı**
    Son başvuru: 08.01.2027 (12 gün kaldı)
-   Unvanlar: Büro Personeli, Diyetisyen, Mühendis, Açık Büro Personeli alımları →
-   Yer: Erzincan · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
-   • belge/sertifika: SGK dökümü
-   Başvuru: Online
-   https://www.memurjet.com/is-ilanlari/erzincan-binali-yildirim-uni-6-memur-alim-ilani
+   Unvanlar: Mühendis, Teknisyen, Destek Personeli, Koruma ve Güvenlik Görevlisi
+   Yer: Düzce · 4/B Sözleşmeli · lisans düzeyi
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   • belge/sertifika: sertifika
+   https://www.memurjet.com/is-ilanlari/duzce-universitesi-15-sozlesmeli-personel-alim-ilani
+
+⚠️ Kontrol et  **Iğdır Üniversitesi 1 İç Denetçi Memur Alım İlanı**
+   Son başvuru: 08.01.2027 (12 gün kaldı)
+   Unvanlar: İç Denetçi, Iğdır, Açık İç Denetçi alımları →, Iğdır memur alımı →
+   Yer: Iğdır · Kadrolu memur · herhangi bir lisans / bölüm kısıtı yok
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sertifika
+   Başvuru: Kariyer Kapısı / Şahsen / Posta
+   https://www.memurjet.com/is-ilanlari/igdir-universitesi-1-ic-denetci-memur-alim-ilani
+
+⚠️ Kontrol et  **Iğdır Üniversitesi 2 Destek Personeli Memur Alım İlanı**
+   Son başvuru: 08.01.2027 (12 gün kaldı)
+   Unvanlar: Destek Personeli, Iğdır, Açık Destek Personeli alımları →, Iğdır memur alımı →
+   Yer: Iğdır · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
+   • belge/sertifika: sertifika
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/igdir-universitesi-2-destek-personeli-memur-alim-ilani
 
 ⚠️ Kontrol et  **Yıldız Teknik Üniversitesi 25 Sözleşmeli Memur Alım İlanı**
    Son başvuru: 08.01.2027 (12 gün kaldı)
@@ -337,22 +362,6 @@ Profil: E-E lisans · KPSS 2026. Toplam **53** uygun/kontrol edilecek ilan.
    • belge/sertifika: sürücü belgesi
    Başvuru: Online
    https://www.memurjet.com/is-ilanlari/cinarcik-belediyesi-4-memur-alim-ilani
-
-⚠️ Kontrol et  **Düzce Üniversitesi 15 Sözleşmeli Personel Alım İlanı**
-   Son başvuru: 11.01.2027 (15 gün kaldı)
-   Unvanlar: Mühendis, Teknisyen, Destek Personeli, Koruma ve Güvenlik Görevlisi
-   Yer: Düzce · 4/B Sözleşmeli · lisans düzeyi
-   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
-   • belge/sertifika: sertifika
-   https://www.memurjet.com/is-ilanlari/duzce-universitesi-15-sozlesmeli-personel-alim-ilani
-
-⚠️ Kontrol et  **Iğdır Üniversitesi 2 Destek Personeli Memur Alım İlanı**
-   Son başvuru: 11.01.2027 (15 gün kaldı)
-   Unvanlar: Destek Personeli, Iğdır, Açık Destek Personeli alımları →, Iğdır memur alımı →
-   Yer: Iğdır · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
-   • belge/sertifika: sertifika
-   Başvuru: e-Devlet / Kariyer Kapısı
-   https://www.memurjet.com/is-ilanlari/igdir-universitesi-2-destek-personeli-memur-alim-ilani
 
 ⚠️ Kontrol et  **Kastamonu Belediyesi 4 Sözleşmeli Personel Alım İlanı**
    Son başvuru: 11.01.2027 (15 gün kaldı) · başvuru 01.06'de açılıyor
