@@ -1780,7 +1780,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-10",
-  "son_basvuru": "2026-12-28",
+  "son_basvuru": "2027-01-01",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/bursa-teknik-universitesi-3-arastirma-gorevlisi-alimi": {
@@ -2860,7 +2860,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-13",
-  "son_basvuru": "2026-12-28",
+  "son_basvuru": "2026-11-17",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/emniyet-mud-polisevi-mud-1-temizlik-gorevlisi-alimi": {
@@ -2868,7 +2868,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-13",
-  "son_basvuru": "2026-12-28",
+  "son_basvuru": "2026-11-17",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/erciyes-universitesi-197-sozlesmeli-personel-alim-ilani": {
@@ -4468,7 +4468,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-11-13",
-  "son_basvuru": "2026-12-28",
+  "son_basvuru": "2026-11-17",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/kahramanmaras-istiklal-uni-3-ogretim-uyesi-alim-ilani": {
@@ -6876,7 +6876,7 @@
   "bildirilen": true,
   "hatirlatilan": true,
   "ilk_gorulme": "2026-12-22",
-  "son_basvuru": "2026-12-28",
+  "son_basvuru": "2026-12-31",
   "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alimi": {
@@ -7436,7 +7436,7 @@
   "bildirilen": false,
   "hatirlatilan": false,
   "ilk_gorulme": "2026-12-15",
-  "son_basvuru": "2026-12-28",
+  "son_basvuru": "2027-01-11",
   "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/sirnak-universitesi-7-ogretim-gorevlisi-alimi": {
@@ -8798,6 +8798,14 @@
   "ilk_gorulme": "2026-12-12",
   "son_basvuru": "2027-01-13",
   "sonuc": "DIKKAT"
+ },
+ "https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-28-ogretim-uyesi-alim-ilani": {
+  "baslik": "Yıldız Teknik Üniversitesi 28 Öğretim Üyesi Alım İlanı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-29",
+  "son_basvuru": "2027-01-08",
+  "sonuc": null
  },
  "https://www.memurjet.com/is-ilanlari/yozgat-bozok-universitesi-12-ogretim-elemani-alim-ilani": {
   "baslik": "Yozgat Bozok Üniversitesi 12 Öğretim Elemanı Alım İlanı",

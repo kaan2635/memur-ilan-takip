@@ -5,11 +5,15 @@
   "unvanlar": [
    "Temizlik Görevlisi",
    "Koruma ve Güvenlik Görevlisi",
-   "Klinik Destek Elemanı"
+   "Klinik Destek Elemanı",
+   "Açık Temizlik Görevlisi alımları →",
+   "Adana memur alımı →",
+   "Adıyaman memur alımı →",
+   "Afyonkarahisar memur alımı →"
   ],
   "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-50-saglik-bakanligi-8939-surekli-isci-alacak-20261222",
   "meta": "Sürekli işçi · Noter kurası · Online",
-  "son_basvuru": "2026-12-28",
+  "son_basvuru": "2026-12-31",
   "baslangic": "2026-12-22",
   "son_saat": null,
   "istihdam": "Sürekli işçi",
@@ -132,70 +136,6 @@
     "belge/sertifika: sürücü belgesi, sertifika, SGK dökümü"
    ],
    "oncelikli": true
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/suleyman-demirel-universitesi-68-sozlesmeli-memur-alimi",
-  "baslik": "Süleyman Demirel Üniversitesi 68 Sözleşmeli Memur Alımı",
-  "unvanlar": [
-   "İklimlendirme ve Soğutma Teknisyeni",
-   "Hemşire",
-   "Sağlık Teknikeri",
-   "Perfüzyonist",
-   "Sağlık Fizikçisi",
-   "Koruma ve Güvenlik Görevlisi",
-   "Elektrik-Elektronik Mühendisi",
-   "Elektrik-Elektronik Teknisyeni",
-   "Hastabakıcı",
-   "Hizmetli",
-   "İnşaat Teknisyeni",
-   "Makine Teknisyeni",
-   "Isparta",
-   "Açık İklimlendirme ve Soğutma Teknisyeni alımları →",
-   "Isparta memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı / Şahsen",
-  "son_basvuru": "2026-12-28",
-  "baslangic": "2026-08-05",
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS",
-  "basvuru_yolu": "e-Devlet / Kariyer Kapısı / Şahsen",
-  "yer": "Isparta",
-  "kadro": 68,
-  "ogrenim": [
-   "Lise · Hemşirelik (ön lisans ve lisans)",
-   "Ön lisans · Sağlık Teknolojileri alanları",
-   "Lisans · Mühendislik, Fizik, Nükleer Enerji Mühendisliği (bazı pozisyonlar)",
-   "Yüksek lisans · Radyoterapi Fiziği, Diagnostik Radyoloji Fiziği, Nükleer Tıp Fiziği"
-  ],
-  "kpss_turleri": [
-   3,
-   93,
-   94
-  ],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": null,
-  "yds": false,
-  "belgeler": [
-   "sertifika"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "KESIN",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [
-    "belge/sertifika: sertifika"
-   ],
-   "oncelikli": false
   }
  },
  {
@@ -533,104 +473,6 @@
   }
  },
  {
-  "url": "https://www.memurjet.com/is-ilanlari/kayseri-universitesi-3-sozlesmeli-personel-memur-alim-ilani",
-  "baslik": "Kayseri Üniversitesi 3 Sözleşmeli Personel Memur Alım İlanı",
-  "unvanlar": [
-   "Psikolog",
-   "Büro Personeli",
-   "Açık Psikolog alımları →",
-   "Kayseri memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı",
-  "son_basvuru": "2026-12-28",
-  "baslangic": "2027-06-22",
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS",
-  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
-  "yer": "Kayseri",
-  "kadro": 3,
-  "ogrenim": [
-   "Lisans · Pozisyona göre değişmektedir (Psikolog için Psikoloji; Büro Personeli için ilgili bölüm)"
-  ],
-  "kpss_turleri": [
-   3
-  ],
-  "kpss_asgari": {
-   "3": 55.0
-  },
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": 45,
-  "yds": false,
-  "belgeler": [],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "herhangi bir lisans / bölüm kısıtı yok",
-   "uyarilar": [
-    "asgari puan: P3≥55",
-    "yaş sınırı: 45"
-   ],
-   "oncelikli": false
-  }
- },
- {
-  "url": "https://www.memurjet.com/is-ilanlari/milli-savunma-bakanligi-57-kidemli-memur-alim-ilani",
-  "baslik": "Millî Savunma Bakanlığı 57 Kıdemli Memur Alım İlanı",
-  "unvanlar": [
-   "Kıdemli Yazılım Geliştirme Mimarı",
-   "Kıdemli Siber Güvenlik Uzmanı",
-   "Veri Tabanı Uzmanı",
-   "Açık Kıdemli Yazılım Geliştirme Mimarı alımları →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · Sözlü sınav + Uygulamalı sınav · Online",
-  "son_basvuru": "2026-12-28",
-  "baslangic": null,
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "Sözlü sınav + Uygulamalı sınav",
-  "basvuru_yolu": "Online",
-  "yer": "Türkiye geneli",
-  "kadro": 57,
-  "ogrenim": [
-   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Endüstri Mühendisliği"
-  ],
-  "kpss_turleri": [],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [
-   3
-  ],
-  "yas_siniri": null,
-  "yds": true,
-  "belgeler": [
-   "SGK dökümü"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [
-    "deneyim isteniyor: 3 yıl",
-    "YDS/yabancı dil belgesi geçiyor",
-    "belge/sertifika: SGK dökümü"
-   ],
-   "oncelikli": false
-  }
- },
- {
   "url": "https://www.memurjet.com/is-ilanlari/adalet-bakanligi-18-sozlesmeli-muhendis-alimi",
   "baslik": "Adalet Bakanlığı 18 Sözleşmeli Mühendis Alımı",
   "unvanlar": [
@@ -797,7 +639,7 @@
    "sertifika"
   ],
   "cinsiyet_siniri": null,
-  "listede": true,
+  "listede": false,
   "degerlendirme": {
    "sonuc": "DIKKAT",
    "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
@@ -2290,7 +2132,7 @@
    "SGK dökümü"
   ],
   "cinsiyet_siniri": null,
-  "listede": true,
+  "listede": false,
   "degerlendirme": {
    "sonuc": "DIKKAT",
    "neden": "herhangi bir lisans / bölüm kısıtı yok",
