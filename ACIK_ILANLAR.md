@@ -1,6 +1,6 @@
 # Açık ilanlar — 29.12.2026
 
-Profil: E-E lisans · KPSS 2026. Toplam **56** uygun/kontrol edilecek ilan.
+Profil: E-E lisans · KPSS 2026. Toplam **58** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et 📍 **Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı**
    Son başvuru: 31.12.2026 (2 gün kaldı)
@@ -142,16 +142,6 @@ Profil: E-E lisans · KPSS 2026. Toplam **56** uygun/kontrol edilecek ilan.
    • belge/sertifika: sertifika
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/hacettepe-universitesi-3-bilisim-personeli-alimi
-
-⚠️ Kontrol et  **Mersin Üniversitesi 2 Bilişim Personeli Memur Alım İlanı**
-   Son başvuru: 30.12.2026 (1 gün kaldı)
-   Unvanlar: Web Yazılım Uzmanı, Sistem Yöneticisi, Açık Web Yazılım Uzmanı alımları →, Mersin memur alımı →
-   Yer: Mersin · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
-   • deneyim isteniyor: 3 yıl
-   • YDS/yabancı dil belgesi geçiyor
-   • belge/sertifika: sertifika, SGK dökümü
-   Başvuru: e-Devlet / Kariyer Kapısı
-   https://www.memurjet.com/is-ilanlari/mersin-universitesi-2-bilisim-personeli-memur-alim-ilani
 
 ⚠️ Kontrol et  **Sakarya Üniversitesi 4 Bilişim Personeli Alım İlanı**
    Son başvuru: 30.12.2026 (1 gün kaldı)
@@ -313,6 +303,16 @@ Profil: E-E lisans · KPSS 2026. Toplam **56** uygun/kontrol edilecek ilan.
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/kultur-ve-turizm-bakanligi-11-personel-memur-alim-ilani
 
+⚠️ Kontrol et  **Mersin Üniversitesi 2 Bilişim Personeli Memur Alım İlanı**
+   Son başvuru: 11.01.2027 (13 gün kaldı)
+   Unvanlar: Web Yazılım Uzmanı, Sistem Yöneticisi, Açık Web Yazılım Uzmanı alımları →, Mersin memur alımı →
+   Yer: Mersin · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • deneyim isteniyor: 3 yıl
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sertifika, SGK dökümü
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/mersin-universitesi-2-bilisim-personeli-memur-alim-ilani
+
 ⚠️ Kontrol et  **Siber Güvenlik Başkanlığı 255 Sözleşmeli Personel Alımı**
    Son başvuru: 11.01.2027 (13 gün kaldı)
    Unvanlar: Avukat, Elektrik-Elektronik Mühendisi, Mühendis (Makine), Diyetisyen
@@ -364,6 +364,25 @@ Profil: E-E lisans · KPSS 2026. Toplam **56** uygun/kontrol edilecek ilan.
    • belge/sertifika: SGK dökümü
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/yurtdisi-turkler-ve-akraba-11-alan-uzmani-alimi
+
+⚠️ Kontrol et  **İstanbul Üniversitesi 4 Bilişim Personeli Memur Alım İlanı**
+   Son başvuru: 12.01.2027 (14 gün kaldı)
+   Unvanlar: AR-GE İş Analisti, Sistem Uzmanı, İstanbul, Açık AR-GE İş Analisti alımları →
+   Yer: İstanbul · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • asgari puan: P3≥70
+   • deneyim isteniyor: 3–5 yıl (bazı unvanlarda)
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sertifika, SGK dökümü
+   Başvuru: Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/istanbul-universitesi-4-bilisim-personeli-memur-alim-ilani
+
+⚠️ Kontrol et  **Karamanoglu Mehmetbey Üniversitesi 4 Memur Alım İlanı**
+   Son başvuru: 12.01.2027 17:00 (14 gün kaldı)
+   Unvanlar: Siyaset Bilimi ve Kamu Yönetimi Görevlisi, Bilgisayar Mühendisi, Sosyoloji Görevlisi, Elektrik-Elektronik Mühendisi
+   Yer: Karaman · Kadrolu memur · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   • YDS/yabancı dil belgesi geçiyor
+   https://www.memurjet.com/is-ilanlari/karamanoglu-mehmetbey-universitesi-4-memur-alim-ilani
 
 ⚠️ Kontrol et  **Yıldız Teknik Üniversitesi 25 Sözleşmeli Memur Alım İlanı**
    Son başvuru: 12.01.2027 (14 gün kaldı)

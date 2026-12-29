@@ -849,59 +849,6 @@
   }
  },
  {
-  "url": "https://www.memurjet.com/is-ilanlari/mersin-universitesi-2-bilisim-personeli-memur-alim-ilani",
-  "baslik": "Mersin Üniversitesi 2 Bilişim Personeli Memur Alım İlanı",
-  "unvanlar": [
-   "Web Yazılım Uzmanı",
-   "Sistem Yöneticisi",
-   "Açık Web Yazılım Uzmanı alımları →",
-   "Mersin memur alımı →"
-  ],
-  "resmi_kaynak": null,
-  "meta": "4/B Sözleşmeli · Yazılı sınav + Uygulamalı sınav + Dosya değerlendirme · e-Devlet / Kariyer Kapısı",
-  "son_basvuru": "2026-12-30",
-  "baslangic": "2026-07-20",
-  "son_saat": null,
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "Yazılı sınav + Uygulamalı sınav + Dosya değerlendirme",
-  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
-  "yer": "Mersin",
-  "kadro": 2,
-  "ogrenim": [
-   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Endüstri Mühendisliği (ya da YÖK tarafından denkliği kabul edilmiş yurt dışı yükseköğretim kurumu)"
-  ],
-  "kpss_turleri": [
-   3
-  ],
-  "kpss_asgari": {},
-  "kpss_yillari": [
-   2024,
-   2026
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [
-   3
-  ],
-  "yas_siniri": null,
-  "yds": true,
-  "belgeler": [
-   "sertifika",
-   "SGK dökümü"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": false,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
-   "uyarilar": [
-    "deneyim isteniyor: 3 yıl",
-    "YDS/yabancı dil belgesi geçiyor",
-    "belge/sertifika: sertifika, SGK dökümü"
-   ],
-   "oncelikli": false
-  }
- },
- {
   "url": "https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-alim-ilani",
   "baslik": "Sakarya Üniversitesi 4 Bilişim Personeli Alım İlanı",
   "unvanlar": [
@@ -1817,6 +1764,59 @@
   }
  },
  {
+  "url": "https://www.memurjet.com/is-ilanlari/mersin-universitesi-2-bilisim-personeli-memur-alim-ilani",
+  "baslik": "Mersin Üniversitesi 2 Bilişim Personeli Memur Alım İlanı",
+  "unvanlar": [
+   "Web Yazılım Uzmanı",
+   "Sistem Yöneticisi",
+   "Açık Web Yazılım Uzmanı alımları →",
+   "Mersin memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · Yazılı sınav + Uygulamalı sınav + Dosya değerlendirme · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2027-01-11",
+  "baslangic": "2026-07-20",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "Yazılı sınav + Uygulamalı sınav + Dosya değerlendirme",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Mersin",
+  "kadro": 2,
+  "ogrenim": [
+   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Endüstri Mühendisliği (ya da YÖK tarafından denkliği kabul edilmiş yurt dışı yükseköğretim kurumu)"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   3
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sertifika",
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "deneyim isteniyor: 3 yıl",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sertifika, SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
   "url": "https://www.memurjet.com/is-ilanlari/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alimi",
   "baslik": "Siber Güvenlik Başkanlığı 255 Sözleşmeli Personel Alımı",
   "unvanlar": [
@@ -2140,6 +2140,109 @@
     "deneyim isteniyor: 2–3 yıl (bazı unvanlarda)",
     "YDS/yabancı dil belgesi geçiyor",
     "belge/sertifika: SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/istanbul-universitesi-4-bilisim-personeli-memur-alim-ilani",
+  "baslik": "İstanbul Üniversitesi 4 Bilişim Personeli Memur Alım İlanı",
+  "unvanlar": [
+   "AR-GE İş Analisti",
+   "Sistem Uzmanı",
+   "İstanbul",
+   "Açık AR-GE İş Analisti alımları →",
+   "İstanbul memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "4/B Sözleşmeli · Yazılı sınav + Sözlü sınav · Kariyer Kapısı",
+  "son_basvuru": "2027-01-12",
+  "baslangic": "2026-07-13",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "Yazılı sınav + Sözlü sınav",
+  "basvuru_yolu": "Kariyer Kapısı",
+  "yer": "İstanbul",
+  "kadro": 4,
+  "ogrenim": [
+   "Lisans · Bilgisayar mühendisliği, yazılım mühendisliği, elektrik ve elektronik mühendisliği, elektrik mühendisliği, elektronik mühendisliği, endüstri mühendisliği veya denkliği YÖK'çe kabul edilmiş yurt dışı yükseköğretim kurumu mezuniyeti; ya da diğer dört yıllık mühendislik, fen-edebiyat, eğitim ve eğitim bilimleri fakülteleri ile bilgisayar/teknoloji, istatistik, matematik, fizik bölümleri mezuniyeti (bu grup 2 kat ücret tavanı pozisyonlarına başvurabilir)",
+   "Yüksek lisans · Bilişim veya ilgili alanlarda yüksek lisans (AR-GE İş Analisti pozisyonu için tercih sebebi)"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {
+   "3": 70.0
+  },
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   3,
+   5
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sertifika",
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "asgari puan: P3≥70",
+    "deneyim isteniyor: 3–5 yıl (bazı unvanlarda)",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sertifika, SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/karamanoglu-mehmetbey-universitesi-4-memur-alim-ilani",
+  "baslik": "Karamanoglu Mehmetbey Üniversitesi 4 Memur Alım İlanı",
+  "unvanlar": [
+   "Siyaset Bilimi ve Kamu Yönetimi Görevlisi",
+   "Bilgisayar Mühendisi",
+   "Sosyoloji Görevlisi",
+   "Elektrik-Elektronik Mühendisi",
+   "Açık Siyaset Bilimi ve Kamu Yönetimi Görevlisi alımları →",
+   "Karaman memur alımı →"
+  ],
+  "resmi_kaynak": null,
+  "meta": "Kadrolu memur · Dosya değerlendirme",
+  "son_basvuru": "2027-01-12",
+  "baslangic": null,
+  "son_saat": "17:00",
+  "istihdam": "Kadrolu memur",
+  "sinav": "Dosya değerlendirme",
+  "basvuru_yolu": null,
+  "yer": "Karaman",
+  "kadro": 4,
+  "ogrenim": [],
+  "kpss_turleri": [],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
+    "YDS/yabancı dil belgesi geçiyor"
    ],
    "oncelikli": false
   }
