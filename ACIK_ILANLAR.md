@@ -365,6 +365,26 @@ Profil: E-E lisans · KPSS 2026. Toplam **56** uygun/kontrol edilecek ilan.
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/yurtdisi-turkler-ve-akraba-11-alan-uzmani-alimi
 
+⚠️ Kontrol et  **Yıldız Teknik Üniversitesi 25 Sözleşmeli Memur Alım İlanı**
+   Son başvuru: 12.01.2027 (14 gün kaldı)
+   Unvanlar: Büro Personeli, Destek Personeli, İstanbul, Açık Büro Personeli alımları →
+   Yer: İstanbul · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
+   • asgari puan: P3≥70, P93≥70, P94≥70
+   • yaş sınırı: 35
+   • YDS/yabancı dil belgesi geçiyor
+   Başvuru: Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-memur-alim-ilani
+
+⚠️ Kontrol et  **Yıldız Teknik Üniversitesi 25 Sözleşmeli Personel Alım İlanı**
+   Son başvuru: 12.01.2027 (14 gün kaldı)
+   Unvanlar: Büro Personeli, Destek Personeli, İstanbul, Açık Büro Personeli alımları →
+   Yer: İstanbul · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
+   • asgari puan: P3≥70, P93≥70, P94≥70
+   • yaş sınırı: 35
+   • YDS/yabancı dil belgesi geçiyor
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-personel-alim-ilani
+
 ⚠️ Kontrol et  **Gebze Teknik Üniversitesi 6 Sözleşmeli Personel Alımı**
    Son başvuru: 13.01.2027 13:00 (15 gün kaldı)
    Unvanlar: Destek Personeli, Büro Personeli
@@ -375,26 +395,6 @@ Profil: E-E lisans · KPSS 2026. Toplam **56** uygun/kontrol edilecek ilan.
    • belge/sertifika: sürücü belgesi, sertifika
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/gebze-teknik-universitesi-6-sozlesmeli-personel-alimi
-
-⚠️ Kontrol et  **Yıldız Teknik Üniversitesi 25 Sözleşmeli Memur Alım İlanı**
-   Son başvuru: 13.01.2027 (15 gün kaldı)
-   Unvanlar: Büro Personeli, Destek Personeli, İstanbul, Açık Büro Personeli alımları →
-   Yer: İstanbul · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
-   • asgari puan: P3≥70, P93≥70, P94≥70
-   • yaş sınırı: 35
-   • YDS/yabancı dil belgesi geçiyor
-   Başvuru: Kariyer Kapısı
-   https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-memur-alim-ilani
-
-⚠️ Kontrol et  **Yıldız Teknik Üniversitesi 25 Sözleşmeli Personel Alım İlanı**
-   Son başvuru: 13.01.2027 (15 gün kaldı)
-   Unvanlar: Büro Personeli, Destek Personeli, İstanbul, Açık Büro Personeli alımları →
-   Yer: İstanbul · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
-   • asgari puan: P3≥70, P93≥70, P94≥70
-   • yaş sınırı: 35
-   • YDS/yabancı dil belgesi geçiyor
-   Başvuru: e-Devlet / Kariyer Kapısı
-   https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-personel-alim-ilani
 
 ⚠️ Kontrol et  **TMO 8 Müfettiş Yardımcısı Memur Alım İlanı**
    Son başvuru: 15.01.2027 (17 gün kaldı) · başvuru 25.06'de açılıyor

@@ -2145,58 +2145,6 @@
   }
  },
  {
-  "url": "https://www.memurjet.com/is-ilanlari/gebze-teknik-universitesi-6-sozlesmeli-personel-alimi",
-  "baslik": "Gebze Teknik Üniversitesi 6 Sözleşmeli Personel Alımı",
-  "unvanlar": [
-   "Destek Personeli",
-   "Büro Personeli"
-  ],
-  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-590_1-gebze-teknik-universitesi-6-sozlesmeli-personel-alacak-20261228",
-  "meta": "4/B Sözleşmeli · KPSS + Sözlü sınav · e-Devlet / Kariyer Kapısı",
-  "son_basvuru": "2027-01-13",
-  "baslangic": "2026-12-28",
-  "son_saat": "13:00",
-  "istihdam": "4/B Sözleşmeli",
-  "sinav": "KPSS + Sözlü sınav",
-  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
-  "yer": "Kocaeli",
-  "kadro": 6,
-  "ogrenim": [],
-  "kpss_turleri": [
-   3,
-   94
-  ],
-  "kpss_asgari": {
-   "3": 60.0,
-   "94": 60.0
-  },
-  "kpss_yillari": [
-   2026,
-   2027
-  ],
-  "kpss_var": true,
-  "deneyim_yillari": [],
-  "yas_siniri": 35,
-  "yds": false,
-  "belgeler": [
-   "sürücü belgesi",
-   "sertifika"
-  ],
-  "cinsiyet_siniri": null,
-  "listede": true,
-  "degerlendirme": {
-   "sonuc": "DIKKAT",
-   "neden": "lisans düzeyi",
-   "uyarilar": [
-    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
-    "asgari puan: P3≥60, P94≥60",
-    "yaş sınırı: 35",
-    "belge/sertifika: sürücü belgesi, sertifika"
-   ],
-   "oncelikli": false
-  }
- },
- {
   "url": "https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-memur-alim-ilani",
   "baslik": "Yıldız Teknik Üniversitesi 25 Sözleşmeli Memur Alım İlanı",
   "unvanlar": [
@@ -2208,7 +2156,7 @@
   ],
   "resmi_kaynak": null,
   "meta": "4/B Sözleşmeli · KPSS · Kariyer Kapısı",
-  "son_basvuru": "2027-01-13",
+  "son_basvuru": "2027-01-12",
   "baslangic": "2026-07-23",
   "son_saat": null,
   "istihdam": "4/B Sözleşmeli",
@@ -2263,7 +2211,7 @@
   ],
   "resmi_kaynak": null,
   "meta": "4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı",
-  "son_basvuru": "2027-01-13",
+  "son_basvuru": "2027-01-12",
   "baslangic": "2026-07-23",
   "son_saat": null,
   "istihdam": "4/B Sözleşmeli",
@@ -2302,6 +2250,58 @@
     "asgari puan: P3≥70, P93≥70, P94≥70",
     "yaş sınırı: 35",
     "YDS/yabancı dil belgesi geçiyor"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/gebze-teknik-universitesi-6-sozlesmeli-personel-alimi",
+  "baslik": "Gebze Teknik Üniversitesi 6 Sözleşmeli Personel Alımı",
+  "unvanlar": [
+   "Destek Personeli",
+   "Büro Personeli"
+  ],
+  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-590_1-gebze-teknik-universitesi-6-sozlesmeli-personel-alacak-20261228",
+  "meta": "4/B Sözleşmeli · KPSS + Sözlü sınav · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2027-01-13",
+  "baslangic": "2026-12-28",
+  "son_saat": "13:00",
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS + Sözlü sınav",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "Kocaeli",
+  "kadro": 6,
+  "ogrenim": [],
+  "kpss_turleri": [
+   3,
+   94
+  ],
+  "kpss_asgari": {
+   "3": 60.0,
+   "94": 60.0
+  },
+  "kpss_yillari": [
+   2026,
+   2027
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": 35,
+  "yds": false,
+  "belgeler": [
+   "sürücü belgesi",
+   "sertifika"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": true,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
+    "asgari puan: P3≥60, P94≥60",
+    "yaş sınırı: 35",
+    "belge/sertifika: sürücü belgesi, sertifika"
    ],
    "oncelikli": false
   }
