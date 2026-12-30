@@ -3,19 +3,19 @@
   "url": "https://www.memurjet.com/is-ilanlari/saglik-bakanligi-29061-sozlesmeli-personel-alimi",
   "baslik": "Sağlık Bakanlığı 29.061 Sözleşmeli Personel Alımı",
   "unvanlar": [
-   "Diyetisyen",
-   "EBE",
-   "Hemşire",
-   "Odyolog",
-   "Mimar",
-   "Mühendis",
    "Biyolog",
    "Büro Personeli",
    "Çocuk Gelişimcisi",
    "Diğer Teknik Hizmet Personeli",
    "Dil ve Konuşma Terapisti",
+   "Diyetisyen",
+   "EBE",
    "Ergoterapist",
    "Fizyoterapist",
+   "Hemşire",
+   "Mimar",
+   "Mühendis",
+   "Odyolog",
    "Perfüzyonist",
    "Psikolog",
    "Sağlık Fizikçisi",
@@ -66,9 +66,9 @@
   "url": "https://www.memurjet.com/is-ilanlari/saglik-bakanligi-8939-surekli-isci-alimi",
   "baslik": "Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı",
   "unvanlar": [
-   "Temizlik Görevlisi",
-   "Koruma ve Güvenlik Görevlisi",
    "Klinik Destek Elemanı",
+   "Koruma ve Güvenlik Görevlisi",
+   "Temizlik Görevlisi",
    "Açık Temizlik Görevlisi alımları →",
    "Adana memur alımı →",
    "Adıyaman memur alımı →",
@@ -116,10 +116,6 @@
   "unvanlar": [
    "Arşiv Uzmanı",
    "Avukat",
-   "Programcı",
-   "Mimar",
-   "Mühendis (Elektrik-Elektronik)",
-   "Mühendis (Makine)",
    "Büro Personeli",
    "Çağrı Karşılama Personeli",
    "Destek Personeli (Aşçı-Aşçı Yardımcısı)",
@@ -139,10 +135,14 @@
    "Diğer Teknik Hizmet Personeli (Grafiker)",
    "Diğer Teknik Hizmet Personeli (İstatistikçi)",
    "Koruma ve Güvenlik Görevlisi (Silahlı)",
+   "Mimar",
    "Mühendis (Bilgisayar)",
    "Mühendis (Çevre)",
+   "Mühendis (Elektrik-Elektronik)",
    "Mühendis (İnşaat)",
    "Mühendis (Maden)",
+   "Mühendis (Makine)",
+   "Programcı",
    "Psikolog",
    "Tekniker (Elektrik-Elektronik)",
    "Tekniker (Elektronik Haberleşme Teknolojisi)",
@@ -249,16 +249,16 @@
   "url": "https://www.memurjet.com/is-ilanlari/aile-ve-sosyal-hizmetler-bakanligi-680-sozlesmeli-personel-alim-ilani",
   "baslik": "Aile ve Sosyal Hizmetler Bakanlığı 680 Sözleşmeli Personel Alım İlanı",
   "unvanlar": [
-   "Mimar",
-   "Elektrik-Elektronik Teknikeri",
-   "Jeofizik Mühendisi",
-   "İnşaat Mühendisi",
-   "Sosyal Çalışmacı",
-   "Makine Mühendisi",
    "Avukat",
    "Elektrik-Elektronik Mühendisi",
+   "Elektrik-Elektronik Teknikeri",
+   "İnşaat Mühendisi",
+   "Jeofizik Mühendisi",
    "Jeoloji Mühendisi",
+   "Makine Mühendisi",
    "Makine Teknisyeni",
+   "Mimar",
+   "Sosyal Çalışmacı",
    "Açık Mimar alımları →"
   ],
   "resmi_kaynak": null,
@@ -394,8 +394,8 @@
   "url": "https://www.memurjet.com/is-ilanlari/bilecik-il-ozel-idaresi-4-muhendis-ve-mimar-alimi",
   "baslik": "Bilecik İl Özel İdaresi 4 Mühendis ve Mimar Alımı",
   "unvanlar": [
-   "İnşaat Mühendisi",
    "Elektrik-Elektronik Mühendisi",
+   "İnşaat Mühendisi",
    "Mimar"
   ],
   "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-BEL2-bilecik-il-ozel-idaresi-4-sozlesmeli-personel-alacak-20270208",
@@ -441,11 +441,11 @@
   "url": "https://www.memurjet.com/is-ilanlari/genclik-ve-spor-bakanligi-190-sozlesmeli-memur-alim-ilani",
   "baslik": "Gençlik ve Spor Bakanlığı 190 Sözleşmeli Memur Alım İlanı",
   "unvanlar": [
+   "Avukat",
+   "Elektrik-Elektronik Mühendisi",
+   "Harita Mühendisi",
    "İnşaat Mühendisi",
    "Makine Mühendisi",
-   "Harita Mühendisi",
-   "Elektrik-Elektronik Mühendisi",
-   "Avukat",
    "Açık İnşaat Mühendisi alımları →",
    "Adana memur alımı →",
    "Adıyaman memur alımı →",
@@ -586,8 +586,8 @@
   "baslik": "Hacettepe Üniversitesi 3 Bilişim Personeli Alımı",
   "unvanlar": [
    "Java Yazılım Uzmanı",
-   "Web Yazılım Uzmanı",
-   "Sistem Uzmanı"
+   "Sistem Uzmanı",
+   "Web Yazılım Uzmanı"
   ],
   "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-470-hacettepe-universitesi-3-sozlesmeli-bilisim-personeli-alacak-20261215",
   "meta": "4/B Sözleşmeli · Yazılı sınav + Sözlü sınav · e-Devlet / Kariyer Kapısı",
@@ -635,9 +635,9 @@
   "url": "https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-alim-ilani",
   "baslik": "Sakarya Üniversitesi 4 Bilişim Personeli Alım İlanı",
   "unvanlar": [
+   "Mobil Uygulama Geliştirme Uzmanı",
    "Sistem Uzmanı",
    "Yazılım Geliştirme Uzmanı",
-   "Mobil Uygulama Geliştirme Uzmanı",
    "Açık Sistem Uzmanı alımları →",
    "Sakarya memur alımı →"
   ],
@@ -688,9 +688,9 @@
   "url": "https://www.memurjet.com/is-ilanlari/sakarya-universitesi-4-bilisim-personeli-memor-alim-ilani",
   "baslik": "Sakarya Üniversitesi 4 Bilişim Personeli Memor Alım İlanı",
   "unvanlar": [
+   "Mobil Uygulama Geliştirme Uzmanı",
    "Sistem Uzmanı",
    "Yazılım Geliştirme Uzmanı",
-   "Mobil Uygulama Geliştirme Uzmanı",
    "Açık Sistem Uzmanı alımları →",
    "Sakarya memur alımı →"
   ],
@@ -816,14 +816,14 @@
   "unvanlar": [
    "Arşiv Uzmanı",
    "Büro Personeli",
-   "Koruma ve Güvenlik Görevlisi",
-   "İnşaat Teknisyeni",
-   "Teknisyen (Marangoz)",
-   "Metal Teknolojisi Teknisyeni",
    "Destek Personeli (Aşçı)",
    "Destek Personeli (Bahçıvan)",
    "Destek Personeli (Temizlik Görevlisi)",
+   "İnşaat Teknisyeni",
+   "Koruma ve Güvenlik Görevlisi",
+   "Metal Teknolojisi Teknisyeni",
    "Teknisyen (Elektrik-Elektronik)",
+   "Teknisyen (Marangoz)",
    "Teknisyen (Sıhhi Tesisat)",
    "İstanbul"
   ],
@@ -876,9 +876,9 @@
   "baslik": "Devlet Tiyatroları 60 Sözleşmeli Personel Alım İlanı",
   "unvanlar": [
    "Aksesuarcı",
+   "Atölye Ressamı",
    "Kartonpiyer",
    "Perukacı",
-   "Atölye Ressamı",
    "Sahne Boyacısı",
    "Sahne Demircisi",
    "Sahne Işıkçısı",
@@ -991,9 +991,9 @@
   "unvanlar": [
    "Destek Personeli (Temizlik Görevlisi)",
    "Diğer Sağlık Personeli",
-   "Mühendis (Bilgisayar)",
-   "Koruma ve Güvenlik Görevlisi",
    "İnşaat Teknisyeni",
+   "Koruma ve Güvenlik Görevlisi",
+   "Mühendis (Bilgisayar)",
    "Sağlık Teknikeri",
    "Açık Destek Personeli (Temizlik Görevlisi) alımları →",
    "Ankara memur alımı →"
@@ -1046,9 +1046,9 @@
   "url": "https://www.memurjet.com/is-ilanlari/kiyi-emniyeti-genel-mudurlugu-96-surekli-isci-alimi",
   "baslik": "Kıyı Emniyeti Genel Müdürlüğü 96 Sürekli İşçi Alımı",
   "unvanlar": [
+   "Gemici",
    "İkinci Kaptan",
    "İkinci Mühendis",
-   "Gemici",
    "Yağcı",
    "İstanbul"
   ],
@@ -1100,11 +1100,11 @@
   "url": "https://www.memurjet.com/is-ilanlari/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alimi",
   "baslik": "Sağlık Bakanlığı 9 Sözleşmeli Bilişim Personeli Alımı",
   "unvanlar": [
-   "Kıdemli Yazılım Uzmanı",
-   "Yapay Zekâ Uzmanı",
    "Kıdemli Siber Güvenlik Uzmanı",
    "Kıdemli Sistem Uzmanı",
-   "Sistem Uzmanı"
+   "Kıdemli Yazılım Uzmanı",
+   "Sistem Uzmanı",
+   "Yapay Zekâ Uzmanı"
   ],
   "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-50-saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak-20261217",
   "meta": "4/B Sözleşmeli · Sözlü sınav + Uygulamalı sınav · e-Devlet / Kariyer Kapısı",
@@ -1146,6 +1146,68 @@
    "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
    "uyarilar": [
     "deneyim isteniyor: 3–5 yıl (bazı unvanlarda)",
+    "YDS/yabancı dil belgesi geçiyor",
+    "belge/sertifika: sertifika, SGK dökümü"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/sanayi-ve-teknoloji-bak-19-bilisim-personeli-alim-ilani",
+  "baslik": "Sanayi Ve Teknoloji Bak. 19 Bilişim Personeli Alım İlanı",
+  "unvanlar": [
+   ".NET Yazılım Uzmanı",
+   "Ağ Güvenliği Uzmanı",
+   "İş Zekâsı Uzmanı",
+   "Java Yazılım Uzmanı",
+   "Kıdemli Siber Güvenlik Uzmanı",
+   "Kıdemli Yazılım Uzmanı",
+   "Kıdemli Yedekleme ve Sanallaştırma Uzmanı",
+   "Proje Yöneticisi",
+   "Uzman İş Analisti",
+   "Yapay Zekâ Uzmanı",
+   "Yazılım Test Uzmanı",
+   "Açık Yapay Zekâ Uzmanı alımları →",
+   "Ankara memur alımı →"
+  ],
+  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-29-sanayi-ve-teknoloji-bakanligi-bilgi-islem-dairesi-baskanligi-19-sozlesmeli-bilis-20260817",
+  "meta": "4/B Sözleşmeli · KPSS + Sözlü sınav · Online",
+  "son_basvuru": "2027-01-04",
+  "baslangic": "2026-08-17",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS + Sözlü sınav",
+  "basvuru_yolu": "Online",
+  "yer": "Ankara",
+  "kadro": 19,
+  "ogrenim": [
+   "Lisans · Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği veya bunlara denk alanlar",
+   "Lisans · Mühendislik Bölümleri, Fen-Edebiyat, Eğitim Fakültesi, Bilgisayar ve Teknoloji Üzerine Eğitim Veren Bölümler, İstatistik, Matematik, Fizik"
+  ],
+  "kpss_turleri": [
+   3
+  ],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [
+   7
+  ],
+  "yas_siniri": null,
+  "yds": true,
+  "belgeler": [
+   "sertifika",
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "Elektrik-Elektronik / mühendislik bölümü kabul ediliyor",
+   "uyarilar": [
+    "deneyim isteniyor: 7 yıl",
     "YDS/yabancı dil belgesi geçiyor",
     "belge/sertifika: sertifika, SGK dökümü"
    ],
@@ -1205,8 +1267,8 @@
   "url": "https://www.memurjet.com/is-ilanlari/saglik-bilimleri-universitesi-2-bilisim-personeli-alim-ilani",
   "baslik": "Sağlık Bilimleri Üniversitesi 2 Bilişim Personeli Alım İlanı",
   "unvanlar": [
-   "Yapay Zekâ Uzmanı",
    "Sözleşmeli Bilişim Personeli",
+   "Yapay Zekâ Uzmanı",
    "İstanbul",
    "Açık Yapay Zekâ Uzmanı alımları →",
    "İstanbul memur alımı →"
@@ -1312,9 +1374,9 @@
   "baslik": "Bartın Üniversitesi 4 Sözleşmeli Personel Memur Alım İlanı",
   "unvanlar": [
    "Mühendis",
+   "Programcı",
    "Tekniker",
    "Teknisyen",
-   "Programcı",
    "Açık Mühendis alımları →",
    "Bartın memur alımı →"
   ],
@@ -1368,10 +1430,10 @@
   "url": "https://www.memurjet.com/is-ilanlari/cinarcik-belediyesi-4-memur-alim-ilani",
   "baslik": "Çınarcık Belediyesi 4 Memur Alım İlanı",
   "unvanlar": [
-   "Mühendis",
-   "Mimar",
-   "Şehir Plancısı",
    "Memur",
+   "Mimar",
+   "Mühendis",
+   "Şehir Plancısı",
    "Açık Mühendis alımları →",
    "Yalova memur alımı →"
   ],
@@ -1415,10 +1477,10 @@
   "url": "https://www.memurjet.com/is-ilanlari/kastamonu-belediyesi-4-sozlesmeli-personel-alim-ilani",
   "baslik": "Kastamonu Belediyesi 4 Sözleşmeli Personel Alım İlanı",
   "unvanlar": [
-   "Mühendis",
-   "Teknisyen",
    "Arkeolog",
+   "Mühendis",
    "Sanat Tarihçisi",
+   "Teknisyen",
    "Açık Mühendis alımları →",
    "Kastamonu memur alımı →"
   ],
@@ -1659,10 +1721,10 @@
   "url": "https://www.memurjet.com/is-ilanlari/duzce-universitesi-15-sozlesmeli-personel-alim-ilani",
   "baslik": "Düzce Üniversitesi 15 Sözleşmeli Personel Alım İlanı",
   "unvanlar": [
-   "Mühendis",
-   "Teknisyen",
    "Destek Personeli",
    "Koruma ve Güvenlik Görevlisi",
+   "Mühendis",
+   "Teknisyen",
    "Açık Mühendis alımları →",
    "Düzce memur alımı →"
   ],
@@ -1800,8 +1862,8 @@
   "url": "https://www.memurjet.com/is-ilanlari/ankara-kalkinma-ajansi-2-sozlesmeli-personel-alimi",
   "baslik": "Ankara Kalkınma Ajansı 2 Sözleşmeli Personel Alımı",
   "unvanlar": [
-   "Uzman",
-   "Destek Personeli"
+   "Destek Personeli",
+   "Uzman"
   ],
   "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-A1006-ankara-kalkinma-ajansi-2-surekli-isci-alacak-20261225",
   "meta": "Sürekli işçi · Sözlü sınav + Dosya değerlendirme · e-Devlet / Kariyer Kapısı",
@@ -1897,13 +1959,13 @@
   "url": "https://www.memurjet.com/is-ilanlari/kultur-ve-turizm-bakanligi-11-personel-memur-alim-ilani",
   "baslik": "Kültür ve Turizm Bakanlığı 11 Personel Memur Alım İlanı",
   "unvanlar": [
-   "Mimar",
-   "İdari Uzman",
-   "Destek Personeli",
-   "Büro Görevlisi",
-   "İnşaat Mühendisi",
-   "Elektrik-Elektronik Mühendisi",
    "Avukat",
+   "Büro Görevlisi",
+   "Destek Personeli",
+   "Elektrik-Elektronik Mühendisi",
+   "İdari Uzman",
+   "İnşaat Mühendisi",
+   "Mimar",
    "Açık Mimar alımları →",
    "Bursa memur alımı →"
   ],
@@ -1955,8 +2017,8 @@
   "url": "https://www.memurjet.com/is-ilanlari/mersin-universitesi-2-bilisim-personeli-memur-alim-ilani",
   "baslik": "Mersin Üniversitesi 2 Bilişim Personeli Memur Alım İlanı",
   "unvanlar": [
-   "Web Yazılım Uzmanı",
    "Sistem Yöneticisi",
+   "Web Yazılım Uzmanı",
    "Açık Web Yazılım Uzmanı alımları →",
    "Mersin memur alımı →"
   ],
@@ -2009,20 +2071,20 @@
   "baslik": "Siber Güvenlik Başkanlığı 255 Sözleşmeli Personel Alımı",
   "unvanlar": [
    "Avukat",
-   "Elektrik-Elektronik Mühendisi",
-   "Mühendis (Makine)",
-   "Diyetisyen",
-   "Büro Personeli",
-   "İklimlendirme ve Soğutma Teknisyeni",
    "Bilgisayar Teknisyeni",
+   "Büro Personeli",
    "Destek Personeli (Aşçı)",
    "Destek Personeli (Şoför)",
    "Destek Personeli (Temizlik Görevlisi)",
+   "Diyetisyen",
+   "Elektrik-Elektronik Mühendisi",
    "Fayansçı",
+   "İklimlendirme ve Soğutma Teknisyeni",
    "Kaynak Teknikeri",
    "Koruma ve Güvenlik Görevlisi",
    "Kuvvetli Akım Tesisatçısı",
    "Mobilya ve Dekorasyon Teknisyeni",
+   "Mühendis (Makine)",
    "Teknisyen (Elektrik-Elektronik)",
    "Teknisyen (Görüntü ve Ses)",
    "Teknisyen (Marangoz)",
@@ -2084,10 +2146,10 @@
   "url": "https://www.memurjet.com/is-ilanlari/sirnak-universitesi-16-sozlesmeli-personel-alimi",
   "baslik": "Şırnak Üniversitesi 16 Sözleşmeli Personel Alımı",
   "unvanlar": [
-   "Mühendis",
+   "Destek Personeli",
    "Koruma ve Güvenlik Görevlisi",
-   "Teknisyen",
-   "Destek Personeli"
+   "Mühendis",
+   "Teknisyen"
   ],
   "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-376-sirnak-universitesi-16-sozlesmeli-personel-alacak-20261225",
   "meta": "4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı",
@@ -2218,6 +2280,60 @@
     "yaş sınırı: 35",
     "YDS/yabancı dil belgesi geçiyor",
     "belge/sertifika: sürücü belgesi"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
+  "url": "https://www.memurjet.com/is-ilanlari/turk-alman-universitesi-21-sozlesmeli-memur-alim-ilani",
+  "baslik": "Türk-Alman Üniversitesi 21 Sözleşmeli Memur Alım İlanı",
+  "unvanlar": [
+   "Bilgisayar Teknisyeni",
+   "Büro Personeli",
+   "Hizmetli",
+   "Koruma ve Güvenlik Görevlisi",
+   "Kütüphaneci",
+   "İstanbul",
+   "Açık Kütüphaneci alımları →",
+   "İstanbul memur alımı →"
+  ],
+  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-607-turk-alman-universitesi-21-sozlesmeli-personel-alacak-20260817",
+  "meta": "4/B Sözleşmeli · KPSS · e-Devlet / Kariyer Kapısı",
+  "son_basvuru": "2027-01-11",
+  "baslangic": "2026-08-17",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS",
+  "basvuru_yolu": "e-Devlet / Kariyer Kapısı",
+  "yer": "İstanbul",
+  "kadro": 21,
+  "ogrenim": [],
+  "kpss_turleri": [
+   3,
+   94
+  ],
+  "kpss_asgari": {},
+  "kpss_yillari": [
+   2024,
+   2026
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": 40,
+  "yds": false,
+  "belgeler": [
+   "sertifika",
+   "SGK dökümü"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
+    "yaş sınırı: 40",
+    "belge/sertifika: sertifika, SGK dökümü"
    ],
    "oncelikli": false
   }
@@ -2395,10 +2511,10 @@
   "url": "https://www.memurjet.com/is-ilanlari/karamanoglu-mehmetbey-universitesi-4-memur-alim-ilani",
   "baslik": "Karamanoglu Mehmetbey Üniversitesi 4 Memur Alım İlanı",
   "unvanlar": [
-   "Siyaset Bilimi ve Kamu Yönetimi Görevlisi",
    "Bilgisayar Mühendisi",
-   "Sosyoloji Görevlisi",
    "Elektrik-Elektronik Mühendisi",
+   "Siyaset Bilimi ve Kamu Yönetimi Görevlisi",
+   "Sosyoloji Görevlisi",
    "Açık Siyaset Bilimi ve Kamu Yönetimi Görevlisi alımları →",
    "Karaman memur alımı →"
   ],
@@ -2439,8 +2555,8 @@
   "url": "https://www.memurjet.com/is-ilanlari/gebze-teknik-universitesi-6-sozlesmeli-personel-alimi",
   "baslik": "Gebze Teknik Üniversitesi 6 Sözleşmeli Personel Alımı",
   "unvanlar": [
-   "Destek Personeli",
-   "Büro Personeli"
+   "Büro Personeli",
+   "Destek Personeli"
   ],
   "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-590_1-gebze-teknik-universitesi-6-sozlesmeli-personel-alacak-20261228",
   "meta": "4/B Sözleşmeli · KPSS + Sözlü sınav · e-Devlet / Kariyer Kapısı",
@@ -2544,8 +2660,8 @@
   "url": "https://www.memurjet.com/is-ilanlari/ipekyolu-kalkinma-ajansi-2-sozlesmeli-personel-alimi",
   "baslik": "İpekyolu Kalkınma Ajansı 2 Sözleşmeli Personel Alımı",
   "unvanlar": [
-   "Uzman Personel",
-   "Destek Personeli"
+   "Destek Personeli",
+   "Uzman Personel"
   ],
   "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-A1027-ipekyolu-kalkinma-ajansi-2-sozlesmeli-personel-alacak-20270106",
   "meta": "4/B Sözleşmeli · Sözlü sınav + Dosya değerlendirme · Online",
@@ -2628,12 +2744,12 @@
   "url": "https://www.memurjet.com/is-ilanlari/ticaret-bakanligi-245-personel-alimi",
   "baslik": "Ticaret Bakanlığı 245 Personel Alımı",
   "unvanlar": [
-   "Muayene Memuru",
-   "Gümrük Muhafaza Memuru",
    "Destek Personeli",
    "Destek Personeli (Şoför)",
+   "Gümrük Muhafaza Memuru",
+   "Makinist",
    "Memur",
-   "Makinist"
+   "Muayene Memuru"
   ],
   "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-28-ticaret-bakanligi-245-personel-alacak-20270111",
   "meta": "4/B Sözleşmeli, Kadrolu memur · KPSS + Sözlü sınav · e-Devlet / Kariyer Kapısı",
@@ -2685,8 +2801,8 @@
   "url": "https://www.memurjet.com/is-ilanlari/safranbolu-belediye-baskanligi-4-muhendis-memur-alim-ilani",
   "baslik": "Safranbolu Belediye Başkanlığı 4 Mühendis Memur Alım İlanı",
   "unvanlar": [
-   "Mühendis",
    "Mimar",
+   "Mühendis",
    "Tekniker",
    "Açık Mühendis alımları →",
    "Karabük memur alımı →"
@@ -2818,8 +2934,8 @@
   "url": "https://www.memurjet.com/is-ilanlari/pazaryolu-belediyesi-3-memur-alim-ilani",
   "baslik": "Pazaryolu Belediyesi 3 Memur Alım İlanı",
   "unvanlar": [
-   "Mühendis",
    "Memur",
+   "Mühendis",
    "Açık Mühendis alımları →",
    "Erzurum memur alımı →"
   ],
@@ -2864,9 +2980,9 @@
   "url": "https://www.memurjet.com/is-ilanlari/silopi-belediyesi-5-memur-alim-ilani",
   "baslik": "Silopi Belediyesi 5 Memur Alım İlanı",
   "unvanlar": [
-   "Şehir Plancısı",
-   "Psikolog",
    "Memur",
+   "Psikolog",
+   "Şehir Plancısı",
    "Açık Şehir Plancısı alımları →",
    "Şırnak memur alımı →"
   ],
@@ -2908,13 +3024,11 @@
   "baslik": "Konya Büyükşehir Belediyesi 146 Memur Alımı",
   "unvanlar": [
    "Bilgisayar Mühendisi",
-   "Mühendis (Çevre)",
-   "Mühendis (Elektrik-Elektronik)",
+   "Bilgisayar Teknikeri",
    "Elektrik-Elektronik Mühendisi",
+   "Elektrik-Elektronik Teknikeri",
    "Endüstri Mühendisi",
    "Harita Mühendisi",
-   "Bilgisayar Teknikeri",
-   "Elektrik-Elektronik Teknikeri",
    "Harita Teknikeri",
    "İç Mimar",
    "İnşaat Teknisyeni",
@@ -2922,6 +3036,8 @@
    "Makine Teknisyeni",
    "Memur",
    "Mimar",
+   "Mühendis (Çevre)",
+   "Mühendis (Elektrik-Elektronik)",
    "Mühendis (İnşaat)",
    "Mühendis (Makine)",
    "Peyzaj Mimarı",
@@ -2977,8 +3093,8 @@
   "url": "https://www.memurjet.com/is-ilanlari/ahiler-kalkinma-ajansi-6-uzman-personel-memur-alim-ilani",
   "baslik": "Ahiler Kalkınma Ajansı 6 Uzman Personel Memur Alım İlanı",
   "unvanlar": [
-   "Uzman Personel",
    "Basın Sorumlusu",
+   "Uzman Personel",
    "Açık Uzman Personel alımları →",
    "Kırşehir memur alımı →",
    "Nevşehir memur alımı →",
@@ -3020,8 +3136,8 @@
   "url": "https://www.memurjet.com/is-ilanlari/ahiler-kalkinma-ajansi-6-uzman-ve-destek-memur-alim-ilani",
   "baslik": "Ahiler Kalkınma Ajansı 6 Uzman ve Destek Memur Alım İlanı",
   "unvanlar": [
-   "Uzman Personel",
    "Basın Sorumlusu",
+   "Uzman Personel",
    "Açık Uzman Personel alımları →",
    "Aksaray memur alımı →",
    "Kırıkkale memur alımı →",

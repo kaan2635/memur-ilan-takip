@@ -1,10 +1,10 @@
 # Açık ilanlar — 30.12.2026
 
-Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
+Profil: E-E lisans · KPSS 2026. Toplam **59** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et 📍 **Sağlık Bakanlığı 29.061 Sözleşmeli Personel Alımı**
    Son başvuru: 07.01.2027 (8 gün kaldı)
-   Unvanlar: Diyetisyen, EBE, Hemşire, Odyolog
+   Unvanlar: Biyolog, Büro Personeli, Çocuk Gelişimcisi, Diğer Teknik Hizmet Personeli
    Yer: Adana, Adıyaman, Afyonkarahisar +78 il · 4/B Sözleşmeli · lisans düzeyi
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • yaş sınırı: 65
@@ -13,7 +13,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et 📍 **Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı**
    Son başvuru: 07.01.2027 (8 gün kaldı)
-   Unvanlar: Temizlik Görevlisi, Koruma ve Güvenlik Görevlisi, Klinik Destek Elemanı, Açık Temizlik Görevlisi alımları →
+   Unvanlar: Klinik Destek Elemanı, Koruma ve Güvenlik Görevlisi, Temizlik Görevlisi, Açık Temizlik Görevlisi alımları →
    Yer: Adana, Adıyaman, Afyonkarahisar +53 il · Sürekli işçi · lisans düzeyi
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • yaş sınırı: 40
@@ -23,7 +23,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et 📍 **İçişleri Bak. 1170 Sözleşmeli Personel Alımı**
    Son başvuru: 02.04.2027 16:00 (93 gün kaldı)
-   Unvanlar: Arşiv Uzmanı, Avukat, Programcı, Mimar
+   Unvanlar: Arşiv Uzmanı, Avukat, Büro Personeli, Çağrı Karşılama Personeli
    Yer: Türkiye geneli · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • asgari puan: P3≥60, P93≥60, P94≥60
@@ -43,7 +43,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ✅ Uygun  **Aile ve Sosyal Hizmetler Bakanlığı 680 Sözleşmeli Personel Alım İlanı**
    Son başvuru: 07.01.2027 (8 gün kaldı)
-   Unvanlar: Mimar, Elektrik-Elektronik Teknikeri, Jeofizik Mühendisi, İnşaat Mühendisi
+   Unvanlar: Avukat, Elektrik-Elektronik Mühendisi, Elektrik-Elektronik Teknikeri, İnşaat Mühendisi
    Yer: Türkiye geneli · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    https://www.memurjet.com/is-ilanlari/aile-ve-sosyal-hizmetler-bakanligi-680-sozlesmeli-personel-alim-ilani
 
@@ -66,7 +66,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ✅ Uygun  **Bilecik İl Özel İdaresi 4 Mühendis ve Mimar Alımı**
    Son başvuru: 12.02.2027 17:30 (44 gün kaldı) · başvuru 08.02'de açılıyor
-   Unvanlar: İnşaat Mühendisi, Elektrik-Elektronik Mühendisi, Mimar
+   Unvanlar: Elektrik-Elektronik Mühendisi, İnşaat Mühendisi, Mimar
    Yer: Bilecik · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • asgari puan: P3≥60
    Başvuru: Şahsen / Posta / E-posta
@@ -74,7 +74,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ✅ Uygun  **Gençlik ve Spor Bakanlığı 190 Sözleşmeli Memur Alım İlanı**
    Son başvuru: 12.02.2027 (44 gün kaldı) · başvuru 22.06'de açılıyor
-   Unvanlar: İnşaat Mühendisi, Makine Mühendisi, Harita Mühendisi, Elektrik-Elektronik Mühendisi
+   Unvanlar: Avukat, Elektrik-Elektronik Mühendisi, Harita Mühendisi, İnşaat Mühendisi
    Yer: Adana, Adıyaman, Afyonkarahisar +2 il · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • asgari puan: P3≥70
    Başvuru: Kariyer Kapısı
@@ -96,7 +96,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Hacettepe Üniversitesi 3 Bilişim Personeli Alımı**
    Son başvuru: 30.12.2026 (bugün)
-   Unvanlar: Java Yazılım Uzmanı, Web Yazılım Uzmanı, Sistem Uzmanı
+   Unvanlar: Java Yazılım Uzmanı, Sistem Uzmanı, Web Yazılım Uzmanı
    Yer: Ankara · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • deneyim isteniyor: 5 yıl
    • YDS/yabancı dil belgesi geçiyor
@@ -106,7 +106,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Sakarya Üniversitesi 4 Bilişim Personeli Alım İlanı**
    Son başvuru: 30.12.2026 (bugün)
-   Unvanlar: Sistem Uzmanı, Yazılım Geliştirme Uzmanı, Mobil Uygulama Geliştirme Uzmanı, Açık Sistem Uzmanı alımları →
+   Unvanlar: Mobil Uygulama Geliştirme Uzmanı, Sistem Uzmanı, Yazılım Geliştirme Uzmanı, Açık Sistem Uzmanı alımları →
    Yer: Sakarya · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • deneyim isteniyor: 3 yıl
    • YDS/yabancı dil belgesi geçiyor
@@ -116,7 +116,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Sakarya Üniversitesi 4 Bilişim Personeli Memor Alım İlanı**
    Son başvuru: 30.12.2026 (bugün)
-   Unvanlar: Sistem Uzmanı, Yazılım Geliştirme Uzmanı, Mobil Uygulama Geliştirme Uzmanı, Açık Sistem Uzmanı alımları →
+   Unvanlar: Mobil Uygulama Geliştirme Uzmanı, Sistem Uzmanı, Yazılım Geliştirme Uzmanı, Açık Sistem Uzmanı alımları →
    Yer: Sakarya · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • deneyim isteniyor: 3–5 yıl (bazı unvanlarda)
    • YDS/yabancı dil belgesi geçiyor
@@ -137,7 +137,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Devlet Arşivleri Bşk. 30 Sözleşmeli Personel Alımı**
    Son başvuru: 31.12.2026 23:59 (1 gün kaldı)
-   Unvanlar: Arşiv Uzmanı, Büro Personeli, Koruma ve Güvenlik Görevlisi, İnşaat Teknisyeni
+   Unvanlar: Arşiv Uzmanı, Büro Personeli, Destek Personeli (Aşçı), Destek Personeli (Bahçıvan)
    Yer: Ankara, İstanbul · 4/B Sözleşmeli · lisans düzeyi
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • asgari puan: P3≥60, P93≥60, P94≥60
@@ -147,7 +147,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Devlet Tiyatroları 60 Sözleşmeli Personel Alım İlanı**
    Son başvuru: 04.01.2027 (5 gün kaldı)
-   Unvanlar: Aksesuarcı, Kartonpiyer, Perukacı, Atölye Ressamı
+   Unvanlar: Aksesuarcı, Atölye Ressamı, Kartonpiyer, Perukacı
    Yer: Adana, Ankara, Antalya +9 il · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
    • yaş sınırı: 35
    • deneyim isteniyor: 5 yıl
@@ -165,7 +165,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Gazi Üniversitesi 20 Sözleşmeli Personel Alımı**
    Son başvuru: 04.01.2027 13:00 (5 gün kaldı)
-   Unvanlar: Destek Personeli (Temizlik Görevlisi), Diğer Sağlık Personeli, Mühendis (Bilgisayar), Koruma ve Güvenlik Görevlisi
+   Unvanlar: Destek Personeli (Temizlik Görevlisi), Diğer Sağlık Personeli, İnşaat Teknisyeni, Koruma ve Güvenlik Görevlisi
    Yer: Ankara · 4/B Sözleşmeli · lisans düzeyi
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • asgari puan: P3≥60, P93≥60, P94≥60
@@ -175,7 +175,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Kıyı Emniyeti Genel Müdürlüğü 96 Sürekli İşçi Alımı**
    Son başvuru: 04.01.2027 (5 gün kaldı)
-   Unvanlar: İkinci Kaptan, İkinci Mühendis, Gemici, Yağcı
+   Unvanlar: Gemici, İkinci Kaptan, İkinci Mühendis, Yağcı
    Yer: İstanbul · Sürekli işçi · herhangi bir lisans / bölüm kısıtı yok
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • asgari puan: P3≥60
@@ -185,13 +185,23 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Sağlık Bakanlığı 9 Sözleşmeli Bilişim Personeli Alımı**
    Son başvuru: 04.01.2027 15:00 (5 gün kaldı)
-   Unvanlar: Kıdemli Yazılım Uzmanı, Yapay Zekâ Uzmanı, Kıdemli Siber Güvenlik Uzmanı, Kıdemli Sistem Uzmanı
+   Unvanlar: Kıdemli Siber Güvenlik Uzmanı, Kıdemli Sistem Uzmanı, Kıdemli Yazılım Uzmanı, Sistem Uzmanı
    Yer: Ankara · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • deneyim isteniyor: 3–5 yıl (bazı unvanlarda)
    • YDS/yabancı dil belgesi geçiyor
    • belge/sertifika: sertifika, SGK dökümü
    Başvuru: e-Devlet / Kariyer Kapısı
    https://www.memurjet.com/is-ilanlari/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alimi
+
+⚠️ Kontrol et  **Sanayi Ve Teknoloji Bak. 19 Bilişim Personeli Alım İlanı**
+   Son başvuru: 04.01.2027 (5 gün kaldı)
+   Unvanlar: .NET Yazılım Uzmanı, Ağ Güvenliği Uzmanı, İş Zekâsı Uzmanı, Java Yazılım Uzmanı
+   Yer: Ankara · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
+   • deneyim isteniyor: 7 yıl
+   • YDS/yabancı dil belgesi geçiyor
+   • belge/sertifika: sertifika, SGK dökümü
+   Başvuru: Online
+   https://www.memurjet.com/is-ilanlari/sanayi-ve-teknoloji-bak-19-bilisim-personeli-alim-ilani
 
 ⚠️ Kontrol et  **Anadolu Üniversitesi 1 Bilişim Personeli Memur Alım İlanı**
    Son başvuru: 05.01.2027 (6 gün kaldı)
@@ -204,7 +214,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Sağlık Bilimleri Üniversitesi 2 Bilişim Personeli Alım İlanı**
    Son başvuru: 06.01.2027 (7 gün kaldı) · başvuru 26.06'de açılıyor
-   Unvanlar: Yapay Zekâ Uzmanı, Sözleşmeli Bilişim Personeli, İstanbul, Açık Yapay Zekâ Uzmanı alımları →
+   Unvanlar: Sözleşmeli Bilişim Personeli, Yapay Zekâ Uzmanı, İstanbul, Açık Yapay Zekâ Uzmanı alımları →
    Yer: İstanbul · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • deneyim isteniyor: 3 yıl
    • YDS/yabancı dil belgesi geçiyor
@@ -224,7 +234,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Bartın Üniversitesi 4 Sözleşmeli Personel Memur Alım İlanı**
    Son başvuru: 07.01.2027 (8 gün kaldı)
-   Unvanlar: Mühendis, Tekniker, Teknisyen, Programcı
+   Unvanlar: Mühendis, Programcı, Tekniker, Teknisyen
    Yer: Bartın · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • yaş sınırı: 35
    • deneyim isteniyor: 2 yıl
@@ -235,7 +245,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Çınarcık Belediyesi 4 Memur Alım İlanı**
    Son başvuru: 07.01.2027 (8 gün kaldı) · başvuru 08.04'de açılıyor
-   Unvanlar: Mühendis, Mimar, Şehir Plancısı, Memur
+   Unvanlar: Memur, Mimar, Mühendis, Şehir Plancısı
    Yer: Yalova · Kadrolu memur · lisans düzeyi
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • belge/sertifika: sürücü belgesi
@@ -244,7 +254,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Kastamonu Belediyesi 4 Sözleşmeli Personel Alım İlanı**
    Son başvuru: 07.01.2027 (8 gün kaldı) · başvuru 01.06'de açılıyor
-   Unvanlar: Mühendis, Teknisyen, Arkeolog, Sanat Tarihçisi
+   Unvanlar: Arkeolog, Mühendis, Sanat Tarihçisi, Teknisyen
    Yer: Kastamonu · 4/B Sözleşmeli · lisans düzeyi
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • belge/sertifika: sürücü belgesi
@@ -288,7 +298,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Düzce Üniversitesi 15 Sözleşmeli Personel Alım İlanı**
    Son başvuru: 08.01.2027 (9 gün kaldı)
-   Unvanlar: Mühendis, Teknisyen, Destek Personeli, Koruma ve Güvenlik Görevlisi
+   Unvanlar: Destek Personeli, Koruma ve Güvenlik Görevlisi, Mühendis, Teknisyen
    Yer: Düzce · 4/B Sözleşmeli · lisans düzeyi
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • belge/sertifika: sertifika
@@ -313,7 +323,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Ankara Kalkınma Ajansı 2 Sözleşmeli Personel Alımı**
    Son başvuru: 11.01.2027 (12 gün kaldı)
-   Unvanlar: Uzman, Destek Personeli
+   Unvanlar: Destek Personeli, Uzman
    Yer: Ankara · Sürekli işçi · herhangi bir lisans / bölüm kısıtı yok
    • asgari puan: P3≥70
    • YDS/yabancı dil belgesi geçiyor
@@ -330,7 +340,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Kültür ve Turizm Bakanlığı 11 Personel Memur Alım İlanı**
    Son başvuru: 11.01.2027 (12 gün kaldı)
-   Unvanlar: Mimar, İdari Uzman, Destek Personeli, Büro Görevlisi
+   Unvanlar: Avukat, Büro Görevlisi, Destek Personeli, Elektrik-Elektronik Mühendisi
    Yer: Bursa · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • asgari puan: P3≥60, P93≥60, P94≥60
@@ -340,7 +350,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Mersin Üniversitesi 2 Bilişim Personeli Memur Alım İlanı**
    Son başvuru: 11.01.2027 (12 gün kaldı)
-   Unvanlar: Web Yazılım Uzmanı, Sistem Yöneticisi, Açık Web Yazılım Uzmanı alımları →, Mersin memur alımı →
+   Unvanlar: Sistem Yöneticisi, Web Yazılım Uzmanı, Açık Web Yazılım Uzmanı alımları →, Mersin memur alımı →
    Yer: Mersin · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • deneyim isteniyor: 3 yıl
    • YDS/yabancı dil belgesi geçiyor
@@ -350,7 +360,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Siber Güvenlik Başkanlığı 255 Sözleşmeli Personel Alımı**
    Son başvuru: 11.01.2027 (12 gün kaldı)
-   Unvanlar: Avukat, Elektrik-Elektronik Mühendisi, Mühendis (Makine), Diyetisyen
+   Unvanlar: Avukat, Bilgisayar Teknisyeni, Büro Personeli, Destek Personeli (Aşçı)
    Yer: Ankara, İstanbul · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • asgari puan: P3≥60, P93≥60, P94≥60
@@ -361,7 +371,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Şırnak Üniversitesi 16 Sözleşmeli Personel Alımı**
    Son başvuru: 11.01.2027 13:00 (12 gün kaldı)
-   Unvanlar: Mühendis, Koruma ve Güvenlik Görevlisi, Teknisyen, Destek Personeli
+   Unvanlar: Destek Personeli, Koruma ve Güvenlik Görevlisi, Mühendis, Teknisyen
    Yer: Şırnak · 4/B Sözleşmeli · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • asgari puan: P3≥60, P93≥60, P94≥60
@@ -378,6 +388,16 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
    • belge/sertifika: sürücü belgesi
    Başvuru: Online
    https://www.memurjet.com/is-ilanlari/strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alimi
+
+⚠️ Kontrol et  **Türk-Alman Üniversitesi 21 Sözleşmeli Memur Alım İlanı**
+   Son başvuru: 11.01.2027 (12 gün kaldı)
+   Unvanlar: Bilgisayar Teknisyeni, Büro Personeli, Hizmetli, Koruma ve Güvenlik Görevlisi
+   Yer: İstanbul · 4/B Sözleşmeli · lisans düzeyi
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   • yaş sınırı: 40
+   • belge/sertifika: sertifika, SGK dökümü
+   Başvuru: e-Devlet / Kariyer Kapısı
+   https://www.memurjet.com/is-ilanlari/turk-alman-universitesi-21-sozlesmeli-memur-alim-ilani
 
 ⚠️ Kontrol et  **Uşak Üniversitesi 15 Sözleşmeli Personel Alımı**
    Son başvuru: 11.01.2027 13:00 (12 gün kaldı)
@@ -413,7 +433,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Karamanoglu Mehmetbey Üniversitesi 4 Memur Alım İlanı**
    Son başvuru: 12.01.2027 17:00 (13 gün kaldı)
-   Unvanlar: Siyaset Bilimi ve Kamu Yönetimi Görevlisi, Bilgisayar Mühendisi, Sosyoloji Görevlisi, Elektrik-Elektronik Mühendisi
+   Unvanlar: Bilgisayar Mühendisi, Elektrik-Elektronik Mühendisi, Siyaset Bilimi ve Kamu Yönetimi Görevlisi, Sosyoloji Görevlisi
    Yer: Karaman · Kadrolu memur · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • YDS/yabancı dil belgesi geçiyor
@@ -421,7 +441,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Gebze Teknik Üniversitesi 6 Sözleşmeli Personel Alımı**
    Son başvuru: 13.01.2027 13:00 (14 gün kaldı)
-   Unvanlar: Destek Personeli, Büro Personeli
+   Unvanlar: Büro Personeli, Destek Personeli
    Yer: Kocaeli · 4/B Sözleşmeli · lisans düzeyi
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • asgari puan: P3≥60, P94≥60
@@ -443,7 +463,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **İpekyolu Kalkınma Ajansı 2 Sözleşmeli Personel Alımı**
    Son başvuru: 20.01.2027 23:59 (21 gün kaldı) · başvuru 06.01'de açılıyor
-   Unvanlar: Uzman Personel, Destek Personeli
+   Unvanlar: Destek Personeli, Uzman Personel
    Yer: Adıyaman, Gaziantep, Kilis · 4/B Sözleşmeli · herhangi bir lisans / bölüm kısıtı yok
    • asgari puan: P1≥70, P2≥70, P3≥70, P12≥70, P13≥70, P14≥70, P15≥70, P16≥70, P19≥70, P20≥70, P21≥70, P24≥70, P25≥70, P26≥70, P29≥70, P30≥70, P31≥70, P34≥70, P39≥70
    • YDS/yabancı dil belgesi geçiyor
@@ -452,7 +472,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Ticaret Bakanlığı 245 Personel Alımı**
    Son başvuru: 22.01.2027 17:00 (23 gün kaldı) · başvuru 11.01'de açılıyor
-   Unvanlar: Muayene Memuru, Gümrük Muhafaza Memuru, Destek Personeli, Destek Personeli (Şoför)
+   Unvanlar: Destek Personeli, Destek Personeli (Şoför), Gümrük Muhafaza Memuru, Makinist
    Yer: Ankara, Adana, Ağrı +19 il · 4/B Sözleşmeli, Kadrolu memur · herhangi bir lisans / bölüm kısıtı yok
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • asgari puan: P3≥70, P93≥70, P94≥70
@@ -463,7 +483,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Safranbolu Belediye Başkanlığı 4 Mühendis Memur Alım İlanı**
    Son başvuru: 27.01.2027 (28 gün kaldı)
-   Unvanlar: Mühendis, Mimar, Tekniker, Açık Mühendis alımları →
+   Unvanlar: Mimar, Mühendis, Tekniker, Açık Mühendis alımları →
    Yer: Karabük · Kadrolu memur · lisans düzeyi
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • belge/sertifika: sürücü belgesi
@@ -482,7 +502,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Pazaryolu Belediyesi 3 Memur Alım İlanı**
    Son başvuru: 03.02.2027 (35 gün kaldı)
-   Unvanlar: Mühendis, Memur, Açık Mühendis alımları →, Erzurum memur alımı →
+   Unvanlar: Memur, Mühendis, Açık Mühendis alımları →, Erzurum memur alımı →
    Yer: Erzurum · Kadrolu memur · lisans düzeyi
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • YDS/yabancı dil belgesi geçiyor
@@ -491,7 +511,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Silopi Belediyesi 5 Memur Alım İlanı**
    Son başvuru: 03.02.2027 (35 gün kaldı)
-   Unvanlar: Şehir Plancısı, Psikolog, Memur, Açık Şehir Plancısı alımları →
+   Unvanlar: Memur, Psikolog, Şehir Plancısı, Açık Şehir Plancısı alımları →
    Yer: Şırnak · Kadrolu memur · lisans düzeyi
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    Başvuru: Online
@@ -499,7 +519,7 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Konya Büyükşehir Belediyesi 146 Memur Alımı**
    Son başvuru: 11.02.2027 (43 gün kaldı) · başvuru 09.02'de açılıyor
-   Unvanlar: Bilgisayar Mühendisi, Mühendis (Çevre), Mühendis (Elektrik-Elektronik), Elektrik-Elektronik Mühendisi
+   Unvanlar: Bilgisayar Mühendisi, Bilgisayar Teknikeri, Elektrik-Elektronik Mühendisi, Elektrik-Elektronik Teknikeri
    Yer: Konya · Kadrolu memur · Elektrik-Elektronik / mühendislik bölümü kabul ediliyor
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    • asgari puan: P3≥60, P93≥60
@@ -510,14 +530,14 @@ Profil: E-E lisans · KPSS 2026. Toplam **57** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et  **Ahiler Kalkınma Ajansı 6 Uzman Personel Memur Alım İlanı**
    Son başvuru: 15.02.2027 (47 gün kaldı)
-   Unvanlar: Uzman Personel, Basın Sorumlusu, Açık Uzman Personel alımları →, Kırşehir memur alımı →
+   Unvanlar: Basın Sorumlusu, Uzman Personel, Açık Uzman Personel alımları →, Kırşehir memur alımı →
    Yer: Kırşehir, Nevşehir, Niğde +2 il Çalışma yerleri Bu ilanla 5 ilde alım yapılıyor Aksaray Kırıkkale Kırşehir Nevşehir Niğde Aramanla eşleşen il yok. Bu ilanın başvurusu kapandı Başvurusu şu an açık benzer alımlar aşağıda. İlanın şartları ve kadroları bilgi için sayfada kalıyor. Başvurusu açık Uzman Personel alımları Güney Ege Kalkınma Ajansı 3 Uzman Personel Alımı 3 kadro · Son başvuru 15 Şubat 2027 İpekyolu Kalkınma Ajansı 2 Sözleşmeli Personel Alımı 2 kadro · Son başvuru 20 Ocak 2027 Kuzey Anadolu Kalkınma Ajansı 4 Uzman Personel Alımı 4 kadro · Son başvuru 14 Ocak 2027 Ahiler Kalkınma Ajansı: tüm alımlar ve alım geçmişi → Açık Uzman Personel alımları → Kırşehir memur alımı → Nevşehir memur alımı → Niğde memur alımı → · Sözlü sınav · lisans düzeyi
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    https://www.memurjet.com/is-ilanlari/ahiler-kalkinma-ajansi-6-uzman-personel-memur-alim-ilani
 
 ⚠️ Kontrol et  **Ahiler Kalkınma Ajansı 6 Uzman ve Destek Memur Alım İlanı**
    Son başvuru: 15.02.2027 (47 gün kaldı)
-   Unvanlar: Uzman Personel, Basın Sorumlusu, Açık Uzman Personel alımları →, Aksaray memur alımı →
+   Unvanlar: Basın Sorumlusu, Uzman Personel, Açık Uzman Personel alımları →, Aksaray memur alımı →
    Yer: Aksaray, Kırıkkale, Kırşehir +2 il · 4/B Sözleşmeli · lisans düzeyi
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    Başvuru: Kariyer Kapısı
