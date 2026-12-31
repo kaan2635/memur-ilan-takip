@@ -1415,6 +1415,60 @@
   }
  },
  {
+  "url": "https://www.memurjet.com/is-ilanlari/sakarya-uygulamali-bilimler-uni-25-memur-alim-ilani",
+  "baslik": "Sakarya Uygulamalı Bilimler Üni. 25 Memur Alım İlanı",
+  "unvanlar": [
+   "Büro Personeli",
+   "Koruma ve Güvenlik Görevlisi",
+   "Mühendis",
+   "Açık Büro Personeli alımları →",
+   "Sakarya memur alımı →"
+  ],
+  "resmi_kaynak": "https://kamuilan.sbb.gov.tr/#ilan-399-sakarya-uygulamali-bilimler-universitesi-25-memur-alacak-20260818",
+  "meta": "4/B Sözleşmeli · KPSS · Online",
+  "son_basvuru": "2027-01-07",
+  "baslangic": "2026-08-18",
+  "son_saat": null,
+  "istihdam": "4/B Sözleşmeli",
+  "sinav": "KPSS",
+  "basvuru_yolu": "Online",
+  "yer": "Sakarya",
+  "kadro": 25,
+  "ogrenim": [],
+  "kpss_turleri": [
+   3,
+   93
+  ],
+  "kpss_asgari": {
+   "3": 50.0,
+   "93": 50.0
+  },
+  "kpss_yillari": [
+   2024,
+   2027
+  ],
+  "kpss_var": true,
+  "deneyim_yillari": [],
+  "yas_siniri": 35,
+  "yds": false,
+  "belgeler": [
+   "sertifika"
+  ],
+  "cinsiyet_siniri": null,
+  "listede": false,
+  "degerlendirme": {
+   "sonuc": "DIKKAT",
+   "neden": "lisans düzeyi",
+   "uyarilar": [
+    "öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et",
+    "asgari puan: P3≥50, P93≥50",
+    "yaş sınırı: 35",
+    "belge/sertifika: sertifika"
+   ],
+   "oncelikli": false
+  }
+ },
+ {
   "url": "https://www.memurjet.com/is-ilanlari/yildiz-teknik-universitesi-25-sozlesmeli-memur-alim-ilani",
   "baslik": "Yıldız Teknik Üniversitesi 25 Sözleşmeli Memur Alım İlanı",
   "unvanlar": [

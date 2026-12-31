@@ -1,6 +1,6 @@
 # Açık ilanlar — 31.12.2026
 
-Profil: E-E lisans · KPSS 2026. Toplam **59** uygun/kontrol edilecek ilan.
+Profil: E-E lisans · KPSS 2026. Toplam **60** uygun/kontrol edilecek ilan.
 
 ⚠️ Kontrol et 📍 **Sağlık Bakanlığı 29.061 Sözleşmeli Personel Alımı**
    Son başvuru: 07.01.2027 (7 gün kaldı)
@@ -237,6 +237,17 @@ Profil: E-E lisans · KPSS 2026. Toplam **59** uygun/kontrol edilecek ilan.
    • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
    Başvuru: Online
    https://www.memurjet.com/is-ilanlari/manavgat-belediyesi-20-memur-alim-ilani
+
+⚠️ Kontrol et  **Sakarya Uygulamalı Bilimler Üni. 25 Memur Alım İlanı**
+   Son başvuru: 07.01.2027 (7 gün kaldı)
+   Unvanlar: Büro Personeli, Koruma ve Güvenlik Görevlisi, Mühendis, Açık Büro Personeli alımları →
+   Yer: Sakarya · 4/B Sözleşmeli · lisans düzeyi
+   • öğrenim satırı ayrıştırılamadı, ilan metnini kontrol et
+   • asgari puan: P3≥50, P93≥50
+   • yaş sınırı: 35
+   • belge/sertifika: sertifika
+   Başvuru: Online
+   https://www.memurjet.com/is-ilanlari/sakarya-uygulamali-bilimler-uni-25-memur-alim-ilani
 
 ⚠️ Kontrol et  **Yıldız Teknik Üniversitesi 25 Sözleşmeli Memur Alım İlanı**
    Son başvuru: 07.01.2027 (7 gün kaldı)

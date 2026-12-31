@@ -4015,6 +4015,14 @@
   "son_basvuru": "2027-01-08",
   "sonuc": "DIKKAT"
  },
+ "https://www.memurjet.com/is-ilanlari/igdir-universitesi-10-sozlesmeli-personel-alim-ilani": {
+  "baslik": "Iğdır Üniversitesi 10 Sözleşmeli Personel Alım İlanı",
+  "bildirilen": false,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-31",
+  "son_basvuru": "2027-01-08",
+  "sonuc": null
+ },
  "https://www.memurjet.com/is-ilanlari/igdir-universitesi-2-destek-personeli-memur-alim-ilani": {
   "baslik": "Iğdır Üniversitesi 2 Destek Personeli Memur Alım İlanı",
   "bildirilen": true,
@@ -7414,6 +7422,14 @@
   "ilk_gorulme": "2026-10-21",
   "son_basvuru": "2026-10-21",
   "sonuc": null
+ },
+ "https://www.memurjet.com/is-ilanlari/sakarya-uygulamali-bilimler-uni-25-memur-alim-ilani": {
+  "baslik": "Sakarya Uygulamalı Bilimler Üni. 25 Memur Alım İlanı",
+  "bildirilen": true,
+  "hatirlatilan": false,
+  "ilk_gorulme": "2026-12-31",
+  "son_basvuru": "2027-01-07",
+  "sonuc": "DIKKAT"
  },
  "https://www.memurjet.com/is-ilanlari/sakarya-uygulamali-bilimleri-11-ogretim-uyesi-alimi": {
   "baslik": "Sakarya Uygulamali Bilimleri 11 Öğretim Üyesi Alımı",
